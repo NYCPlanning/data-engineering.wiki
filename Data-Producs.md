@@ -1,5 +1,19 @@
 # Primary data products
 ...
+
+
+
+Full Name | Common Name | Repo URL | Wiki URL | Code in monorepo | Builds in monorepo
+-- | -- | -- | -- | -- | --
+Primary Land Use Tax Lot Output | PLUTO | [db-pluto](https://github.com/NYCPlanning/db-pluto) | [db-pluto/wiki](https://github.com/NYCPlanning/db-pluto/wiki) | ✅ | 🚫
+City Owned and Leased Properties Database | COLP | [db-colp](https://github.com/NYCPlanning/db-colp) | [db-colp/wiki](https://github.com/NYCPlanning/db-colp/wiki) | ✅ | 🚫
+Facilities Database | FacDB | [db-facilities](https://github.com/NYCPlanning/db-facilities) | [db-facilities/wiki](https://github.com/NYCPlanning/db-facilities/wiki) | ✅ | 🚫
+Developments Database | DevDB / HousingDB | [db-developments](https://github.com/NYCPlanning/db-developments) | [db-developments/wiki](https://github.com/NYCPlanning/db-developments/wiki) | ✅| 🚫
+Zoning Tax Lots Database | ZTLDB | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [db-zoningtaxlots/wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅ | 🚫
+Capital Projects Database | CPDB | [db-cpdb](https://github.com/NYCPlanning/db-cpdb) | [db-cpdb/wiki](https://github.com/NYCPlanning/db-cpdb/wiki) | ✅ | 🚫
+
+
+
 * to have list of “priority repos” for DE to standardize in the mono repo
   * labels, branch protection, DO file structure, readme
   * priority datasets: PLUTO, DevDB, CPDB, ZTL, [1 more]
