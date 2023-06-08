@@ -10,11 +10,11 @@ Capital Projects Database | CPDB | [db-cpdb](https://github.com/NYCPlanning/db-c
 Community Board Budget Requests | CBBR | [db-cbbr](https://github.com/NYCPlanning/db-cbbr) | | ✅ | 🚫
 City Owned and Leased Properties Database | COLP | [db-colp](https://github.com/NYCPlanning/db-colp) | [db-colp/wiki](https://github.com/NYCPlanning/db-colp/wiki) | ✅ | 🚫
 Facilities Database | FacDB | [db-facilities](https://github.com/NYCPlanning/db-facilities) | [db-facilities/wiki](https://github.com/NYCPlanning/db-facilities/wiki) | ✅ | 🚫
-
-
+Known Projects Database | KPDB | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [db-knownprojects/wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅ | 🚫
 
 ***
-[Data Catalog excel fille](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/_layouts/15/Doc.aspx?sourcedoc=%7B044C6DBB-C2E5-46FE-962E-062264E627BE%7D&file=Data%20Egnineering%20Data%20Catalog.xlsx&action=default&mobileredirect=true) in onedrive
+
+[Data Catalog excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/_layouts/15/Doc.aspx?sourcedoc=%7B044C6DBB-C2E5-46FE-962E-062264E627BE%7D&file=Data%20Egnineering%20Data%20Catalog.xlsx&action=default&mobileredirect=true) in onedrive
 * to have list of “priority repos” for DE to standardize in the mono repo
   * labels, branch protection, DO file structure, readme
   * priority datasets: PLUTO, DevDB, CPDB, ZTL, [1 more]
