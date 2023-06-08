@@ -1,8 +1,6 @@
 # Primary data products
 ...
 
-
-
 Full Name | Common Name | Repo URL | Wiki URL | Code in monorepo | Builds in monorepo
 -- | -- | -- | -- | -- | --
 Primary Land Use Tax Lot Output | PLUTO | [db-pluto](https://github.com/NYCPlanning/db-pluto) | [db-pluto/wiki](https://github.com/NYCPlanning/db-pluto/wiki) | ✅ | 🚫
@@ -14,6 +12,8 @@ Capital Projects Database | CPDB | [db-cpdb](https://github.com/NYCPlanning/db-c
 
 
 
+***
+[Data Catalog excel fille](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/_layouts/15/Doc.aspx?sourcedoc=%7B044C6DBB-C2E5-46FE-962E-062264E627BE%7D&file=Data%20Egnineering%20Data%20Catalog.xlsx&action=default&mobileredirect=true) in onedrive
 * to have list of “priority repos” for DE to standardize in the mono repo
   * labels, branch protection, DO file structure, readme
   * priority datasets: PLUTO, DevDB, CPDB, ZTL, [1 more]
