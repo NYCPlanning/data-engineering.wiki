@@ -11,6 +11,7 @@ Community Board Budget Requests | CBBR | [db-cbbr](https://github.com/NYCPlannin
 City Owned and Leased Properties Database | COLP | [db-colp](https://github.com/NYCPlanning/db-colp) | [db-colp/wiki](https://github.com/NYCPlanning/db-colp/wiki) | ✅ | 🚫
 Facilities Database | FacDB | [db-facilities](https://github.com/NYCPlanning/db-facilities) | [db-facilities/wiki](https://github.com/NYCPlanning/db-facilities/wiki) | ✅ | 🚫
 Known Projects Database | KPDB | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [db-knownprojects/wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅ | 🚫
+Template Repo | TDB | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) | | 🚫 | 🚫
 
 ***
 
