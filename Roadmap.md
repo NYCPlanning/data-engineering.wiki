@@ -1,4 +1,4 @@
-# Roadmap [6/1/2023 draft]
+# Roadmap
 
 ## Milestones
 - [x] start the mono repo
