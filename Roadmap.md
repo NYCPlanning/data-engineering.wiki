@@ -1,14 +1,10 @@
 # Roadmap [6/1/2023 draft]
 
-## Short-term Plan
-1. create an issue for and start the first milestone (mono repo)
-2. copy high priority dataset code into mono repo
-3. abstract out common functionality
-4. discuss and decide on Milestones
-
 ## Milestones
-- [ ] create a mono repo with minimal file structure
+- [x] start the mono repo
+- [ ] build primary data products in mono repo
 - [ ] build new Extract and Load process
+- [ ] build new Transform process
 - [ ] ...
 - [ ] Celebrate!
 
