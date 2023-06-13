@@ -3,15 +3,27 @@
 - [data-engineering](https://github.com/NYCPlanning/data-engineering)
 - [data-engineering-qaqc](https://github.com/NYCPlanning/data-engineering-qaqc)
 
-Data Engineering now uses the `data-engineering` repo to build all data products and `data-engineering-qaqc` to generate a website for data QAQC. Previously, every data product had it's own repo.
+We now use the `data-engineering` repo to build all data products and `data-engineering-qaqc` to generate a website for data QAQC. Previously, every data product had it's own repo.
 > :construction: This `data-engineering` repo is a work in progress. Although we've consolidated our primary data products and archived their repos, there are many others that are still maintained and built in their own repos.
 
 ## Local setup
 
-...
+Generally, these are the programs we use for local development:
 
-- to describe repos, workflows, best practices/principles, local environment setups
-  - pyenv, [pip-tools](https://github.com/jazzband/pip-tools)
+- VS Code
+- Docker Desktop
+- Cyberduck
+- DBeaver
+
+With VS Code, we use [dev containers](https://code.visualstudio.com/docs/devcontainers/containers) to create isolated local environments. These containers are defined in a repo using files in a top-level directory named `.devcontainer`.
+
+Outside of a dev container, we may use python virtual environments. There are many ways to do this and one of our favorites is [pyenv](https://github.com/pyenv/pyenv).
+
+In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
+
+1. write a list of packages in a file like `requirements.in` or `pyproject.toml`
+2. compile a list of their pinned versions and dependencies to generate a `requirements.txt`
+3. install the compiled list of packages
 
 ## Style guides
 
