@@ -2,11 +2,11 @@
 
 Full Name | Common Name | Repo URL | Wiki URL | Code in monorepo | Builds in monorepo
 -- | -- | -- | -- | -- | --
-Primary Land Use Tax Lot Output | PLUTO | [db-pluto](https://github.com/NYCPlanning/db-pluto) | [db-pluto/wiki](https://github.com/NYCPlanning/db-pluto/wiki) | ✅ | 🚫
-Zoning Tax Lots Database | ZTL | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [db-zoningtaxlots/wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅ | 🚫
+Primary Land Use Tax Lot Output | PLUTO | [db-pluto](https://github.com/NYCPlanning/db-pluto) | [db-pluto/wiki](https://github.com/NYCPlanning/db-pluto/wiki) | ✅ | ✅
+Zoning Tax Lots Database | ZTL | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [db-zoningtaxlots/wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅ | ✅
 Developments Database | DevDB / HousingDB | [db-developments](https://github.com/NYCPlanning/db-developments) | [db-developments/wiki](https://github.com/NYCPlanning/db-developments/wiki) | ✅| 🚫
 Capital Projects Database | CPDB | [db-cpdb](https://github.com/NYCPlanning/db-cpdb) | [db-cpdb/wiki](https://github.com/NYCPlanning/db-cpdb/wiki) | ✅ | 🚫
-Community Board Budget Requests | CBBR | [db-cbbr](https://github.com/NYCPlanning/db-cbbr) | | ✅ | 🚫
+Community Board Budget Requests | CBBR | [db-cbbr](https://github.com/NYCPlanning/db-cbbr) | | ✅ | ✅
 City Owned and Leased Properties Database | COLP | [db-colp](https://github.com/NYCPlanning/db-colp) | [db-colp/wiki](https://github.com/NYCPlanning/db-colp/wiki) | ✅ | 🚫
 Facilities Database | FacDB | [db-facilities](https://github.com/NYCPlanning/db-facilities) | [db-facilities/wiki](https://github.com/NYCPlanning/db-facilities/wiki) | ✅ | 🚫
 Known Projects Database | KPDB | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [db-knownprojects/wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅ | 🚫
