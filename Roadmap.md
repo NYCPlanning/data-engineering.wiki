@@ -3,8 +3,8 @@
 ## Milestones
 - [x] start the mono repo
 - [ ] build primary data products in mono repo
-- [ ] implement new Extract and Load process
-- [ ] implement new Transform process
+- [ ] implement a standardized Extract and Load process
+- [ ] implement a standardized Transform process
 - [ ] ...
 - [ ] Celebrate!
 
