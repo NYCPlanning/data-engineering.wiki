@@ -12,7 +12,7 @@ Facilities Database | FacDB | [db-facilities](https://github.com/NYCPlanning/db-
 Known Projects Database | KPDB | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [db-knownprojects/wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅ | 🚫
 Template Database | TDB | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) | | ✅ | ✅
 
-> Note: If a data product is being built and maintained in the mono repo, consider archiving the original dataset-specific repo.
+> 🚧 If a data product is being built and maintained in the mono repo, consider archiving the original dataset-specific repo.
 
 ***
 
