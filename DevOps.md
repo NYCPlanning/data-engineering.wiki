@@ -4,7 +4,7 @@
 - [data-engineering-qaqc](https://github.com/NYCPlanning/data-engineering-qaqc)
 
 We now use the `data-engineering` repo to build all data products and `data-engineering-qaqc` to generate a website for data QAQC. Previously, every data product had it's own repo.
-> :construction: This `data-engineering` repo is a work in progress. Although we've consolidated our primary data products and archived their repos, there are many others that are still maintained and built in their own repos.
+> :construction: Although we've consolidated our primary data products and archived their repos, there are many others that are still maintained and built in their own repos.
 
 ## Local setup
 
