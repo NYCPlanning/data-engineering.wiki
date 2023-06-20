@@ -6,6 +6,12 @@
 We now use the `data-engineering` repo to build all data products and `data-engineering-qaqc` to generate a website for data QAQC. Previously, every data product had it's own repo.
 > :construction: Although we've consolidated our primary data products and archived their repos, there are many others that are still maintained and built in their own repos.
 
+## Building data products
+
+We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`.
+
+For some datasets, we use the [Data Engineering QAQC website](https://edm-data-engineering.nycplanningdigital.com/?page=Home) to review build outputs.
+
 ## Local setup
 
 Generally, these are the programs we use for local development:
