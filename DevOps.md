@@ -10,7 +10,7 @@ We now use the `data-engineering` repo to build all data products and `data-engi
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`.
 
-For some datasets, we use the [Data Engineering QAQC website](https://edm-data-engineering.nycplanningdigital.com/?page=Home) to review build outputs.
+For some data products, we use the [Data Engineering QAQC website](https://edm-data-engineering.nycplanningdigital.com/?page=Home) to review build outputs.
 
 ## Local setup
 
