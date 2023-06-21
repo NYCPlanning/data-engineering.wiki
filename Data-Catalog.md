@@ -16,7 +16,7 @@ Template Database | TDB | [db-template-repo](https://github.com/NYCPlanning/db-t
 
 If a data product is not in the mono repo, it can be found in it's own repo with the name `db-dataproductname`.
 
-> ⚠️ If a data product is built and maintained in the mono repo, consider archiving the original dataset-specific repo.
+> ⚠️⚠️ If a data product is built and maintained in the mono repo, consider archiving the original dataset-specific repo.
 
 ***
 
