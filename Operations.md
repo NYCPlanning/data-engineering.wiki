@@ -1,9 +1,19 @@
+## Planning work
+
+We use a few channels to communicate and plan work:
+- the Data Engineering team channel in Microsoft Teams
+- issues in our repos
+- the Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
+
+> :construction: Our github project is new and is a potential replacement for Zenhub.
+
 ## Repos
 
 Previously, every data product the team built had it's own repo. We now use:
 - [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products
 - [`data-engineering-qaqc`](https://github.com/NYCPlanning/data-engineering-qaqc) to generate a website for data QAQC
 - [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage
+- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
 
@@ -58,6 +68,6 @@ In order to manage python packages for each data product codebase or repo, we of
 
 - python database connections: [[Gitlab orchestration_utils](https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py)](<https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py>)
 - to describe important considerations/gotchas for the languages we use
-  - bash: `[set -e](http://mywiki.wooledge.org/BashFAQ/105)`, ...
+  - bash: [`set -e`](http://mywiki.wooledge.org/BashFAQ/105), ...
   - python: pyenv, ...
   - sql: postgres, [[Boosting PostGIS Performance](https://symphony.is/blog/boosting-postgis-performance)](<https://symphony.is/blog/boosting-postgis-performance>), ...
