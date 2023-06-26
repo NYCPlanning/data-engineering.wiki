@@ -1,11 +1,11 @@
 ## Repos
 
-- [data-engineering](https://github.com/NYCPlanning/data-engineering)
-- [data-engineering-qaqc](https://github.com/NYCPlanning/data-engineering-qaqc)
+Previously, every data product the team built had it's own repo. We now use:
+- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products
+- [`data-engineering-qaqc`](https://github.com/NYCPlanning/data-engineering-qaqc) to generate a website for data QAQC
+- [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage
 
-We now use the `data-engineering` repo to build all data products and `data-engineering-qaqc` to generate a website for data QAQC. Previously, every data product had it's own repo.
-
-> :construction: Although we've consolidated our primary data products and archived their repos, there are many others that are still maintained and built in their own repos.
+> :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
 
 ## Building data products
 
