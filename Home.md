@@ -12,21 +12,21 @@ The data we produce are used by planners and civic technologists alike in analys
 
 ## Our mission
 
-### *Product*
+### Product
 
-#### Create and release **high quality public datasets** about NYC
+Create and release **high quality public datasets** about NYC
 
-### *Operation*
+### Operation
 
-#### Build highly **transparent and automated** data pipelines using **open source technologies**
+Build highly **transparent and automated** data pipelines using **open source technologies**
 
-### *Ecosystem*
+### Ecosystem
 
-#### Offer more than just data, but also comprehensive **documentation and metadata**
+Offer more than just data, but also comprehensive **documentation and metadata**
 
-### *Community*
+### Community
 
-#### **Bring people together** across teams and agencies to share data and to learn from each other
+**Bring people together** across teams and agencies to share data and to learn from each other
 
 ***
 
