@@ -28,6 +28,22 @@ For some data products, we use the [Data Engineering QAQC website](https://edm-d
 1. Ensure source data ...
 2. ...
 
+## Github use
+
+We have a single `main` branch and many feature branches. Feature branches are merged to `main` via reviewed Pull Requests.
+
+In the interests of more informative and atomic commits on `main`, we strongly encourage rebasing commits before seeking review and/or squashing commits when merging to `main`.
+
+### Rebasing a feature branch
+
+1. Reset the local copy of the feature branch via `git reset --soft main`
+2. Commit changes
+3. Force push the new feature branch commits via `git push --force-with-lease`
+
+### Squashing for a merge commit
+
+When merging a feature branch, use the `Squash and merge` option in the PR.
+
 ## Local setup
 
 Generally, these are the programs we use for local development:
