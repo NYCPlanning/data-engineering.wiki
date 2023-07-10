@@ -1,6 +1,6 @@
 ## Primary data products
 
-Full Name | Common Name | Repo URL | Wiki URL | Code in monorepo | Builds in monorepo
+Full Name | Short Name | Repo URL | Wiki URL | Code in monorepo | Builds in monorepo
 -- | -- | -- | -- | -- | --
 Primary Land Use Tax Lot Output | PLUTO | [db-pluto](https://github.com/NYCPlanning/db-pluto) | [db-pluto/wiki](https://github.com/NYCPlanning/db-pluto/wiki) | ✅ | ✅
 Zoning Tax Lots Database | ZTL | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [db-zoningtaxlots/wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅ | ✅
@@ -10,6 +10,7 @@ Community Board Budget Requests | CBBR | [db-cbbr](https://github.com/NYCPlannin
 City Owned and Leased Properties Database | COLP | [db-colp](https://github.com/NYCPlanning/db-colp) | [db-colp/wiki](https://github.com/NYCPlanning/db-colp/wiki) | ✅ | 🚫
 Facilities Database | FacDB | [db-facilities](https://github.com/NYCPlanning/db-facilities) | [db-facilities/wiki](https://github.com/NYCPlanning/db-facilities/wiki) | ✅ | 🚫
 Known Projects Database | KPDB | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [db-knownprojects/wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅ | 🚫
+ZAP Open Data | | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata) | [db-zap-opendata/wiki](https://github.com/NYCPlanning/db-zap-opendata/wiki) | 🚫 | 🚫
 Template Database | TDB | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) | | ✅ | ✅
 
 ## Other data products
