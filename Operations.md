@@ -36,6 +36,8 @@ In the interests of more informative and atomic commits on `main`, we strongly e
 
 ### Rebasing a feature branch
 
+> :construction: Steps below are for resetting a feature branch. Will update this after a team chat about rebase workflow(s).
+
 1. Reset the local copy of the feature branch via `git reset --soft main`
 2. Commit changes
 3. Force push the new feature branch commits via `git push --force-with-lease`
@@ -78,12 +80,12 @@ In order to manage python packages for each data product codebase or repo, we of
 - [Gitlab data infrastructure](https://about.gitlab.com/handbook/business-technology/data-team/platform/infrastructure/)
 - [Column names as contracts](https://emilyriederer.netlify.app/post/column-name-contracts/)
 
-## Other considerations
+## Other noteworthy things
 
-...
-
-- python database connections: [Gitlab orchestration_utils](https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py)
-- to describe important considerations/gotchas for the languages we use
-  - bash: [`set -e`](http://mywiki.wooledge.org/BashFAQ/105), ...
-  - python: pyenv, ...
-  - sql: postgres, [Boosting PostGIS Performance](https://symphony.is/blog/boosting-postgis-performance), ...
+- python database connections
+  - [Gitlab orchestration_utils](https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py)
+  - pyenv
+- sql
+  - [Boosting PostGIS Performance](https://symphony.is/blog/boosting-postgis-performance)
+- bash
+  - raising errors with [`set -e`](http://mywiki.wooledge.org/BashFAQ/105)
