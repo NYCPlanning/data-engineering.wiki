@@ -5,8 +5,6 @@ We use a few channels to communicate and plan work:
 - issues in our repos
 - the Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
 
-> :construction: Our github project is new and is a potential replacement for Zenhub.
-
 ## Repos
 
 Previously, every data product the team built had it's own repo. We now use:
