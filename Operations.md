@@ -1,10 +1,3 @@
-## Planning work
-
-We use a few channels to communicate and plan work:
-- the Data Engineering team channel in Microsoft Teams
-- issues in our repos
-- the Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
-
 ## Repos
 
 Previously, every data product the team built had it's own repo. We now use:
@@ -15,9 +8,16 @@ Previously, every data product the team built had it's own repo. We now use:
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
 
+## Planning and tracking work
+
+We generally use these channels of communication to plan and track work:
+- [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
+- issues in repos
+- Data Engineering Microsoft Teams channel
+
 ## Building data products
 
-We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`.
+We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
 
 For some data products, we use the [Data Engineering QAQC website](https://edm-data-engineering.nycplanningdigital.com/?page=Home) to review build outputs.
 
