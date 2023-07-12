@@ -10,10 +10,12 @@ Previously, every data product the team built had it's own repo. We now use:
 
 ## Planning and tracking work
 
-We generally use these channels of communication to plan and track work:
-- [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
-- issues in repos
-- Data Engineering Microsoft Teams channel
+To plan and track work, we generally use:
+- [Data Engineering](https://github.com/orgs/NYCPlanning/projects/27) github project
+- Issues in repos
+- Microsoft Teams channel named Data Engineering
+
+Our [Data Engineering](https://github.com/orgs/NYCPlanning/projects/27) github project focuses on Issues rather than Issues and PRs. We primarily use it to indicate the priority, status, and planned sprint of an Issue. There are different views (boards, tables, roadmaps) of the same set of Issues to focus on specific aspects of them.
 
 ## Building data products
 
