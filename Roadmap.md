@@ -13,7 +13,7 @@ So far, our ideas for features and changes fall into these general buckets:
 
 ## Milestones
 - [x] start the mono repo
-- [ ] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in mono repo
+- [ ] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
 - [ ] implement a standardized Extract and Load process
 - [ ] implement a standardized Transform process
 - [ ] ...
