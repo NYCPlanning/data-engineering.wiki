@@ -1,10 +1,10 @@
 ## Overview
 
-This is a long-term vision to improve our infrastructure without major disruptions to our data product releases and operations.
+This is a long-term vision to improve our infrastructure and operations without major disruptions to our data products.
 
-The ideas here will inform the tasks and details found in the [Data Engineering project](https://github.com/orgs/NYCPlanning/projects/27) within this repo.
+The ideas and notes here inform the tasks found in the [Data Engineering project](https://github.com/orgs/NYCPlanning/projects/27) within this repo.
 
-So far, our ideas for features and changes fall into these general buckets:
+So far, our ideas for changes and features fall into these general buckets:
 * warehouse (and build engine - prod/dev environments, etc - maybe overall storage architecture in general)
 * rework of data library
 * refactoring of data products (bash -> python, reduce inconsistencies across data products, dbt, etc)
