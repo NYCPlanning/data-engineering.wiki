@@ -1,4 +1,4 @@
-# Roadmap
+## Overview
 
 This is a long-term vision to improve our infrastructure without major disruptions to our data product releases and operations.
 
@@ -52,7 +52,7 @@ So far, desired features/changes fall into these general buckets:
   - variety of dataset handoff process to GIS, OSE, Capital Planning, etc.
   - lack of data lineage, end-to-end testing
 
-## Whiteboard images
+## Whiteboard pictures
 - Current state
   - ![IMG20230516171646](https://github.com/NYCPlanning/edm-overview/assets/7444289/8b495b3f-757c-4d7f-9854-5f962943255c)
 - Desired state
