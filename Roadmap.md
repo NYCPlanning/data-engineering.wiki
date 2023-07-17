@@ -13,7 +13,7 @@ So far, desired features/changes fall into these general buckets:
 
 ## Milestones
 - [x] start the mono repo
-- [ ] build primary data products in mono repo
+- [ ] build all primary data products in mono repo
 - [ ] implement a standardized Extract and Load process
 - [ ] implement a standardized Transform process
 - [ ] ...
