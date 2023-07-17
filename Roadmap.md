@@ -1,5 +1,16 @@
 # Roadmap
 
+This is a long-term vision to improve our infrastructure without major disruptions to our data product releases and operations.
+
+The ideas here inform the short-term work and details which can be found in the [Data Engineering project](https://github.com/orgs/NYCPlanning/projects/27) within this repo.
+
+So far, desired features/changes fall into these general buckets:
+* warehouse (and build engine - prod/dev environments, etc - maybe overall storage architecture in general)
+* rework of data library
+* refactoring of data products (bash -> python, reduce inconsistencies across data products, dbt, etc)
+* orchestration/compute resources (obviously not the same thing but pretty entangled)
+* expanding qaqc tools (source data qcing being at the top of the list for me. Possibly blocked by our desired re-working of data library)
+
 ## Milestones
 - [x] start the mono repo
 - [ ] build primary data products in mono repo
