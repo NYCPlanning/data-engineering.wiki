@@ -38,7 +38,7 @@ In the interests of more informative and atomic commits on `main`, we strongly e
 
 ### Pull Requests
 
-- Open a draft PR early in the process. Stubs are okay for the PR description but have a descriptive title and at least a stub or link to an issue with relevant information.
+- Open a draft PR early in the development process. Stubs are okay for the PR description but a descriptive title and at least a stub or link to an issue with relevant information is helpful for reviewers.
 - Request input on specific bits of code whenever you'd like during development process. It's easiest to do this on lines of code in the PR diffs. For higher-level brainstorms, starting a conversation in an issue or in Teams might be easier in order to organize the conversation and not overly clutter the PR.
 - Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
 - Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
