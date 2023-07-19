@@ -30,9 +30,23 @@ For some data products, we use the [Data Engineering QAQC website](https://edm-d
 
 ## Github use
 
+### Branches
+
 We have a single `main` branch and many feature branches. Feature branches are merged to `main` via reviewed Pull Requests.
 
 In the interests of more informative and atomic commits on `main`, we strongly encourage rebasing commits before seeking review and/or squashing commits when merging to `main`.
+
+### Pull Requests
+
+Our norms around PRs are:
+
+- Open a draft PR early in the process. Stubs are okay for the PR description but have a descriptive title and at least a stub or link to an issue with relevant information.
+
+- Request input on specific bits of code whenever you'd like during development process. It's easiest to do this on lines of code in the PR diffs. For higher-level brainstorms, starting a conversation in an issue or in Teams might be easier in order to organize the conversation and not overly clutter the PR.
+
+- Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
+
+- Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
 
 ### Rebasing a feature branch
 
