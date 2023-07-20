@@ -17,7 +17,7 @@ So far, our ideas for changes and features fall into these general buckets:
 - [ ] implement a standardized Extract and Load process
 - [ ] implement a standardized Transform process
 - [ ] ...
-- [ ] Celebrate!
+- [ ] Celebrate! 🎊
 
 ## Desired state
 - We want data engineering infrastructure that:
@@ -25,7 +25,7 @@ So far, our ideas for changes and features fall into these general buckets:
   - reduces time spent performing updates and QA of datasets
   - standardizes the approaches and code used to build datasets
 
-- The data pipeline we imagine may do the following:
+- The data platform we imagine may do the following:
   - extract source data and store it
   - load source data to a persistent data warehouse
   - transform data in the data warehouse to build data products
