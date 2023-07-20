@@ -12,7 +12,7 @@ So far, our ideas for changes and features fall into these general buckets:
 - refactoring of data products
   - bash -> python
   - reduce inconsistencies across data products, dbt, etc
-- rework of data library
+- reworking or replacement of data library
 - orchestration and compute resources
 
 ## Milestones
