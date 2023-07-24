@@ -17,6 +17,8 @@ To plan and track work, we generally use:
 
 Our [Data Engineering](https://github.com/orgs/NYCPlanning/projects/27) github project focuses on Issues rather than Issues and PRs. We primarily use it to indicate the priority, status, and planned sprint of an Issue. There are different views (boards, tables, roadmaps) of the same set of Issues to focus on specific aspects of them.
 
+We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to document our quarterly priorities in relation to our [Mission](https://github.com/NYCPlanning/data-engineering/wiki#our-mission).
+
 ## Building data products
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
