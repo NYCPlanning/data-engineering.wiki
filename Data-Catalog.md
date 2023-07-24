@@ -1,6 +1,6 @@
 ## Primary data products
 
-| Full Name            | Short Name        | Repo URL                                                            | Wiki URL                                                                      | Code copied to monorepo | Builds in monorepo |
+| Full Name            | Common Name        | Repo URL                                                            | Wiki URL                                                                      | Code copied to monorepo | Builds in monorepo |
 | ----------------------------------------- | ----------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------- | ------------------ |
 | Developments Database                     | DevDB / HousingDB | [db-developments](https://github.com/NYCPlanning/db-developments)   | [db-developments/wiki](https://github.com/NYCPlanning/db-developments/wiki)   | ✅                       | ✅                  |
 | City Owned and Leased Properties Database | COLP              | [db-colp](https://github.com/NYCPlanning/db-colp)                   | [db-colp/wiki](https://github.com/NYCPlanning/db-colp/wiki)                   | ✅                       | ✅                  |
