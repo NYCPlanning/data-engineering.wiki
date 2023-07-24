@@ -39,7 +39,7 @@ For some data products, we use the [Data Engineering QAQC website](https://edm-d
 
 We have a single `main` branch and many feature branches. Feature branches are merged to `main` via reviewed Pull Requests.
 
-In order to have more atomic and meaningful commits on `main`, we strongly encourage rebasing or squashing commits before seeking review and/or when merging to `main`.
+In order to have more atomic and meaningful commits on `main`, we strongly encourage rebasing or squashing commits when merging to `main`.
 
 ### Pull Requests
 
