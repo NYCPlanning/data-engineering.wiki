@@ -5,14 +5,14 @@ This is a long-term vision to improve our infrastructure and operations without 
 The ideas and notes here inform the tasks found in the [Data Engineering project](https://github.com/orgs/NYCPlanning/projects/27) within this repo.
 
 So far, our ideas for changes and features fall into these general buckets:
-- data warehouse
-  - including build engine - prod/dev environments, etc - maybe data storage architecture in general
-- expanding QAQC tools
-  - source data QAQC being especially valuable, possibly blocked by our desired re-working of data library
-- refactoring of data products
+- refactor of data products
   - bash -> python
-  - reduce inconsistencies across data products, dbt, etc
-- reworking or replacement of data library
+  - reduce inconsistencies across data products using dbt, etc
+- expansion of QAQC tools
+  - especially source data QAQC, but that's possibly blocked by the reworking of data library
+- data warehouse
+  - including build engine, prod/dev environments, and maybe data storage architecture in general
+- rework or replacement of data library
 - orchestration and compute resources
 
 ## Milestones
