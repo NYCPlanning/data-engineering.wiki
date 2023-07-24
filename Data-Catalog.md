@@ -1,6 +1,6 @@
 ## Primary data products
 
-Full Name | Short Name | Repo URL | Wiki URL | Code in monorepo | Builds in monorepo
+Full Name | Short Name | Repo URL | Wiki URL | Code copied to monorepo | Builds in monorepo
 -- | -- | -- | -- | -- | --
 Primary Land Use Tax Lot Output | PLUTO | [db-pluto](https://github.com/NYCPlanning/db-pluto) | [db-pluto/wiki](https://github.com/NYCPlanning/db-pluto/wiki) | ✅ | ✅
 Zoning Tax Lots Database | ZTL | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [db-zoningtaxlots/wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅ | 🚫
