@@ -18,8 +18,14 @@ So far, our ideas for changes and features fall into these general buckets:
 ## Milestones
 - [x] start the mono repo
 - [ ] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
+- [ ] use some amount of common code in all builds
+- [ ] use the QAQC app to inspect source data
+- [ ] build an MVP data warehouse
+- [ ] Celebrate! 🎊
+- [ ] ...
 - [ ] implement a standardized Extract and Load process
 - [ ] implement a standardized Transform process
+- [ ] Celebrate! 🎊
 - [ ] ...
 - [ ] Celebrate! 🎊
 
