@@ -39,7 +39,7 @@ For some data products, we use the [Data Engineering QAQC website](https://edm-d
 
 We have a single `main` branch and many feature branches. Feature branches are merged to `main` via reviewed Pull Requests.
 
-In the interests of more informative and atomic commits on `main`, we strongly encourage rebasing commits before seeking review and/or squashing commits when merging to `main`.
+In order to have more atomic and meaningful commits on `main`, we strongly encourage rebasing or squashing commits before seeking review and/or when merging to `main`.
 
 ### Pull Requests
 
@@ -48,15 +48,17 @@ In the interests of more informative and atomic commits on `main`, we strongly e
 - Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
 - Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
 
-### Rebasing a feature branch
+### Rebasing
 
-> :construction: Steps below are for resetting a feature branch. Will update this after a team chat about rebase workflow(s).
+> :construction: Will update this after team chats about rebase workflows.
+
+### Resetting
 
 1. Reset the local copy of the feature branch via `git reset --soft main`
 2. Commit changes
 3. Force push the new feature branch commits via `git push --force-with-lease`
 
-### Squashing for a merge commit
+### Squashing
 
 When merging a feature branch, use the `Squash and merge` option in the PR.
 
