@@ -1,13 +1,3 @@
-## Repos
-
-Previously, every data product the team built had it's own repo. We now use:
-- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products
-- [`data-engineering-qaqc`](https://github.com/NYCPlanning/data-engineering-qaqc) to generate a website for data QAQC
-- [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage
-- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
-
-> :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
-
 ## Planning and tracking work
 
 To plan and track work, we generally use:
@@ -19,6 +9,16 @@ Our [Data Engineering](https://github.com/orgs/NYCPlanning/projects/27) github p
 
 We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to document our quarterly priorities in relation to our [Mission](https://github.com/NYCPlanning/data-engineering/wiki#our-mission).
 
+## Repos
+
+Previously, every data product the team built had it's own repo. We now use:
+- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products
+- [`data-engineering-qaqc`](https://github.com/NYCPlanning/data-engineering-qaqc) to generate a website for data QAQC
+- [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage
+- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
+
+> :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
+
 ## Building data products
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
@@ -27,8 +27,11 @@ For some data products, we use the [Data Engineering QAQC website](https://edm-d
 
 ### Steps
 
-1. Ensure source data ...
+1. Ensure source data is ...
 2. ...
+3. Share build output
+
+> :construction: Although we've consolidated our primary data products and begun standardizing their build processes, there are some that are still very unique and/or built in their own repos.
 
 ## Github use
 
