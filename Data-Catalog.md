@@ -10,7 +10,7 @@
 | Zoning Tax Lots Database                  | ZTL               | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [db-zoningtaxlots/wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅                       | 🚫                  |
 | Capital Projects Database                 | CPDB              | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   | [db-cpdb/wiki](https://github.com/NYCPlanning/db-cpdb/wiki)                   | ✅                       | 🚫                  |
 | Known Projects Database                   | KPDB              | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [db-knownprojects/wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅                       | 🚫                  |
-| ZAP Open Data                             |                   | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata)   | [db-zap-opendata/wiki](https://github.com/NYCPlanning/db-zap-opendata/wiki)   | 🚫                       | 🚫                  |
+| ZAP Open Data                             | ZAP               | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata)   | [db-zap-opendata/wiki](https://github.com/NYCPlanning/db-zap-opendata/wiki)   | 🚫                       | 🚫                  |
 | Template Database                         | TDB               | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) |                                                                               | ✅                       | ✅                  |
 
 ## Other data products
