@@ -100,7 +100,6 @@ In order to manage python packages for each data product codebase or repo, we of
 
 - python
   - sql database connections ([Gitlab orchestration_utils example](https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py))
-  - pyenv
 - sql
   - [Boosting PostGIS Performance](https://symphony.is/blog/boosting-postgis-performance)
 - bash
