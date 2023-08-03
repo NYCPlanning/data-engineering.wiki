@@ -12,7 +12,7 @@ We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/
 ## Repos
 
 Previously, every data product the team built had it's own repo. We now use:
-- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products
+- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products and the [QAQC app](https://de-qaqc.nycplanningdigital.com/)
 - [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage
 - [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
 
