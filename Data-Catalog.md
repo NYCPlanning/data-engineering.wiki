@@ -10,8 +10,8 @@
 | Known Projects Database                   | KPDB              | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) | [wiki](https://github.com/NYCPlanning/db-knownprojects/wiki) | ✅                       | ✅                  |
 | Population Fact Finder                    | PFF               | [db-factfinder](https://github.com/NYCPlanning/db-factfinder)       | [wiki](https://github.com/NYCPlanning/db-zap-opendata/wiki)  | ✅                       | ✅                  |
 | Primary Land Use Tax Lot Output           | PLUTO             | [db-pluto](https://github.com/NYCPlanning/db-pluto)                 | [wiki](https://github.com/NYCPlanning/db-pluto/wiki)         | ✅                       | ✅                  |
-| Zoning Tax Lots Database                  | ZTL               | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅                       | 🚫                  |
-| ZAP Open Data                             | ZAP               | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata)   | [wiki](https://github.com/NYCPlanning/db-zap-opendata/wiki)  | 🚫                       | 🚫                  |
+| Zoning Tax Lots Database                  | ZTL               | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) | [wiki](https://github.com/NYCPlanning/db-zoningtaxlots/wiki) | ✅                       | ✅                  |
+| ZAP Open Data                             | ZAP               | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata)   | [wiki](https://github.com/NYCPlanning/db-zap-opendata/wiki)  | ✅                       | ✅                  |
 | Template Database                         | TDB               | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) |                                                              | ✅                       | ✅                  |
 
 ## Other data products
