@@ -10,15 +10,15 @@ So far, our ideas for changes and features fall into these general buckets:
   - reduce inconsistencies across data products using dbt, etc
 - expansion of QAQC tools
   - especially source data QAQC, but that's possibly blocked by the reworking of data library
-- data architecture
+- data platform
   - including build engine, prod/dev environments, and maybe data storage architecture in general
 - rework or replacement of data library
 - orchestration and compute resources
 
 ## Milestones
 - [x] start the mono repo
-- [ ] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
-- [ ] use some amount of common code in all builds
+- [x] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
+- [x] use some amount of common code in all builds
 - [ ] use the QAQC app to inspect source data
 - [ ] build an MVP data warehouse
 - [ ] Celebrate! 🎊
