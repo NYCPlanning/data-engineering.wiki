@@ -82,6 +82,16 @@ In order to manage python packages for each data product codebase or repo, we of
 
 ## Style guides
 
+We use [`black`](https://black.readthedocs.io/en/stable/) and [`sqlfluff`](https://docs.sqlfluff.com/en/stable/index.html) to lint and format our python and SQL code.
+
+```bash
+black --diff --color --check directory/file.py
+black directory/file.py
+
+sqlfluff lint directoryfile.sql
+sqlfluff fix directoryfile.sql
+```
+
 ### Code
 
 - [Google python](https://google.github.io/styleguide/pyguide.html)
