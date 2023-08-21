@@ -10,7 +10,7 @@ So far, our ideas for changes and features fall into these general buckets:
   - reduce inconsistencies across data products using dbt, etc
 - expansion of QAQC tools
   - especially source data QAQC, but that's possibly blocked by the reworking of data library
-- data warehouse
+- data architecture
   - including build engine, prod/dev environments, and maybe data storage architecture in general
 - rework or replacement of data library
 - orchestration and compute resources
@@ -36,7 +36,7 @@ So far, our ideas for changes and features fall into these general buckets:
   - standardizes the approaches and code used to build datasets
 
 - The data platform we imagine may do the following:
-  - extract source data and store it
+  - extract store unstructured source data
   - load source data to a persistent data warehouse
   - transform data in the data warehouse to build data products
 
