@@ -40,7 +40,7 @@ So far, our ideas for changes and features fall into these general buckets:
   - load source data to a persistent data warehouse
   - transform data in the data warehouse to build data products
 
-## Current state
+## Starting state
 - Our current data engineering infrastructure:
   - extracts and transforms source data before storing it as a sql dump file
   - often uses a temporary database to build a dataset
