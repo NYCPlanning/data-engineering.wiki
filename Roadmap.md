@@ -5,7 +5,7 @@ This is a long-term vision to improve Data Engineering infrastructure and operat
 These ideas and note inform some of the tasks in [our team project](https://github.com/orgs/NYCPlanning/projects/27).
 
 ## Starting state
-- Our current data engineering infrastructure:
+- Our current data engineering infrastructure
   - extracts and transforms source data before storing it as a sql dump file
   - often uses a temporary database to build a dataset
   - relies heavily on long bash scripts which call python and sql files
