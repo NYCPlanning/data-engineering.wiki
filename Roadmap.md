@@ -48,6 +48,12 @@ So far, our ideas for changes and features fall into these general buckets of wo
 - use of orchestration and compute resources
   - e.g. airflow
 
+Some things we've discussed recently and likely want to do
+- for each data product, list a primary data engineer
+- reclaim the term "recipe" to be a data product's build instructions
+- start a Data Catalog to list and detail our data products
+- ensure Data Dictionaries are defined before and are inputs to builds
+
 ## Milestones
 - [x] start the mono repo
 - [x] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
@@ -73,5 +79,7 @@ So far, our ideas for changes and features fall into these general buckets of wo
   - ![IMG20230516171646](https://github.com/NYCPlanning/edm-overview/assets/7444289/8b495b3f-757c-4d7f-9854-5f962943255c)
 - Desired state
   - ![IMG20230517170648](https://github.com/NYCPlanning/edm-overview/assets/7444289/5f55d583-8e19-4f25-a599-cae2cd2860d8)
+- output folder structure
+  - ![MicrosoftTeams-image](https://github.com/NYCPlanning/data-engineering/assets/7444289/a96eff67-5474-4d9f-97ad-6d6b49d1d6bf)
 
 </details>
