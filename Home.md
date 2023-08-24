@@ -1,5 +1,3 @@
-# 🚧 This mono repo and its wiki are new and very in-progress
-
 ## About us
 
 Data Engineering is a team of technologists within the NYC Department of City Planning’s Enterprise Data Management (EDM) group.
