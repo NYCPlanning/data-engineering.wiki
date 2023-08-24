@@ -55,17 +55,23 @@ So far, our ideas for changes and features fall into these general buckets of wo
 - [ ] standardize build output folder structure in Digital Ocean
 - [ ] implement a Build, QA, Promote workflow for data products
 - [ ] use the QA app to inspect source data
-- [ ] build an MVP data warehouse
 - [ ] Celebrate! 🎊
+- [ ] build an MVP data warehouse
 - [ ] ...
 - [ ] implement a standardized Extract and Load process
 - [ ] implement a standardized Transform process
 - [ ] Celebrate! 🎊
 - [ ] ...
 - [ ] Celebrate! 🎊
+- [ ] Celebrate! 🎊
 
-## Whiteboard pictures
+---
+<details>
+<summary>Whiteboard pictures</summary>
+
 - Current state
   - ![IMG20230516171646](https://github.com/NYCPlanning/edm-overview/assets/7444289/8b495b3f-757c-4d7f-9854-5f962943255c)
 - Desired state
   - ![IMG20230517170648](https://github.com/NYCPlanning/edm-overview/assets/7444289/5f55d583-8e19-4f25-a599-cae2cd2860d8)
+
+</details>

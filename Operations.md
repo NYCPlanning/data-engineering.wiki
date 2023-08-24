@@ -113,3 +113,4 @@ sqlfluff fix directoryfile.sql
   - [Boosting PostGIS Performance](https://symphony.is/blog/boosting-postgis-performance)
 - bash
   - raising errors with [`set -e`](http://mywiki.wooledge.org/BashFAQ/105)
+- github [Emoji-Cheat-Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
