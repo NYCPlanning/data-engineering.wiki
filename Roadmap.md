@@ -1,33 +1,28 @@
 ## Overview
 
-This is a long-term vision to improve our infrastructure and operations without major disruptions to our data products.
+This is a long-term vision to improve Data Engineering infrastructure and operations without major disruptions to our data product releases.
 
-The ideas and notes here inform the tasks found in the [Data Engineering project](https://github.com/orgs/NYCPlanning/projects/27) within this repo.
+These ideas and note inform some of the tasks in [our team project](https://github.com/orgs/NYCPlanning/projects/27).
 
-So far, our ideas for changes and features fall into these general buckets:
-- refactor of data products
-  - bash -> python
-  - reduce inconsistencies across data products using dbt, etc
-- expansion of QA tools
-  - especially source data QA, but that's possibly blocked by the reworking of data library
-- data platform
-  - including build engine, prod/dev environments, and maybe data storage architecture in general
-- rework or replacement of data library
-- orchestration and compute resources
-
-## Milestones
-- [x] start the mono repo
-- [x] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
-- [x] use some amount of common code in all builds
-- [ ] use the QA app to inspect source data
-- [ ] build an MVP data warehouse
-- [ ] Celebrate! 🎊
-- [ ] ...
-- [ ] implement a standardized Extract and Load process
-- [ ] implement a standardized Transform process
-- [ ] Celebrate! 🎊
-- [ ] ...
-- [ ] Celebrate! 🎊
+## Starting state
+- Our current data engineering infrastructure:
+  - extracts and transforms source data before storing it as a sql dump file
+  - often uses a temporary database to build a dataset
+  - relies heavily on long bash scripts which call python and sql files
+  - is spread across dozens of repos
+- Pros
+  - rigorous versioning of archived source data
+  - flexibility/stability of isolated build processes
+  - python and sql are mature, popular languages
+  - already very cloud-based
+- Cons
+  - maintenance of many repos
+  - cognitive costs of inconsistency across pipelines
+  - difficult to test pipelines before production runs
+  - long bash scripts
+  - post-build questions are hard to answer
+  - variety of dataset handoff process to GIS, OSE, Capital Planning, etc.
+  - lack of data lineage, end-to-end testing
 
 ## Desired state
 - We want data engineering infrastructure that:
@@ -40,27 +35,34 @@ So far, our ideas for changes and features fall into these general buckets:
   - load source data to a persistent data warehouse
   - transform data in the data warehouse to build data products
 
-## Starting state
-- Our current data engineering infrastructure:
-  - extracts and transforms source data before storing it as a sql dump file
-  - often uses a temporary database to build a dataset
-  - relies heavily on long bash scripts which call python and sql files
-  - is spread across dozens of repos
+## Ideas
+So far, our ideas for changes and features fall into these general buckets of work:
+- refactor of data products
+  - bash -> python
+  - reduce inconsistencies across data products using dbt, etc
+- expansion of QA tools
+  - especially source data QA, but that's possibly blocked by the reworking of data library
+- design of our "data platform"
+  - including build engine, prod/dev environments, and maybe data storage architecture in general
+- rework or replacement of data library
+- use of orchestration and compute resources
+  - e.g. airflow
 
-- Pros
-  - rigorous versioning of archived source data
-  - flexibility/stability of isolated build processes
-  - python and sql are mature, popular languages
-  - already very cloud-based
-
-- Cons
-  - maintenance of many repos
-  - cognitive costs of inconsistency across pipelines
-  - difficult to test pipelines before production runs
-  - long bash scripts
-  - post-build questions are hard to answer
-  - variety of dataset handoff process to GIS, OSE, Capital Planning, etc.
-  - lack of data lineage, end-to-end testing
+## Milestones
+- [x] start the mono repo
+- [x] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
+- [x] use some amount of common code in all builds
+- [ ] standardize build output folder structure in Digital Ocean
+- [ ] implement a Build, QA, Promote workflow for data products
+- [ ] use the QA app to inspect source data
+- [ ] build an MVP data warehouse
+- [ ] Celebrate! 🎊
+- [ ] ...
+- [ ] implement a standardized Extract and Load process
+- [ ] implement a standardized Transform process
+- [ ] Celebrate! 🎊
+- [ ] ...
+- [ ] Celebrate! 🎊
 
 ## Whiteboard pictures
 - Current state
