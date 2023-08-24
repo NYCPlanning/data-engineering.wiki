@@ -1,8 +1,8 @@
 ## Overview
 
-This is a long-term vision to improve Data Engineering infrastructure and operations without major disruptions to our data product releases.
+This is a long-term vision to improve Data Engineering's infrastructure and operations without major disruptions to our data product releases.
 
-These ideas and note inform some of the tasks in [our team project](https://github.com/orgs/NYCPlanning/projects/27).
+These ideas and notes inform some of the tasks in [our team project](https://github.com/orgs/NYCPlanning/projects/27).
 
 ## Starting state
 - Our current data engineering infrastructure
