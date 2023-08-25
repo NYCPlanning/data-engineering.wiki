@@ -1,6 +1,6 @@
 ## Primary data products
 
-| Full Name                                 | Common Name       | Primary Engineer | Repo link                                                           |
+| Full Name                                 | Common Name       | Primary Engineer | Old Repo                                                           |
 | ----------------------------------------- | ----------------- | ---------------- | ------------------------------------------------------------------- |
 | Developments Database                     | DevDB / HousingDB | -                | [db-developments](https://github.com/NYCPlanning/db-developments)   |
 | Capital Projects Database                 | CPDB              | -                | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   |
