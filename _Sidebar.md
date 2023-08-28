@@ -5,7 +5,7 @@
 ## [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
 
 <details>
-<summary>Data Product pages</summary>
+<summary>Product pages</summary>
 
 - [CBBR](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CBBR)
 - [COLP](https://github.com/NYCPlanning/data-engineering/wiki/Product:-COLP)
