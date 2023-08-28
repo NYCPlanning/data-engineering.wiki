@@ -2,7 +2,7 @@
 
 ## [About us](https://github.com/NYCPlanning/data-engineering/wiki)
 
-## Data Catalog
+## [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
 
 <details>
 <summary>Data Products</summary>
