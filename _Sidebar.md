@@ -1,11 +1,11 @@
 # DCP Data Engineering
 
-## [About us](https://github.com/NYCPlanning/data-engineering/wiki)
+## [Home](https://github.com/NYCPlanning/data-engineering/wiki)
 
 ## [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
 
 <details>
-<summary>Data Products</summary>
+<summary>Data Product pages</summary>
 
 - [CBBR](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CBBR)
 - XXX
