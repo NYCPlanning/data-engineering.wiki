@@ -88,8 +88,8 @@ We use [`black`](https://black.readthedocs.io/en/stable/) and [`sqlfluff`](https
 black --diff --color --check directory/file.py
 black directory/file.py
 
-sqlfluff lint directoryfile.sql
-sqlfluff fix directoryfile.sql
+sqlfluff lint products/.../file.sql
+sqlfluff fix products/.../file.sql
 ```
 
 ### Code
