@@ -20,7 +20,7 @@ The zoning features are taken from the Department of City Planning NYC GIS Zonin
 # Building Zoning Tax Lots
 1. Data loading
 2. Trigger a build
-3. QAQC
+3. QA
 
 ***
 
