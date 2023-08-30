@@ -2,10 +2,10 @@
 
 | Full Name                                 | Common Name       | Primary Engineer | Old Repo                                                           |
 | ----------------------------------------- | ----------------- | ---------------- | ------------------------------------------------------------------- |
-| Developments Database                     | DevDB / HousingDB | -                | [db-developments](https://github.com/NYCPlanning/db-developments)   |
 | Capital Projects Database                 | CPDB              | -                | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   |
 | City Owned and Leased Properties Database | COLP              | -                | [db-colp](https://github.com/NYCPlanning/db-colp)                   |
 | Community Board Budget Requests           | CBBR              | -                | [db-cbbr](https://github.com/NYCPlanning/db-cbbr)                   |
+| Developments Database                     | DevDB / HousingDB | -                | [db-developments](https://github.com/NYCPlanning/db-developments)   |
 | Facilities Database                       | FacDB             | -                | [db-facilities](https://github.com/NYCPlanning/db-facilities)       |
 | Known Projects Database                   | KPDB              | -                | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) |
 | Population Fact Finder                    | PFF               | -                | [db-factfinder](https://github.com/NYCPlanning/db-factfinder)       |
