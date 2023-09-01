@@ -2,6 +2,8 @@
 
 [ADD OVERVIEW]
 
+[ADD DATA FLOW DIAGRAM]
+
 ## Primary table
 
 ### `templatedb`
