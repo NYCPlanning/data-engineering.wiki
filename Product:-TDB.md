@@ -1,8 +1,10 @@
 # Template Database
 
-[INSERT OVERVIEW]
+[ADD OVERVIEW]
 
 ## Primary table
+
+### `templatedb`
 
 Each row is a ...
 
@@ -10,7 +12,13 @@ There are XX columns.
 
 ## Secondary tables
 
-...
+### `templatedb_comunitydist`
+
+[ADD OVERVIEW]
+
+Each row is a ...
+
+There are XX columns.
 
 ## Source data
 
@@ -19,6 +27,12 @@ There are XX columns.
 ## Data Dictionary
 
 ...
+
+---
+
+## Details
+
+[EXPLAIN UNIQUE/NON-TRIVIAL METHODS]
 
 ---
 
