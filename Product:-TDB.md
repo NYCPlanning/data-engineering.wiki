@@ -41,6 +41,6 @@ There are XX columns.
 > This fictional data product is meant to be
 >
 > - an end-to-end test of our data platform
-> - an example of the things we'd like to see in all data products
+> - an example of the approaches we'd like to use in all data products
 
 ...
