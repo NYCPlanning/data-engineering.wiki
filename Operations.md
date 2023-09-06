@@ -3,6 +3,7 @@
 We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to detail our quarterly priorities and goals.
 
 To plan and track work, we generally use:
+
 - [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
 - Issues in our repos
 - Microsoft Teams channel named Data Engineering
@@ -10,6 +11,7 @@ To plan and track work, we generally use:
 Our github project focuses on Issues rather than both Issues and PRs. We use it to share the priority, status, and planned sprint of an Issue.
 
 We have these periodic meetings:
+
 - daily standup
 - biweekly sprint retro
 - monthly roadmap check-in
@@ -18,8 +20,9 @@ We have these periodic meetings:
 ## Repos
 
 Previously, every data product the team built had it's own repo. We now use:
+
 - [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products and the [QA app](https://de-qaqc.nycplanningdigital.com/)
-- [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage
+- [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract and archive source data to S3 file storage
 - [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
