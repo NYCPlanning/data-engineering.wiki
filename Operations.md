@@ -42,9 +42,7 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 
 ### Branches
 
-We have a single `main` branch and many feature branches. Feature branches are merged to `main` via reviewed Pull Requests.
-
-In order to have more atomic and meaningful commits on `main`, we strongly encourage rebasing or squashing commits when merging to `main`.
+We have a single `main` branch and many feature branches. Feature branches are merged to `main` via Pull Requests.
 
 ### Pull Requests
 
@@ -53,19 +51,18 @@ In order to have more atomic and meaningful commits on `main`, we strongly encou
 - Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
 - Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
 
-### Rebasing
+### Dev branch commits
 
-> :construction: Will update this after team chats about rebase workflows.
+In the interest of more atomic and meaningful commits on `main`, we strongly encourage:
 
-### Resetting
+- cleaning up commits before seeking review
+- rebasing or squashing commits when merging a PR
 
-1. Reset the local copy of the feature branch via `git reset --soft main`
-2. Commit changes
-3. Force push the new feature branch commits via `git push --force-with-lease`
+To clean up commits on a dev branch:
 
-### Squashing
-
-When merging a feature branch, use the `Squash and merge` option in the PR.
+1. Make casual commits to your dev branch
+2. Rewrite the dev branch history using either `git rebase -i main` or `git reset --soft main`
+3. Force push the new commits via `git push --force-with-lease`
 
 ## Local setup
 
