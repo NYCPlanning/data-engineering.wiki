@@ -47,14 +47,7 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 
 We have a single `main` branch and many feature branches. Feature branches are merged to `main` via Pull Requests.
 
-### Pull Requests
-
-- Open a draft PR early in the development process. Stubs are okay for the PR description but a descriptive title and at least a stub or link to an issue with relevant information is helpful for reviewers.
-- Request input on specific bits of code whenever you'd like during development process. It's easiest to do this on lines of code in the PR diffs. For higher-level brainstorms, starting a conversation in an issue or in Teams might be easier in order to organize the conversation and not overly clutter the PR.
-- Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
-- Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
-
-### Dev branch commits
+### Commits
 
 In the interest of more atomic and meaningful commits on `main`, we strongly encourage:
 
@@ -66,6 +59,16 @@ To clean up commits on a dev branch:
 1. Make casual commits to your dev branch
 2. Rewrite the dev branch history using either `git rebase -i main` or `git reset --soft main`
 3. Force push the new commits via `git push --force-with-lease`
+
+### Pull Requests
+
+Open a draft PR early in the development process. Stubs are okay for the PR description but a descriptive title and at least a stub or link to an issue with relevant information is helpful for reviewers.
+
+Request input on specific bits of code whenever you'd like during development process. It's easiest to do this on lines of code in the PR diffs. For higher-level brainstorms, starting a conversation in an issue or in Teams might be easier in order to organize the conversation and not overly clutter the PR.
+
+Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
+
+Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
 
 ## Local setup
 
