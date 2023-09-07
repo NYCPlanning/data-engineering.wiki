@@ -1,9 +1,6 @@
 # Home
 
 # PLUTO and MapPLUTO 
-![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/NYCPlanning/db-pluto?label=version) ![GitHub Workflow Status](https://img.shields.io/github/workflow/status/NYCPlanning/db-pluto/CI?label=CI) ![GitHub Workflow Status](https://img.shields.io/github/workflow/status/NYCPlanning/db-pluto/CAMA%20Processing?label=CAMA) ![GitHub Workflow Status](https://img.shields.io/github/workflow/status/NYCPlanning/db-pluto/PTS%20processing?label=PTS)
-[![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/NYCPlanning/db-pluto)
-
 Please note that we're still working on this repo as we optimize the build processes, update the sources for the raw data inputs, and implement better technologies.  We're excited that PLUTO users can now look under the hood and begin exploring how PLUTO is built and each of its individual fields are calculated. If you have suggestions or find any problems, please open an issue, or if you have questions please reach out to us directly.
 
 ## Main files
@@ -39,7 +36,7 @@ sources. PLUTO data files contain three basic types of data:
 
 1. The PLUTO data contain **one record per tax lot except for condominiums**. PLUTO data contain **one record per condominium complex** instead of records for each condominium unit tax lot. A tax lot is usually a parcel of real property. The parcel can be under water, vacant, or contain one or more buildings or structures.
 
-!> The Department of Finance (DOF) assigns a tax lot number to each condominium unit and a billing tax lot number to the Condominium Complex (a Condo BBL). A Condominium Complex is defined as one or more structures or properties under the auspices of the same condominium association. </br> DCP summarizes DOF's condominium unit tax lot data so that each Condominium Complex within a tax block is represented by only one record. The Condominium Complex record is assigned the billing tax lot number when one exists. When the billing tax lot number has not yet been assigned by DOF, the lowest tax lot number within the tax block of the Condominium Complex is assigned.
+    The Department of Finance (DOF) assigns a tax lot number to each condominium unit and a billing tax lot number to the Condominium Complex (a Condo BBL). A Condominium Complex is defined as one or more structures or properties under the auspices of the same condominium association. </br> DCP summarizes DOF's condominium unit tax lot data so that each Condominium Complex within a tax block is represented by only one record. The Condominium Complex record is assigned the billing tax lot number when one exists. When the billing tax lot number has not yet been assigned by DOF, the lowest tax lot number within the tax block of the Condominium Complex is assigned.
 
 2. The second idiosyncrasy is related to borough and community district geography. Two portions of the City, Marble Hill and Rikers Island, are legally located in one borough but are serviced by another borough. Specifically, **Marble Hill is legally located in Manhattan but is serviced by The Bronx**, while **Rikers Island is legally part of The Bronx but is serviced by Queens**. Therefore, Marble Hill tax lots are located in the Manhattan borough file and Rikers Island tax lots are in The Bronx borough file.
 
@@ -60,6 +57,20 @@ Landmarks Preservation Commission – Individual Landmarks: `08/27/19`
 !> City Planning also merges the PLUTO data with the DCP modified version of the DOF’s Digital
 tax map to create MapPLUTO for use with various geographic information systems. For more
 information on MapPLUTO see the DCP web site www.nyc.gov/planning.
+
+## Release versioning
+
+PLUTO now uses version numbering YYvMAJOR.MINOR
+1. YY for the last two digits of the release year
+2. MAJOR version for using the latest versions of all input data
+2. MINOR version for using the latest versions of particular input data
+
+Datasets updated in minor realeases are intended to keep the property records in the [ZoLa portal](https://zola.planning.nyc.gov/) accurate and currently include:
+- DCP Zoning data
+- DCP E-Designation data
+
+> For all releases, input data versions are documented in their `source_data_versions.csv` file.
+
 
 ---
 
@@ -281,27 +292,7 @@ overall workflow:
 ### `pluto_input_numbldgs`
 To enhance number of buildings on a lot, we are geocoding BIN information from building footprints and group by BBL to get a more up-to-date count of number of buildings [`pluto_build/python/numbldgs.py`](https://github.com/NYCPlanning/db-pluto/blob/master/pluto_build/python/numbldgs.py)
 
----
 
-# Devcontainer (under development)
-
-## Purpose
-
-To facilitate setting up an easy local development environment, the improvement of devcontainer is under development on this [feature branch](https://github.com/NYCPlanning/db-pluto/tree/332-shp-export-use-gdal). We leveraged the technology [Remote Container tool suite from Visual Studio Code](https://code.visualstudio.com/docs/remote/containers). Remote Container allows for variety of ways to set up the container(s), we opted for the [Docker Compose](https://docs.docker.com/compose/) oriented approach because our need for both a Linux environment (which simulates the GitHub-hosted runner) and a Postgres database to work in tandem. 
-
-## Spatial Export
-One significant change, in order to fully test the pipeline, we made is to the exporting functionalities. Because of the challenging nature of installing and building GDAL with appropriate API for exporting FileGDB format, we have to leverage existing Docker image. One of our fellow engineers on the team, Andrew, was able to figure out how to stack built Docker images, and we were able to circumvent building and configuring GDAL ourselves and running export successfully. 
-
-## Future Work
-The [stacked Docker image] even though they successfully built and run were outdated. In the future, we should consider using a more recent gdal image to build with the appropriate API for exporting. 
-
----
-
-# docsify
-
-- [About](/)
-- [Data Dictionary](/Data-Dictionary)
-- [Data Loading Special Cases](/Data-Loading-Special-Cases)
 
 ---
 
