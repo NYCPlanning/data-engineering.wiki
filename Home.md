@@ -1,6 +1,6 @@
 ## About us
 
-Data Engineering is a team of technologists within the NYC Department of City Planning’s Enterprise Data Management (EDM) group.
+Data Engineering is a team within the NYC Department of City Planning’s Geographic Data and Engineering (GDE) group.
 
 We are passionate about data, and everything associated with it, from how it’s created and documented to how it’s shared and used. We believe that data are foundational and we’re excited to bring data to the forefront at NYC Planning.
 
