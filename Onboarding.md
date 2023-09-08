@@ -23,8 +23,9 @@ Common Extensions:
 ### Other Tools
 - [Homebrew](https://brew.sh/)
 - [IPython](https://ipython.org/install.html)
+  - If running notebooks in VSCode, extensions can take care of install/setup
 - [Docker](https://docs.docker.com/get-docker/)
-- [Postgres](https://www.postgresql.org/download/) or [Postres.app](https://postgresapp.com/downloads.html) which can be simpler
+- [Postgres](https://www.postgresql.org/download/) or [Postgres.app](https://postgresapp.com/downloads.html) which can be simpler
 - [DBeaver](https://dbeaver.io/download/)
 - [Cyberduck](https://cyberduck.io/download/)
 
