@@ -57,7 +57,8 @@ Some things we've discussed recently and likely want to do
 ## Diagrams
 
 Data flow of our data platform
-<img src='docs/diagrams/roadmap_data_platform.png' width='200'>
+
+<img src='https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png' width='800'>
 
 ## Milestones
 - [x] start the mono repo
