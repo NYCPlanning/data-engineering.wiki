@@ -31,7 +31,7 @@ These ideas and notes inform some of the tasks in [our team project](https://git
   - standardizes the approaches and code used to build datasets
 
 - The data platform we imagine may do the following:
-  - extract store unstructured source data
+  - extract and store unstructured source data
   - load source data to a persistent data warehouse
   - transform data in the data warehouse to build data products
 
