@@ -114,6 +114,23 @@ sqlfluff fix products/.../file.sql
 - [Gitlab data infrastructure](https://about.gitlab.com/handbook/business-technology/data-team/platform/infrastructure/)
 - [Column names as contracts](https://emilyriederer.netlify.app/post/column-name-contracts/)
 
+## Handy code
+### SQL
+```sql
+-- Query to see the size of all schemas in a database
+SELECT schema_name,
+       pg_size_pretty(sum(table_size)::bigint),
+       (sum(table_size) / pg_database_size(current_database())) * 100 as percent_of_db
+FROM (
+  SELECT pg_catalog.pg_namespace.nspname as schema_name,
+         pg_relation_size(pg_catalog.pg_class.oid) as table_size
+  FROM   pg_catalog.pg_class
+     JOIN pg_catalog.pg_namespace ON relnamespace = pg_catalog.pg_namespace.oid
+) t
+GROUP BY schema_name
+ORDER BY schema_name;
+```
+
 ## Other noteworthy things
 
 - python
