@@ -56,7 +56,7 @@ Some things we've discussed recently and likely want to do
 
 ## Diagrams
 
-Data flow of our data platform
+### Desired data flow of our data platform
 
 <img src='https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png' width='800'>
 
