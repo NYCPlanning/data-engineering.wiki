@@ -14,6 +14,7 @@ We have these periodic meetings:
 
 - daily standup
 - biweekly sprint retro
+- biweekly coding caucus
 - monthly roadmap check-in
 - quarterly quarter retro
 
