@@ -18,7 +18,7 @@ Each row is a project where ... . There are XX columns.
 
 Shapefiles have shorter column names and separate files for polygon and point geometries.
 
-## Secondary tables
+## Other tables
 
 ### `cpdb_adminbounds` - `.csv`
 
