@@ -1,12 +1,50 @@
+# Capital Projects Database
 
-# Home
-
-## The Capital Projects Database
 The Capital Projects Database (CPDB), a data product produced by the New York City (NYC) Department of City Planning (DCP) Capital Planning division, captures key data points on potential, planned, and ongoing capital projects sponsored or managed by a capital agency in and around NYC.
 
 Information reported in the Capital Commitment Plan published by the NYC Office of Management and Budget (OMB) three times per year is the foundation that CPDB is then built off of; therefore, only the capital projects that appear in the Capital Commitment Plan are reflected in CPDB. Other open data resources are also leveraged to map the capital projects.
 
 CPDB supports the most comprehensive map of potential, planned, and ongoing capital projects taking place across NYC enabling Planners to better understand and communicate New York City’s capital project portfolio within and across particular agencies. This integrated but not exhaustive view provides a broad understanding of what projects are taking place within a certain area, and a starting point to discovering opportunities for strategic neighborhood planning.
+
+## Primary tables
+
+### `cpdb_opendata_projects_poly` (`csv`, `shp`)
+
+Each row is a capital project with polygon geometries.
+
+There are XX columns.
+
+### `cpdb_opendata_projects_pts` (`csv`, `shp`)
+
+Each row is a capital project with point geometries.
+
+## Secondary tables
+
+### `cpdb_opendata_projects_pts` (`csv`, `shp`)
+
+Each row is a capital project with point geometries.
+
+There are XX columns.
+
+## Source data
+
+...
+
+## Data Dictionary
+
+...
+
+---
+
+## Details
+
+[EXPLAIN UNIQUE/NON-TRIVIAL METHODS]
+
+---
+
+
+
+***
 
 ## I. Overview
 
