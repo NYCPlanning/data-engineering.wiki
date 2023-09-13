@@ -32,7 +32,7 @@ Each row is a ... . There are XX columns.
 
 ### `cpdb_opendata_commitments` - `.csv`
 
-Each row is a a commitment where ... . There are XX columns.
+Each row is a commitment where ... . There are XX columns.
 
 ### `cpdb_adminbounds` - `.csv`
 
@@ -42,6 +42,9 @@ Each row is a ... . There are XX columns.
 
 Each row is a ... . There are XX columns.
 
+### `cpdb_budgets` - `.csv`
+
+Each row is a ... . There are XX columns.
 ***
 
 
