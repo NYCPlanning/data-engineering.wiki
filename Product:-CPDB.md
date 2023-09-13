@@ -8,56 +8,53 @@ CPDB supports the most comprehensive map of potential, planned, and ongoing capi
 
 ## Primary tables
 
+### `cpdb_opendata_projects` - `.csv`, `.shp`
+
+Each row is a project where ... There are XX columns.
+
+Shapefiles have shorter column names and separate files for polygon and point geometries.
+
 ### `cpdb_projects` - `.csv`
 
 Each row is a project. There are XX columns.
-
-### `cpdb_opendata_projects` - `.csv`, `.shp`
-
-Each row is a project where ... . There are XX columns.
-
-Shapefiles have shorter column names and separate files for polygon and point geometries.
 
 ## Other tables
 
 ### `cpdb_adminbounds` - `.csv`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
 ### `cpdb_budgets` - `.csv`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
 ### `cpdb_commitments` - `.csv`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
 ### `cpdb_dcpattributes` - `.shp`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
 Shapefiles have shorter column names and separate files for polygon and point geometries.
 
 ### `cpdb_opendata_commitments` - `.csv`
 
-Each row is a commitment where ... . There are XX columns.
+Each row is a commitment where ... There are XX columns.
 
 ### `cpdb_projects_combined` - `.csv`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
 ### `cpdb_projects_spending_byyear` - `.csv`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
 ### `geospatial_check` - `.csv`
 
-Each row is a ... . There are XX columns.
+Each row is a ... There are XX columns.
 
-***
-
-
-
+---
 
 ## Source data
 
@@ -74,10 +71,6 @@ Each row is a ... . There are XX columns.
 [EXPLAIN UNIQUE/NON-TRIVIAL METHODS]
 
 ---
-
-
-
-***
 
 ## I. Overview
 

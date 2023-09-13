@@ -8,19 +8,17 @@
 
 ### `templatedb` - `.csv`, `.shp`
 
-Each row is a ...
+Each row is a ... There are XX columns.
 
-There are XX columns.
+Shapefiles have shorter column names and separate files for polygon and point geometries.
 
-## Secondary tables
+## Other tables
 
 ### `templatedb_comunitydist` - `.csv`
 
 [ADD OVERVIEW]
 
-Each row is a ...
-
-There are XX columns.
+Each row is a ... There are XX columns.
 
 ## Source data
 
