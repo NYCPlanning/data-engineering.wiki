@@ -102,6 +102,15 @@ sqlfluff lint products/.../file.sql
 sqlfluff fix products/.../file.sql
 ```
 
+For code comments, we recommend using consistent tags (inspired by [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)):
+
+```python
+# TODO refactor this function to make it faster
+# ! Deprecated function, do not use
+# * This is an important note
+# ? Should this variable be renamed for consistency?
+```
+
 ### Code
 
 - [Google python](https://google.github.io/styleguide/pyguide.html)
@@ -116,7 +125,9 @@ sqlfluff fix products/.../file.sql
 - [Column names as contracts](https://emilyriederer.netlify.app/post/column-name-contracts/)
 
 ## Handy code
+
 ### SQL
+
 ```sql
 -- Query to see the size of all schemas in a database
 SELECT schema_name,
