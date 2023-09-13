@@ -24,7 +24,7 @@ Previously, every data product the team built had it's own repo. We now use:
 
 - [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products and the [QA app](https://de-qaqc.nycplanningdigital.com/)
 - [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract and archive source data to S3 file storage
-- [python-geosupport](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport 
+- [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport 
 - [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
