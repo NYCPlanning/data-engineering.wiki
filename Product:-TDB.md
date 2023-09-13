@@ -6,7 +6,7 @@
 
 ## Primary table
 
-### `templatedb`
+### `templatedb` - `.csv`, `.shp`
 
 Each row is a ...
 
@@ -14,7 +14,7 @@ There are XX columns.
 
 ## Secondary tables
 
-### `templatedb_comunitydist`
+### `templatedb_comunitydist` - `.csv`
 
 [ADD OVERVIEW]
 
