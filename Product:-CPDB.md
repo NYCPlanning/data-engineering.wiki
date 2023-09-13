@@ -8,21 +8,19 @@ CPDB supports the most comprehensive map of potential, planned, and ongoing capi
 
 ## Primary tables
 
-### `cpdb_opendata_projects_poly` (`csv`, `shp`)
+### `cpdb_opendata_projects` (`csv`)
 
-Each row is a capital project with polygon geometries.
+Each row is a capital project. There are XX columns.
 
-There are XX columns.
+### `cpdb_opendata_projects_poly`, `cpdb_opendata_projects_pts` (`csv`, `shp`)
 
-### `cpdb_opendata_projects_pts` (`csv`, `shp`)
-
-Each row is a capital project with point geometries.
+Each row is a capital project with polygon or point geometries. There are XX columns.
 
 ## Secondary tables
 
-### `cpdb_opendata_projects_pts` (`csv`, `shp`)
+### `cpdb_dcpattributes_poly`, `cpdb_dcpattributes_pts` (`csv`, `shp`)
 
-Each row is a capital project with point geometries.
+Each row is a ...
 
 There are XX columns.
 
