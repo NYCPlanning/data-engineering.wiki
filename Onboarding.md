@@ -3,9 +3,9 @@ Welcome to Data Engineering at DCP! This guide is intended to help you get you s
 ### Code
 This repository is our primary location for code, issues, and automated workflows.
 1. If you don't already have a Github account, create one, and have a team member add you to the NYCPlanning organization.
-2. [Generate SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and add your key to Github account
+2. [Generate SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and add your key to Github account.
 [pending] 
-* We recommend to add a passphrase to your SSH key upon creation. You can store the passphrase in the keychain for future use.
+* [pending] *We recommend to add a passphrase to your SSH key upon creation. You can store the passphrase in the keychain for future use.*
 3. [Clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository  )
 
 ### Dev Setup
