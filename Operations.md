@@ -66,7 +66,7 @@ To clean up commits on a dev branch:
 
 Open a draft PR early in the development process. Stubs are okay for the PR description but a descriptive title and at least a stub or link to an issue with relevant information is helpful for reviewers.
 
-For specific significant code, try to highlight for reviewers or request input on during development:
+For specific significant code, try to explain it for reviewers or request input during development:
 - It's easiest to do this on lines of code or an entire file in the PR diffs.
 - For higher-level brainstorms, starting a conversation in an issue or in Teams might be easier in order to organize the conversation and not overly clutter the PR.
 
