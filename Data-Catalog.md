@@ -22,6 +22,6 @@ If a data product is not in the mono repo, it can be found in it's own repo with
 
 ***
 
-[Data Catalog excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/_layouts/15/Doc.aspx?sourcedoc=%7B044C6DBB-C2E5-46FE-962E-062264E627BE%7D&file=Data%20Egnineering%20Data%20Catalog.xlsx&action=default&mobileredirect=true) in Onedrive
+[Data Catalog excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Egnineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=Hf7etQ&nav=MTVfezZDRDM3OUIwLTVFMjQtNEU2NS1BOTJFLTM3REREMjM4OEVEMX0) in SharePoint
 
-[Data Updates by Month onenote file](https://nyco365.sharepoint.com/sites/NYCPLANNING/_layouts/15/Doc.aspx?sourcedoc={13fc504d-6a8a-42c3-8b69-b521e13fca63}&action=edit&wd=target%282023%20Sprint%20Planning.one%7C0f2be382-80bb-45a7-bd90-dbe11cb2162e%2FData%20updates%20by%20month%7C26e392d7-6e0a-4758-85e1-f8c7419e1bba%2F%29&wdorigin=NavigationUrl) in Onedrive
+[Data Updates onenote file](https://nyco365.sharepoint.com/sites/NYCPLANNING/_layouts/15/Doc.aspx?sourcedoc={13fc504d-6a8a-42c3-8b69-b521e13fca63}&action=edit&wd=target%282023%20Sprint%20Planning.one%7C0f2be382-80bb-45a7-bd90-dbe11cb2162e%2FData%20updates%20by%20month%7C26e392d7-6e0a-4758-85e1-f8c7419e1bba%2F%29&wdorigin=NavigationUrl) in SharePoint
