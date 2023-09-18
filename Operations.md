@@ -13,10 +13,12 @@ Our github project focuses on Issues rather than both Issues and PRs. We use it 
 We have these periodic meetings:
 
 - daily standup
-- biweekly sprint retro during a standup
+- biweekly sprint retro
+  - during first standup
 - biweekly coding caucus
-- monthly roadmap check-in
-- quarterly quarter retro
+- monthly roadmapping
+- quarterly retro
+  - before the last sprint
 
 ## Repos
 
