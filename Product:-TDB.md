@@ -4,17 +4,21 @@
 
 [ADD MINIMAL DATAFLOW DIAGRAM]
 
-## Primary table
+## Build outputs
 
-### `templatedb` - `.csv`, `.shp`
+> Shapefiles have shorter column names and separate files for polygon and point geometries.
+
+### Primary tables and files
+
+#### `templatedb` - `.csv`, `.shp`
 
 Each row is a ... There are XX columns.
 
 Shapefiles have shorter column names and separate files for polygon and point geometries.
 
-## Other tables
+### Other tables
 
-### `templatedb_comunitydist` - `.csv`
+#### `templatedb_comunitydist` - `.csv`
 
 [ADD OVERVIEW]
 

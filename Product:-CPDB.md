@@ -6,51 +6,53 @@ Information reported in the Capital Commitment Plan published by the NYC Office 
 
 CPDB supports the most comprehensive map of potential, planned, and ongoing capital projects taking place across NYC enabling Planners to better understand and communicate New York City’s capital project portfolio within and across particular agencies. This integrated but not exhaustive view provides a broad understanding of what projects are taking place within a certain area, and a starting point to discovering opportunities for strategic neighborhood planning.
 
-## Primary tables
+## Build outputs
 
-### `cpdb_opendata_projects` - `.csv`, `.shp`
+> Shapefiles have shorter column names and separate files for polygon and point geometries.
 
-Each row is a project where ... There are XX columns.
+### Primary tables and files
+
+#### `cpdb_projects` - `.csv`
+
+Each row is a capital project. There are 15 columns.
+
+#### `cpdb_opendata_projects` - `.csv`, `.shp`
+
+Each row is a capital project. There are 19 columns.
+
+### Other tables tables and files
+
+#### `cpdb_adminbounds` - `.csv`
+
+Each row is a ... There are XX columns.
+
+#### `cpdb_budgets` - `.csv`
+
+Each row is a ... There are XX columns.
+
+#### `cpdb_commitments` - `.csv`
+
+Each row is a ... There are XX columns.
+
+#### `cpdb_dcpattributes` - `.shp`
+
+Each row is a ... There are XX columns.
 
 Shapefiles have shorter column names and separate files for polygon and point geometries.
 
-### `cpdb_projects` - `.csv`
-
-Each row is a project. There are XX columns.
-
-## Other tables
-
-### `cpdb_adminbounds` - `.csv`
-
-Each row is a ... There are XX columns.
-
-### `cpdb_budgets` - `.csv`
-
-Each row is a ... There are XX columns.
-
-### `cpdb_commitments` - `.csv`
-
-Each row is a ... There are XX columns.
-
-### `cpdb_dcpattributes` - `.shp`
-
-Each row is a ... There are XX columns.
-
-Shapefiles have shorter column names and separate files for polygon and point geometries.
-
-### `cpdb_opendata_commitments` - `.csv`
+#### `cpdb_opendata_commitments` - `.csv`
 
 Each row is a commitment where ... There are XX columns.
 
-### `cpdb_projects_combined` - `.csv`
+#### `cpdb_projects_combined` - `.csv`
 
 Each row is a ... There are XX columns.
 
-### `cpdb_projects_spending_byyear` - `.csv`
+#### `cpdb_projects_spending_byyear` - `.csv`
 
 Each row is a ... There are XX columns.
 
-### `geospatial_check` - `.csv`
+#### `geospatial_check` - `.csv`
 
 Each row is a ... There are XX columns.
 
