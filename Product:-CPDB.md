@@ -8,7 +8,7 @@ CPDB supports the most comprehensive map of potential, planned, and ongoing capi
 
 ## Build outputs
 
-> Shapefiles have shorter column names and separate files for polygon and point geometries.
+> Shapefiles have shorter column names and separate files for each geometry type.
 
 ### Primary tables and files
 

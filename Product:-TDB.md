@@ -6,7 +6,7 @@
 
 ## Build outputs
 
-> Shapefiles have shorter column names and separate files for polygon and point geometries.
+> Shapefiles have shorter column names and separate files for each geometry type.
 
 ### Primary tables and files
 
