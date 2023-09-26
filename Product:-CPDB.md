@@ -14,47 +14,53 @@ CPDB supports the most comprehensive map of potential, planned, and ongoing capi
 
 #### `cpdb_projects` - `.csv`
 
-Each row is a capital project. There are 15 columns.
+Each row is a capital project.
 
 #### `cpdb_opendata_projects` - `.csv`, `.shp`
 
-Each row is a capital project. There are 19 columns.
+Each row is a capital project.
+
+This table has project geometries and additional columns.
 
 ### Other tables tables and files
 
 #### `cpdb_adminbounds` - `.csv`
 
-Each row is a ... There are XX columns.
+Each row is an administrative boundary.
 
 #### `cpdb_budgets` - `.csv`
 
-Each row is a ... There are XX columns.
+Each row is a budget line for a project.
 
 #### `cpdb_commitments` - `.csv`
 
-Each row is a ... There are XX columns.
+Each row is a commitment for a project.
 
 #### `cpdb_dcpattributes` - `.shp`
 
-Each row is a ... There are XX columns.
+Each row is a capital project.
 
-Shapefiles have shorter column names and separate files for polygon and point geometries.
+This table details the sources of geometries for each project.
 
 #### `cpdb_opendata_commitments` - `.csv`
 
-Each row is a commitment where ... There are XX columns.
+Each row is a commitment for a project.
 
 #### `cpdb_projects_combined` - `.csv`
 
-Each row is a ... There are XX columns.
+Each row is a capital project.
 
 #### `cpdb_projects_spending_byyear` - `.csv`
 
-Each row is a ... There are XX columns.
+Each row is a capital project .
+
+This table is limited to projects which appear in CheckBookNYC data.
 
 #### `geospatial_check` - `.csv`
 
-Each row is a ... There are XX columns.
+Each row is all of the projects that are outisde of NYC.
+
+This table has one row and the projects are in a single json value.
 
 ---
 

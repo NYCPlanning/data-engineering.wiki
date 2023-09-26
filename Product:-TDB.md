@@ -12,9 +12,7 @@
 
 #### `templatedb` - `.csv`, `.shp`
 
-Each row is a ... There are XX columns.
-
-Shapefiles have shorter column names and separate files for polygon and point geometries.
+Each row is a ...
 
 ### Other tables
 
@@ -22,7 +20,7 @@ Shapefiles have shorter column names and separate files for polygon and point ge
 
 [ADD OVERVIEW]
 
-Each row is a ... There are XX columns.
+Each row is a ...
 
 ## Source data
 
