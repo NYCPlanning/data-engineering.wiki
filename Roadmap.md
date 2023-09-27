@@ -54,12 +54,6 @@ Some things we've discussed recently and likely want to do
 - start a Data Catalog to list and detail our data products
 - ensure Data Dictionaries are defined before and are inputs to builds
 
-## Diagrams
-
-### Desired data flow of our data platform
-
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png" width='800'>
-
 ## Milestones
 - [x] start the mono repo
 - [x] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
@@ -76,6 +70,12 @@ Some things we've discussed recently and likely want to do
 - [ ] ...
 - [ ] Celebrate! 🎊
 - [ ] Celebrate! 🎊
+
+## Diagrams
+
+### Desired data flow of our data platform
+
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png" width='800'>
 
 ---
 <details>
