@@ -58,8 +58,8 @@ Some things we've discussed recently and likely want to do
 - [x] start the mono repo
 - [x] build all [primary data products](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog#primary-data-products) in the mono repo
 - [x] use some amount of common code in all builds
-- [ ] standardize build output folder structure in Digital Ocean
-- [ ] implement a Build, QA, Promote workflow for data products
+- [x] standardize build output folder structure in Digital Ocean
+- [x] implement a Build, QA, Publish workflow for data products
 - [ ] use the QA app to inspect source data
 - [ ] Celebrate! 🎊
 - [ ] build an MVP build database
