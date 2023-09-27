@@ -32,8 +32,8 @@ These ideas and notes inform some of the tasks in [our team project](https://git
 
 - The data platform we imagine may do the following:
   - extract and store unstructured source data
-  - load source data to a persistent data warehouse
-  - transform data in the data warehouse to build data products
+  - load source data to a persistent build database
+  - transform data in the build database to build data products
 
 ## Ideas
 So far, our ideas for changes and features fall into these general buckets of work:
@@ -62,7 +62,7 @@ Some things we've discussed recently and likely want to do
 - [ ] implement a Build, QA, Promote workflow for data products
 - [ ] use the QA app to inspect source data
 - [ ] Celebrate! 🎊
-- [ ] build an MVP data warehouse
+- [ ] build an MVP build database
 - [ ] ...
 - [ ] implement a standardized Extract and Load process
 - [ ] implement a standardized Transform process
