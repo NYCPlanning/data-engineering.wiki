@@ -51,7 +51,11 @@ Each row is a ...
 
 ## Product design
 
-### product themes: leisure, nature, history
+### product themes
+
+- leisure
+- nature
+- history
 
 ### outputs of interest
 
