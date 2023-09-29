@@ -6,21 +6,23 @@
 
 ## Build outputs
 
-> Shapefiles have shorter column names and separate files for each geometry type.
+> Shapefiles have and separate file for each geometry type and may have shorter column names.
 
 ### Primary tables and files
 
 #### `templatedb` - `.csv`, `.shp`
 
-Each row is a ...
+Each row is a cool place to go to.
 
 ### Other tables
 
+#### `templatedb_borough` - `.csv`
+
+Each row is a Borough.
+
 #### `templatedb_comunitydist` - `.csv`
 
-[ADD OVERVIEW]
-
-Each row is a ...
+Each row is a Community District.
 
 ## Source data
 
@@ -28,7 +30,7 @@ Each row is a ...
 
 ## Data Dictionary
 
-### File Name A
+### Table Name A
 
 #### column_a
 
@@ -40,7 +42,7 @@ Each row is a ...
 - **Display Name**: `Column B`
 - **Description**: Description of the values in this column and their meaning.
 
-### File Name B
+### Table Name B
 
 #### column_a
 
@@ -53,6 +55,7 @@ Each row is a ...
 
 ### product themes
 
+- cool places to go to
 - leisure
 - nature
 - history
@@ -67,7 +70,7 @@ Each row is a ...
 
 - geometry types: Point, Polygons, maybe Lines
 - things: libraries, landmarks, gardens, shoreline
-- areas: historic districts
+- areas: ???
 - neighborhood geographies
   - Boroughs
   - Community Boards
