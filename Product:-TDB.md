@@ -16,11 +16,11 @@ Each row is a cool place to go to.
 
 ### Other tables
 
-#### `templatedb_borough` - `.csv`
+#### `templatedb_boroughs` - `.csv`
 
 Each row is a Borough.
 
-#### `templatedb_comunitydist` - `.csv`
+#### `templatedb_comunity_districts` - `.csv`
 
 Each row is a Community District.
 
