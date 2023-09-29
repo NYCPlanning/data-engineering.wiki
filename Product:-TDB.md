@@ -64,7 +64,10 @@ Each row is a Community District.
 
 - where is it all?
 - counts and density by neighborhood
-- "metrics" like how far is each library from the shoreline?
+- calculations/metrics like
+  - how far is the place from the shoreline?
+  - is the place in a ___ area?
+  - how much green space area is in my Borough/Community District?
 
 ### source data of interest
 
