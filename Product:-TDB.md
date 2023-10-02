@@ -20,13 +20,9 @@ Each row is a cool place to go to.
 
 Each row is a Borough.
 
-#### `templatedb_comunity_districts` - `.csv`
-
-Each row is a Community District.
-
 ## Source data
 
-...
+See product's [recipe file](https://github.com/NYCPlanning/data-engineering/blob/main/products/template/recipe.yml).
 
 ## Data Dictionary
 
