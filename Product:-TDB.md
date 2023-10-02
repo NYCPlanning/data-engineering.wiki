@@ -12,7 +12,7 @@
 
 #### `templatedb` - `.csv`, `.shp`
 
-Each row is a cool place to go to.
+Each row is an interesting place to go to.
 
 ### Other tables
 
@@ -51,7 +51,7 @@ See product's [recipe file](https://github.com/NYCPlanning/data-engineering/blob
 
 ### product themes
 
-- cool places to go to
+- interesting places to go to
 - leisure
 - nature
 - history
