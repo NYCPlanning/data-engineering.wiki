@@ -76,7 +76,12 @@ This table has one row and the projects are in a single json value.
 
 ## Details
 
-[EXPLAIN UNIQUE/NON-TRIVIAL METHODS]
+Capital Commitment Plan phases are different than Capital Project funding phases.
+
+- Commitment Plan phases: `Preliminary`, `Executive`, `Adopted`
+- Project Funding phases: `Allocations`, `Commitments`, `Liquidations`
+
+The Commitment Plan types are tied to the budgeting cycle. Allocations/commitments/liquidations can change for individual projects from plan to plan, however.
 
 ---
 
