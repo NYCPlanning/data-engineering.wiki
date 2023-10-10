@@ -13,12 +13,14 @@ Our github project focuses on Issues rather than both Issues and PRs. We use it 
 We have these periodic meetings:
 
 - daily standup
-- biweekly sprint retro
+- biweekly sprint retro & planning
   - during first standup
 - biweekly coding caucus
 - monthly roadmapping
-- quarterly retro
+  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Roadmap%20meetings.docx?d=wadc92334813f474fb7a6ef9817008612&csf=1&web=1&e=vwIIsr)
+- quarterly retro & planning
   - before the last sprint
+  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
 
 ## Repos
 
