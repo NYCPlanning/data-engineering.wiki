@@ -42,7 +42,7 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 
 ### Steps
 
-<a href=https://github.com/NYCPlanning/data-engineering/blob/add-build-diagram/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/add-build-diagram/docs/diagrams/workflow_product_build.drawio.png" width='700'>
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='700'>
 
 > :construction: This diagram is from a dev branch, not main yet
 
