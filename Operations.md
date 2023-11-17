@@ -103,6 +103,18 @@ In order to manage python packages for each data product codebase or repo, we of
 2. compile a list of their pinned versions and dependencies to generate a `requirements.txt`
 3. install the compiled list of packages
 
+## Database management
+
+For most product builds, we use our persistent Postgres DB cluster named `edm-data`. Each product has it's own DB.
+
+To create a new DB for a product using DBeaver:
+1. Right click on `edm-data` in the Navigator panel and select Connection View -> Advanced
+2. Right click on `edm-data` and select Create -> Database
+3. For Database name, use the existing convention of `db-producct_acronym`
+4. Change the Tablespace selection from pg_default to Default
+5. Click OK
+6. Add the two extensions we use `CREATE EXTENSION postgis;` and `CREATE EXTENSION fuzzystrmatch;`
+
 ## Style guides
 
 We use [`black`](https://black.readthedocs.io/en/stable/) and [`sqlfluff`](https://docs.sqlfluff.com/en/stable/index.html) to lint and format our python and SQL code.
