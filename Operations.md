@@ -1,6 +1,6 @@
 ## Planning and tracking work
 
-Our quarterly priorities and goals are detailed in this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones).
+We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to document projects and our quarterly priorities.
 
 To plan and track work, we generally use:
 
