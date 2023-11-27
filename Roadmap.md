@@ -4,6 +4,33 @@
 
 This is a long-term vision to improve Data Engineering's infrastructure and operations without major disruptions to our data product releases.
 
+This document guides our projects in [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) and our tasks in [our team github project](https://github.com/orgs/NYCPlanning/projects/27).
+
+## Desired state
+- We want data engineering infrastructure that:
+  - reduces time spent building and maintaining data pipelines
+  - reduces time spent performing updates and QA of datasets
+  - standardizes the approaches and code used to build datasets
+
+- The data platform we imagine may do the following:
+  - extract and store unstructured source data
+  - load source data to a persistent build database
+  - transform data in the build database to build data products
+
+## Diagrams
+
+### Desired data flow of our data platform
+
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png" width='800'>
+
+---
+<details>
+<summary>Deprecated Roadmap notes</summary>
+
+## Overview
+
+This is a long-term vision to improve Data Engineering's infrastructure and operations without major disruptions to our data product releases.
+
 These ideas and notes inform some of the tasks in [our team project](https://github.com/orgs/NYCPlanning/projects/27).
 
 ## Starting state
@@ -73,13 +100,10 @@ Some things we've discussed recently and likely want to do
 - [ ] Celebrate! 🎊
 - [ ] Celebrate! 🎊
 
-## Diagrams
-
-### Desired data flow of our data platform
-
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/roadmap_data_platform.png" width='800'>
+</details>
 
 ---
+
 <details>
 <summary>Whiteboard pictures</summary>
 
