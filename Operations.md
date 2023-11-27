@@ -1,11 +1,11 @@
-## Planning and tracking work
+## Planning
 
 We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to document projects and our quarterly priorities.
 
-To plan and track work, we generally use:
+To plan and track work, we use:
 
-- [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
-- Issues in our repos
+- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
+- Repo issues
 - Microsoft Teams channel named Data Engineering
 
 Our github project focuses on Issues rather than both Issues and PRs. We use it to share the priority, status, and planned sprint of an Issue.
