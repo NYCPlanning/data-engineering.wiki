@@ -1,6 +1,6 @@
 ## Planning
 
-To plan and track work, we use
+To plan and track work we use
 
 - Repo issues
 - Repo [Milestones](https://github.com/NYCPlanning/data-engineering/milestones)
