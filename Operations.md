@@ -9,7 +9,7 @@ To plan and track work we use
 
 We use Milestones to track projects by grouping issues and to document quarterly priorities.
 
-Our github project focuses on issues and milestones rather than both those and PRs. We use it to share the priority, status, and planned sprint of issues.
+Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
 
 Our periodic meetings are
 
