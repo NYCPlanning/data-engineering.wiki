@@ -32,7 +32,7 @@ Previously, every data product the team built had it's own repo. We now use:
 - ~[`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract and archive source data to S3 file storage~
 - [`db-gru-qaqc`](https://github.com/NYCPlanning/db-gru-qaqc) to run QAQC checks for GRU-maintained products
 - [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport
-- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work within Enterprise Data Management
+- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
 
