@@ -1,6 +1,6 @@
 ## Planning
 
-We have these periodic meetings:
+Our periodic meetings are
 
 - daily standup
 - biweekly sprint retro & planning
@@ -13,11 +13,12 @@ We have these periodic meetings:
   - before the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
 
-To plan and track work, we use:
+To plan and track work, we use
 
-- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
 - Repo issues
-- Microsoft Teams channel named Data Engineering
+- Repo Milestones for projects
+- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
+- the Data Engineering channel in Microsoft Teams
 
 We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to document projects and our quarterly priorities.
 
