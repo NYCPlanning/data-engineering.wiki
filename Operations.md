@@ -1,5 +1,16 @@
 ## Planning
 
+To plan and track work, we use
+
+- Repo issues
+- Repo [Milestones](https://github.com/NYCPlanning/data-engineering/milestones)
+- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
+- the Data Engineering channel in Microsoft Teams
+
+We use Milestones to track projects by grouping issues and to document quarterly priorities.
+
+Our github project focuses on issues and milestones rather than both those and PRs. We use it to share the priority, status, and planned sprint of issues.
+
 Our periodic meetings are
 
 - daily standup
@@ -12,17 +23,6 @@ Our periodic meetings are
 - quarterly retro & planning
   - before the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
-
-To plan and track work, we use
-
-- Repo issues
-- Repo Milestones for projects
-- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
-- the Data Engineering channel in Microsoft Teams
-
-We use this repo's [Milestones](https://github.com/NYCPlanning/data-engineering/milestones) to document projects and our quarterly priorities.
-
-Our github project focuses on Issues rather than both Issues and PRs. We use it to share the priority, status, and planned sprint of an Issue.
 
 ## Repos
 
