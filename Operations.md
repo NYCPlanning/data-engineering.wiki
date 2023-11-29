@@ -1,41 +1,3 @@
-## Planning
-
-To plan and track work we use
-
-- Repo issues
-- Repo [Milestones](https://github.com/NYCPlanning/data-engineering/milestones)
-- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
-- the Data Engineering channel in Microsoft Teams
-
-We use Milestones to track projects by grouping issues and to document quarterly priorities.
-
-Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
-
-Our periodic meetings are
-
-- daily standup
-- biweekly sprint retro & planning
-  - during the first standup
-  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Sprint%20plannings.docx?d=wbb6b79c4814f49be878d058f6f954138&csf=1&web=1&e=psR8TW)
-- biweekly roadmapping
-  - before sprint retro
-  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Roadmap%20meetings.docx?d=wadc92334813f474fb7a6ef9817008612&csf=1&web=1&e=vwIIsr)
-- quarterly retro & planning
-  - before the last sprint of a quarter
-  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
-
-## Repos
-
-Previously, every data product the team built had it's own repo. We now use:
-
-- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products and the [QA app](https://de-qaqc.nycplanningdigital.com/)
-- ~[`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract and archive source data to S3 file storage~
-- [`db-gru-qaqc`](https://github.com/NYCPlanning/db-gru-qaqc) to run QAQC checks for GRU-maintained products
-- [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport
-- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work
-
-> :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
-
 ## Building data products
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
@@ -55,6 +17,31 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 3. Share build output
 
 > :construction: Although we've consolidated our primary data products and begun standardizing their build processes, there are some that are still very unique and/or built in their own repos.
+
+## Planning
+
+To plan and track work we use
+
+- Repo issues
+- Repo [Milestones](https://github.com/NYCPlanning/data-engineering/milestones)
+- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
+- the Data Engineering channel in Microsoft Teams
+
+We use Milestones to track projects by grouping issues and to document quarterly priorities.
+
+Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
+
+## Repos
+
+Previously, every data product the team built had it's own repo. We now use:
+
+- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products and the [QA app](https://de-qaqc.nycplanningdigital.com/)
+- ~[`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract and archive source data to S3 file storage~
+- [`db-gru-qaqc`](https://github.com/NYCPlanning/db-gru-qaqc) to run QAQC checks for GRU-maintained products
+- [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport
+- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work
+
+> :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
 
 ## Github use
 
@@ -171,8 +158,7 @@ GROUP BY schema_name
 ORDER BY schema_name;
 ```
 
-## Other noteworthy things
-
+### Links
 - python
   - sql database connections ([Gitlab orchestration_utils example](https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py))
 - sql
@@ -180,3 +166,19 @@ ORDER BY schema_name;
 - bash
   - raising errors with [`set -e`](http://mywiki.wooledge.org/BashFAQ/105)
 - github [Emoji-Cheat-Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+
+## Team
+
+Our periodic meetings are
+
+- daily standup
+- biweekly sprint retro & planning
+  - during the first standup
+  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Sprint%20plannings.docx?d=wbb6b79c4814f49be878d058f6f954138&csf=1&web=1&e=psR8TW)
+- biweekly roadmapping
+  - before sprint retro
+  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Roadmap%20meetings.docx?d=wadc92334813f474fb7a6ef9817008612&csf=1&web=1&e=vwIIsr)
+- quarterly retro & planning
+  - before the last sprint of a quarter
+  - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
+
