@@ -1,7 +1,7 @@
 ## Data products
 
 The build schedule for our data products is in our
-[Data Catalog excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Egnineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=Hf7etQ&nav=MTVfezZDRDM3OUIwLTVFMjQtNEU2NS1BOTJFLTM3REREMjM4OEVEMX0) in SharePoint.
+[Data Catalog excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) in SharePoint.
 
 
 
