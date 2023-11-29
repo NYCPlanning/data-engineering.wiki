@@ -1,3 +1,17 @@
+## Planning
+
+To plan and track work we use
+
+- repo issues
+- repo [milestones](https://github.com/NYCPlanning/data-engineering/milestones)
+- the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
+- the Data Engineering channel in Microsoft Teams
+
+We use milestones to track projects by grouping issues and to document quarterly priorities.
+
+Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
+
+To coordinate with other DCP teams, we use the [DE Projects by Year excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) in SharePoint
 ## Building data products
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
@@ -18,22 +32,9 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 
 > :construction: Although we've consolidated our primary data products and begun standardizing their build processes, there are some that are still very unique and/or built in their own repos.
 
-## Planning
+## Github use
 
-To plan and track work we use
-
-- repo issues
-- repo [milestones](https://github.com/NYCPlanning/data-engineering/milestones)
-- the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
-- the Data Engineering channel in Microsoft Teams
-
-We use milestones to track projects by grouping issues and to document quarterly priorities.
-
-Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
-
-To coordinate with other DCP teams, we use the [DE Projects by Year excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) in SharePoint
-
-## Repos
+### Repos
 
 Previously, every data product the team built had it's own repo. We now use:
 
@@ -44,8 +45,6 @@ Previously, every data product the team built had it's own repo. We now use:
 - [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
-
-## Github use
 
 ### Branches
 
