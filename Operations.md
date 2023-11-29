@@ -40,6 +40,8 @@ Previously, every data product the team built had it's own repo. We now use:
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
 
+Runs of our primary build action are [here](https://github.com/NYCPlanning/data-engineering/actions/workflows/build.yml).
+
 For some data products, we use the [Data Engineering QA website](https://de-qaqc.nycplanningdigital.com /?page=Home) to review build outputs.
 
 ### Steps
