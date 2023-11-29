@@ -103,7 +103,12 @@ To create a new DB for a product using DBeaver:
 3. For Database name, use the existing convention of `db-producct_acronym`
 4. Change the Tablespace selection from pg_default to Default
 5. Click OK
-6. Add the two extensions we use `CREATE EXTENSION postgis;` and `CREATE EXTENSION fuzzystrmatch;`
+6. Add the postgres extensions we typically use in a build
+
+    ```sql
+    CREATE EXTENSION postgis;
+    CREATE EXTENSION fuzzystrmatch;
+    ```
 
 ## Style guides
 
