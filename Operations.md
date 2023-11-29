@@ -11,7 +11,8 @@ We use milestones to track projects by grouping issues and to document quarterly
 
 Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
 
-To coordinate with other DCP teams, we use the [DE Projects by Year excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) in SharePoint
+We use the [DE Projects by Year excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) in SharePoint to plan projects for the upcoming year.
+
 ## Building data products
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
@@ -65,7 +66,9 @@ To clean up commits on a dev branch:
 
 ### Pull Requests
 
-Open a draft PR early in the development process. Stubs are okay for the PR description but a descriptive title and at least a stub or link to an issue with relevant information is helpful for reviewers.
+Open a draft PR early in the development process. A descriptive title, links to relevant issues, or a short description are good ways to help reviewers get relevant information.
+
+Descriptions of the changes in the PR can be helpful for non-trivial changes.
 
 For specific significant code, try to explain it for reviewers or request input during development:
 - It's easiest to do this on lines of code or an entire file in the PR diffs.
