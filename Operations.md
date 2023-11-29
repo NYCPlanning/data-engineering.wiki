@@ -22,12 +22,12 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 
 To plan and track work we use
 
-- Repo issues
-- Repo [Milestones](https://github.com/NYCPlanning/data-engineering/milestones)
-- The [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
+- repo issues
+- repo [milestones](https://github.com/NYCPlanning/data-engineering/milestones)
+- the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
 - the Data Engineering channel in Microsoft Teams
 
-We use Milestones to track projects by grouping issues and to document quarterly priorities.
+We use milestones to track projects by grouping issues and to document quarterly priorities.
 
 Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
 
