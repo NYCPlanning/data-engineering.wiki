@@ -39,8 +39,8 @@ For some data products, we use the [Data Engineering QA website](https://de-qaqc
 
 Previously, every data product the team built had it's own repo. We now use:
 
-- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products and the [QA app](https://de-qaqc.nycplanningdigital.com/)
-- ~[`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract and archive source data to S3 file storage~
+- [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products, build, the [QA app](https://de-qaqc.nycplanningdigital.com/), and extract source data to S3 file storage
+- ~[`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage~
 - [`db-gru-qaqc`](https://github.com/NYCPlanning/db-gru-qaqc) to run QAQC checks for GRU-maintained products
 - [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport
 - [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work
