@@ -1,4 +1,4 @@
-> 🚧 This page is changing. We use the [DE Roadmap meeting notes word doc](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/_layouts/15/Doc.aspx?sourcedoc=%7BADC92334-813F-474F-B7A6-EF9817008612%7D&file=DE%20Roadmap%20meetings%20notes.docx&action=default&mobileredirect=true&CID=dbada3e1-3400-7f0e-b2b4-3cf9e4318e25) in Sharepoint as a less permanent running doc.
+> 🚧 This page is changing. We use the [DE Roadmap meeting doc](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/_layouts/15/Doc.aspx?sourcedoc=%7BADC92334-813F-474F-B7A6-EF9817008612%7D&file=DE%20Roadmap%20meetings%20notes.docx&action=default&mobileredirect=true&CID=dbada3e1-3400-7f0e-b2b4-3cf9e4318e25) in Sharepoint as a less permanent running doc.
 
 ## Overview
 
