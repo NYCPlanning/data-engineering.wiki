@@ -106,7 +106,7 @@ Generally, these are the programs we use for local development:
 
 With VS Code, we use [dev containers](https://code.visualstudio.com/docs/devcontainers/containers) to create isolated local environments. These containers are defined in a repo using files in a top-level directory named `.devcontainer`.
 
-Outside of a dev container, we may use python virtual environments. There are many ways to do this and one of our favorites is [pyenv](https://github.com/pyenv/pyenv).
+Outside of a dev container, we may use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [tutorial](https://realpython.com/intro-to-pyenv/)).
 
 In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
 
