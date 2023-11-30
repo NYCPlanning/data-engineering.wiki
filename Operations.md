@@ -9,7 +9,9 @@ To plan and track work we use
 
 We use milestones to track projects by grouping issues and to document quarterly priorities.
 
-Our github project focuses on issues and milestones rather than those and PRs. We use it to share the priority, status, and planned sprint of issues.
+> Milestones only have a few features: title, description, and due date. When using one to track a project, it may be useful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281) for discussions and notes.
+
+Our github project focuses on issues and milestones rather than those and PRs. We use it to document priorities, statuses, and timelines.
 
 We use the [DE Projects by Year excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) in SharePoint to plan projects for the upcoming year.
 
