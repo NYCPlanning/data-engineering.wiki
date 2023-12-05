@@ -9,7 +9,7 @@ To plan and track work we use
 
 We use milestones to track projects by grouping issues and to document quarterly priorities.
 
-> Milestones only have a few features: title, description, and due date. When using one to track a project, it may be useful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281) for discussions and notes.
+> Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281).
 
 Our github project focuses on issues and milestones rather than those and PRs. We use it to document priorities, statuses, and timelines.
 
