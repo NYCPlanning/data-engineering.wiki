@@ -4,14 +4,14 @@ To plan and track work we use
 
 - repo issues
 - repo [milestones](https://github.com/NYCPlanning/data-engineering/milestones)
-- the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27) to view it all
+- the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
 - the Data Engineering channel in Microsoft Teams
+
+Our github project focuses on issues and milestones rather than those and PRs. We use it to document priorities, statuses, and timelines.
 
 We use milestones to track projects by grouping issues and to document quarterly priorities.
 
 > Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281).
-
-Our github project focuses on issues and milestones rather than those and PRs. We use it to document priorities, statuses, and timelines.
 
 We use the [DE Projects by Year excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) in SharePoint to plan projects for the upcoming year.
 
