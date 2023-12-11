@@ -30,6 +30,9 @@ Our periodic meetings are
   - before the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
 
+To coordinate cross-team work we use the [GDE Q4 Spint Outline](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/GDE%20-%20Q4%20sprint%20outline.docx?d=w14a3315bd0504ae595f74599b0d3d0d8&csf=1&web=1&e=hZoDC3) and the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo.
+
+
 ## Building data products
 
 We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
@@ -60,7 +63,6 @@ Previously, every data product the team built had it's own repo. We now use:
 - ~[`db-data-library`](https://github.com/NYCPlanning/db-data-library) to extract source data to S3 file storage~
 - [`db-gru-qaqc`](https://github.com/NYCPlanning/db-gru-qaqc) to run QAQC checks for GRU-maintained products
 - [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport
-- [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) to track cross-team work
 
 > :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
 
