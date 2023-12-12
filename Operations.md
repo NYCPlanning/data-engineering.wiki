@@ -194,3 +194,12 @@ ORDER BY schema_name;
 - bash
   - raising errors with [`set -e`](http://mywiki.wooledge.org/BashFAQ/105)
 - github [Emoji-Cheat-Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+
+***
+
+<details>
+<summary>Deprecated documentation site</summary>
+
+- [data-engineering-doc](https://github.com/NYCPlanning/data-engineering-doc)
+
+</details>
