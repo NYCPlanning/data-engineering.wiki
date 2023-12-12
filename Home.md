@@ -34,6 +34,9 @@ Offer more than just data, but also comprehensive **documentation and metadata**
 
 ***
 
-### Deprecated documentation site
+<details>
+<summary>Deprecated documentation site</summary>
 
 - [data-engineering-doc](https://github.com/NYCPlanning/data-engineering-doc)
+
+</details>
