@@ -31,12 +31,3 @@ Offer more than just data, but also comprehensive **documentation and metadata**
 ### Community
 
 **Bring people together** across teams and agencies to share data and to learn from each other
-
-***
-
-<details>
-<summary>Deprecated documentation site</summary>
-
-- [data-engineering-doc](https://github.com/NYCPlanning/data-engineering-doc)
-
-</details>
