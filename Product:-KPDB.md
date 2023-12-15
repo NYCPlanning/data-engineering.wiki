@@ -8,6 +8,8 @@
 > This information does NOT represent a housing projection produced by DCP, nor can DCP attest to the certainty that each of these developments will lead to future housing starts.  
 > The Known Projects DB does not represent future as-of-right growth nor future growth from projects that have not yet materialized in the data sources below.
 
+---
+
 ## Data Sources
 
 ### Primary Data Sources
@@ -660,3 +662,9 @@ The spreadsheets used to perform the calculations for the previous years are in 
 
 ##READ ME for HED
 this tab in Emily's KPDB OneNote contains the most detailed step-by-step to do that calculation to output the final ES zone and MS Zone allocation.
+
+---
+
+## Deprecated repos
+[db-knownprojects](https://github.com/NYCPlanning/db-knownprojects)
+[Known-Projects-Database](https://github.com/NYCPlanning/Known-Projects-Database)
