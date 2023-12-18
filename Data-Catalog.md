@@ -8,6 +8,7 @@ The release schedule for our data products is in the
 | Name                                      | Common Acronym    | Primary Engineer | Old Repo                                                            |
 | ----------------------------------------- | ----------------- | ---------------- | ------------------------------------------------------------------- |
 | Capital Projects Database                 | CPDB              | -                | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   |
+| City Environmental Quality Review         | CEQR              | -                | [ceqr-app-data](https://github.com/NYCPlanning/ceqr-app-data)                   |
 | City Owned and Leased Properties Database | COLP              | -                | [db-colp](https://github.com/NYCPlanning/db-colp)                   |
 | Community Board Budget Requests           | CBBR              | -                | [db-cbbr](https://github.com/NYCPlanning/db-cbbr)                   |
 | Developments Database                     | DevDB / HousingDB | -                | [db-developments](https://github.com/NYCPlanning/db-developments)   |
