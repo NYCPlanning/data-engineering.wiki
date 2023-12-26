@@ -82,9 +82,12 @@ In the interest of more atomic and meaningful commits on `main`, we strongly enc
 
 To clean up commits on a dev branch:
 
-1. Make casual commits to your dev branch
+1. Casually make commits to your dev branch
 2. Rewrite the dev branch history using either `git rebase -i main` or `git reset --soft main`
 3. Force push the new commits via `git push --force-with-lease`
+
+> [!NOTE]
+> See [these tips](https://stackoverflow.com/a/6217314/3984170) to split up and specific commits on a dev branch.
 
 ### Pull Requests
 
