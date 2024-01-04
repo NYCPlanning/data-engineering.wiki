@@ -42,6 +42,8 @@ Field | Long form Name | Definition
 `borough` | Borough | The borough the project is located within
 `status` | Status | The current phase of the project
 `type` | Type | The type of project. For DOB jobs this would be NB, Alt, etc.
+`date` | Date | The type of project. For DOB jobs this would be NB, Alt, etc.
+`date_type` | Date Type | The type of date for the project based on the project source (Build Year, Certified Referred, Date Filed, Date Permitted, Effective Date, Month Closed, Projected Fiscal, Year Range)
 `units_gross` | Units gross | The proposed number of units associated with the project as reported in the source data
 `units_net` | Units net | The number of future units that should be counted as part of the project after removing completed DOB units and deduplication
 `prop_within_5_years` | Proportion built within 5 years | Proportion of units that should be completed within the next 5 years
