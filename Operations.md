@@ -87,7 +87,7 @@ To clean up commits on a dev branch:
 3. Force push the new commits via `git push --force-with-lease`
 
 > [!NOTE]
-> See [these tips](https://stackoverflow.com/a/6217314/3984170) to split up and specific commits on a dev branch.
+> See [these tips](https://stackoverflow.com/a/6217314/3984170) to split up a commit on a dev branch.
 
 ### Pull Requests
 
