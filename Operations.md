@@ -116,6 +116,11 @@ With VS Code, we use [dev containers](https://code.visualstudio.com/docs/devcont
 
 Outside of a dev container, we may use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [tutorial](https://realpython.com/intro-to-pyenv/)).
 
+> [!TIP]
+> To install a compiled list of packages in a venv use `python3 -m pip install --requirement requirements.txt`
+>
+> To install `dcpy` use ``python3 -m pip install --editable . -c constraints.txt`
+
 In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
 
 1. write a list of packages in a file like `requirements.in` or `pyproject.toml`
