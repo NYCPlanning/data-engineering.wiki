@@ -11,6 +11,7 @@ Our github project focuses on issues and milestones rather than those and PRs. W
 
 We use milestones to create and track projects by grouping issues. We also have milestones and to document quarterly priorities and track data updates.
 
+> [!NOTE]
 > Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281).
 >
 > Until we can filter out closed milestones in our github project, we add "[closed]" to the end of the title.
