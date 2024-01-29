@@ -9,7 +9,7 @@ To plan and track work we use
 
 Our github project focuses on issues and milestones rather than those and PRs. We use it to document priorities, statuses, and timelines.
 
-We use milestones to create and track projects by grouping issues. We also have milestones to document quarterly priorities and track data updates.
+We use milestones to create and track projects by grouping issues. We also have quarterly milestones to document priorities and track data updates.
 
 > [!NOTE]
 > Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281).
