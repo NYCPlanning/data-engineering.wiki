@@ -14,7 +14,7 @@ We use milestones to create and track projects by grouping issues. We also have 
 > [!NOTE]
 > Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/issues/281).
 >
-> Until we can filter out closed milestones in our github project, we add "[closed]" to the end of the title.
+> We add `[closed]` and `[future]` to milestone titles so we can filter them out in our github project views.
 
 We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) excel file in SharePoint to document the release schedule for our data products.
 
