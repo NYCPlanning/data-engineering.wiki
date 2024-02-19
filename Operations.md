@@ -120,7 +120,9 @@ Outside of a dev container, we may use python virtual environments. There are ma
 > [!TIP]
 > To install a compiled list of packages in a venv use `python3 -m pip install --requirement requirements.txt`
 >
-> To install `dcpy` use ``python3 -m pip install --editable . -c constraints.txt`
+> To update installed packages use `python3 -m pip install --ignore-installed -r requirements.txt`
+>
+> To install `dcpy` use `python3 -m pip install --editable . -c constraints.txt`
 
 In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
 
