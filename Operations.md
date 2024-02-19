@@ -40,11 +40,11 @@ To coordinate cross-team work we use the [GDE Q4 Spint Outline](https://nyco365.
 
 ## Building data products
 
-We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
+We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `edm-recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
 
 Runs of our primary build action are [here](https://github.com/NYCPlanning/data-engineering/actions/workflows/build.yml).
 
-For some data products, we use the [Data Engineering QA website](https://de-qaqc.nycplanningdigital.com /?page=Home) to review build outputs.
+For some data products, we use our [Data Engineering QA website](https://de-qaqc.nycplanningdigital.com) to review build outputs.
 
 ### Steps
 
