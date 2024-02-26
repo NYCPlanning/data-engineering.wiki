@@ -2,8 +2,8 @@
 
 To plan and track work we use
 
-- repo issues
-- repo [milestones](https://github.com/NYCPlanning/data-engineering/milestones?direction=asc&sort=due_date&state=open)
+- [milestones](https://github.com/NYCPlanning/data-engineering/milestones?direction=asc&sort=due_date&state=open)
+- [issues](https://github.com/NYCPlanning/data-engineering/issues)
 - the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
 - the Data Engineering channel in Microsoft Teams
 
