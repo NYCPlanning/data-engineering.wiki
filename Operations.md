@@ -39,7 +39,7 @@ To coordinate cross-team work we use the [GDE Q4 Spint Outline](https://nyco365.
 
 ## Data Platform
 
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='700'>
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='1000'>
 
 ## Building data products
 
@@ -53,7 +53,7 @@ For some data products, we use our [Data Engineering QA website](https://de-qaqc
 
 ### Steps
 
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='700'>
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
 
 > :construction: This diagram is from a dev branch, not main yet
 
