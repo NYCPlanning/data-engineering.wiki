@@ -37,10 +37,15 @@ Our periodic meetings are
 
 To coordinate cross-team work we use the [GDE Q4 Spint Outline](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/GDE%20-%20Q4%20sprint%20outline.docx?d=w14a3315bd0504ae595f74599b0d3d0d8&csf=1&web=1&e=hZoDC3) and the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo.
 
+## Data Platform
+
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='700'>
 
 ## Building data products
 
-We primarily use github actions to build a dataset. Those builds often expect all source data to have already been extracted to our S3 bucket named `edm-recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
+We use github actions to build data products.
+
+Builds expect all source data to be extracted to our S3 bucket named `edm-recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
 
 Runs of our primary build action are [here](https://github.com/NYCPlanning/data-engineering/actions/workflows/build.yml).
 
@@ -54,7 +59,7 @@ For some data products, we use our [Data Engineering QA website](https://de-qaqc
 
 1. Ensure source data is ...
 2. ...
-3. Share build output
+3. Share build output 
 
 > :construction: Although we've consolidated our primary data products and begun standardizing their build processes, there are some that are still very unique and/or built in their own repos.
 
