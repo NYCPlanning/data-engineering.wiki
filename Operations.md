@@ -7,7 +7,7 @@ To plan and track work we use
 - the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
 - the Data Engineering channel in Microsoft Teams
 
-Our github project focuses on issues and milestones rather than those and PRs. We use it to document priorities, statuses, and timelines.
+Our github project focuses on issues and milestones rather than PRs. We use it to document priorities, statuses, and timelines.
 
 We use milestones to create and track projects by grouping issues. We also use quarterly milestones to document priorities and track data updates.
 
