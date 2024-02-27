@@ -183,6 +183,7 @@ For code comments, we recommend using consistent tags (inspired by [Better Comme
 
 - [dbt best practices](https://docs.getdbt.com/guides/best-practices)
 - [dbt glossary](https://docs.getdbt.com/glossary)
+- [pre-commit dbt](https://docs.getdbt.com/blog/enforcing-rules-pre-commit-dbt)
 - [Gitlab data infrastructure](https://about.gitlab.com/handbook/business-technology/data-team/platform/infrastructure/)
 - [Column names as contracts](https://emilyriederer.netlify.app/post/column-name-contracts/)
 
