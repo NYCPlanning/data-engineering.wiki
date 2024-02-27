@@ -176,6 +176,7 @@ For code comments, we recommend using consistent tags (inspired by [Better Comme
 ### Code
 
 - [Google python](https://google.github.io/styleguide/pyguide.html)
+- [dbt Labs sql](https://docs.getdbt.com/best-practices/how-we-style/2-how-we-style-our-sql)
 - [Gitlab sql](https://about.gitlab.com/handbook/business-technology/data-team/platform/sql-style-guide/)
 - [Gitlab dbt](https://about.gitlab.com/handbook/business-technology/data-team/platform/dbt-guide/#vscode-extension-dbt-power-user)
 
