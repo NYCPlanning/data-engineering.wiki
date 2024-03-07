@@ -2,6 +2,11 @@
 
 ## [Home](https://github.com/NYCPlanning/data-engineering/wiki)
 
+## Team
+
+- [Operations](https://github.com/NYCPlanning/data-engineering/wiki/Operations)
+- [Code Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
+
 ## [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
 
 <details>
@@ -21,8 +26,6 @@
 - [TDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-TDB)
 
 </details>
-
-## [Operations](https://github.com/NYCPlanning/data-engineering/wiki/Operations)
 
 ## [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
 
