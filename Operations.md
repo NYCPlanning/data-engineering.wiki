@@ -5,13 +5,14 @@
 To plan and track work we use
 
 - [issues](https://github.com/NYCPlanning/data-engineering/issues)
-- [project issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3Aproject+)
+- [project issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3Aproject)
+- [data update issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3A%22data+update%22)
 - Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
 - Data Engineering channel in Microsoft Teams
 
-Our github project focuses on milestones and issues rather than PRs. We use it to track projects, priorities, and timelines.
+Our github project reflects our projects, priorities, and timelines. It focuses on issues rather than PRs.
 
-We use milestones to create and track projects by grouping issues. We also use quarterly milestones to document priorities and group data updates.
+When we plan to work on something that will require multiple issues, we use a project issue as a home base for discussions and tracking of those smaller tasks.
 
 > [!NOTE]
 > Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/labels/project).
