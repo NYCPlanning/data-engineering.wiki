@@ -20,7 +20,9 @@ We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANN
 
 We use the [DE Projects by Year](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) excel file in SharePoint to plan projects for the upcoming year.
 
-## Team
+To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
+
+## Meetings
 
 Our periodic meetings are
 
@@ -34,8 +36,6 @@ Our periodic meetings are
 - quarterly retro & planning
   - before the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
-
-To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
 
 ## Github use
 
@@ -83,7 +83,7 @@ Mark the PR as Ready for Review and request the reviewer(s) when development on 
 
 Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
 
-## Local setup
+## Local development setup
 
 Generally, these are the programs we use for local development:
 
@@ -125,42 +125,6 @@ To create a new DB for a product using DBeaver:
     CREATE EXTENSION postgis;
     CREATE EXTENSION fuzzystrmatch;
     ```
-
-## Style guides
-
-We use [`black`](https://black.readthedocs.io/en/stable/) and [`sqlfluff`](https://docs.sqlfluff.com/en/stable/index.html) to lint and format our python and SQL code.
-
-```bash
-black --diff --color --check directory/file.py
-black directory/file.py
-
-sqlfluff lint products/.../file.sql
-sqlfluff fix products/.../file.sql
-```
-
-For code comments, we recommend using consistent tags (inspired by [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)):
-
-```python
-# TODO refactor this function to make it faster
-# ! Deprecated function, do not use
-# * This is an important note
-# ? Should this variable be renamed for consistency?
-```
-
-### Code
-
-- [Google python](https://google.github.io/styleguide/pyguide.html)
-- [dbt Labs sql](https://docs.getdbt.com/best-practices/how-we-style/2-how-we-style-our-sql)
-- [Gitlab sql](https://about.gitlab.com/handbook/business-technology/data-team/platform/sql-style-guide/)
-- [Gitlab dbt](https://about.gitlab.com/handbook/business-technology/data-team/platform/dbt-guide/#vscode-extension-dbt-power-user)
-
-### Data
-
-- [dbt best practices](https://docs.getdbt.com/guides/best-practices)
-- [dbt glossary](https://docs.getdbt.com/glossary)
-- [pre-commit dbt](https://docs.getdbt.com/blog/enforcing-rules-pre-commit-dbt)
-- [Gitlab data infrastructure](https://about.gitlab.com/handbook/business-technology/data-team/platform/infrastructure/)
-- [Column names as contracts](https://emilyriederer.netlify.app/post/column-name-contracts/)
 
 ## Handy code
 
