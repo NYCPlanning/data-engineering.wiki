@@ -1,8 +1,8 @@
 ## Planning
 > [!WARNING]
-> We no longer need to use milestones to group related issues. See the new "Projects by sprint" view [here](https://github.com/orgs/NYCPlanning/projects/27/views/4). This page will be updated ASAP to reflect this change.
+> We no longer need to use milestones to group related issues. See the new "Projects by sprint" view [here](https://github.com/orgs/NYCPlanning/projects/27/views/4). This page has been updated to reflect this change.
 
-To plan and track work we use
+To plan and track work we use:
 
 - [issues](https://github.com/NYCPlanning/data-engineering/issues)
 - [project issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3Aproject)
