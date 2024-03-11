@@ -23,17 +23,16 @@ We use the [DE Projects by Year](https://nyco365.sharepoint.com/:x:/r/sites/NYCP
 
 ## Meetings
 
-Our periodic meetings are
-
+Our periodic meetings are:
 - daily standup
 - biweekly sprint retro & planning
-  - during the first standup
+  - during the first standup of the sprint
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Sprint%20plannings.docx?d=wbb6b79c4814f49be878d058f6f954138&csf=1&web=1&e=psR8TW)
 - biweekly roadmapping
-  - before sprint retro
+  - the first Wednesday of a sprint
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Roadmap%20meetings.docx?d=wadc92334813f474fb7a6ef9817008612&csf=1&web=1&e=vwIIsr)
 - quarterly retro & planning
-  - before the last sprint of a quarter
+  - the week before the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
 
 ## Github use
