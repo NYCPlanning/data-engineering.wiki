@@ -35,33 +35,7 @@ Our periodic meetings are
   - before the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
 
-To coordinate cross-team work we use the [GDE Q4 Spint Outline](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/GDE%20-%20Q4%20sprint%20outline.docx?d=w14a3315bd0504ae595f74599b0d3d0d8&csf=1&web=1&e=hZoDC3) and the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo.
-
-## Data Platform
-
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='1000'>
-
-## Building data products
-
-We use github actions to build data products.
-
-Builds expect all source data to be extracted to our S3 bucket named `edm-recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
-
-Runs of our primary build action are [here](https://github.com/NYCPlanning/data-engineering/actions/workflows/build.yml).
-
-For some data products, we use our [Data Engineering QA website](https://de-qaqc.nycplanningdigital.com) to review build outputs.
-
-### Steps
-
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
-
-> :construction: This diagram is from a dev branch, not main yet
-
-1. Ensure source data is ...
-2. ...
-3. Share build output 
-
-> :construction: Although we've consolidated our primary data products and begun standardizing their build processes, there are some that are still very unique and/or built in their own repos.
+To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
 
 ## Github use
 
