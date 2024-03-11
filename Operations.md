@@ -1,29 +1,25 @@
-## Planning
+## Planning and tracking work
 > [!WARNING]
 > We no longer need to use milestones to group related issues. See the new "Projects by sprint" view [here](https://github.com/orgs/NYCPlanning/projects/27/views/4). This page has been updated to reflect this change.
 
-To plan and track work we use:
+Our [github project](https://github.com/orgs/NYCPlanning/projects/27) reflects our data updates, projects, and timelines. It focuses on issues rather than PRs.
 
+To plan and track our work we use:
 - [issues](https://github.com/NYCPlanning/data-engineering/issues)
 - [project issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3Aproject)
 - [data update issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3A%22data+update%22)
 - Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
 - Data Engineering channel in Microsoft Teams
 
-Our github project reflects our projects, priorities, and timelines. It focuses on issues rather than PRs.
-
 When we plan to work on something that will require multiple issues, we use a project issue as a home base for discussions and tracking of those smaller tasks.
 
-> [!NOTE]
-> Milestones only have a few features: title, description, and due date. If documenting discussions, notes, or updates is important for a project, it may be helpful to create a top-level [project issue](https://github.com/NYCPlanning/data-engineering/labels/project).
->
-> We add `[closed]` and `[future]` to milestone titles so we can filter them out in our github project views.
+To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
+
+## Planning Documents
 
 We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) excel file in SharePoint to document the release schedule for our data products.
 
 We use the [DE Projects by Year](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) excel file in SharePoint to plan projects for the upcoming year.
-
-To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
 
 ## Meetings
 
