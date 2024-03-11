@@ -1,11 +1,6 @@
-# DCP Data Engineering
-
 ## [Home](https://github.com/NYCPlanning/data-engineering/wiki)
 
-## Team
-
-- [Operations](https://github.com/NYCPlanning/data-engineering/wiki/Operations)
-- [Code Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
+## [Data Glossary](https://github.com/NYCPlanning/data-engineering/wiki/Data-Glossary)
 
 ## [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
 
@@ -27,6 +22,11 @@
 
 </details>
 
+## Team
+
+- [Operations](https://github.com/NYCPlanning/data-engineering/wiki/Operations)
+- [Code Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
+- [Onboarding](https://github.com/NYCPlanning/data-engineering/wiki/Onboarding)
+
 ## [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
 
-## [Onboarding](https://github.com/NYCPlanning/data-engineering/wiki/Onboarding)
