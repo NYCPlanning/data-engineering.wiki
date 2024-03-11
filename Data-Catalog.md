@@ -8,20 +8,20 @@ The release schedule for our data products is in the
 Details on all DCP Open Data products are in the [GIS Open Data excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/_layouts/15/Doc.aspx?sourcedoc=%7B6735537B-8D8E-437A-B5E5-3A6B54194B24%7D&file=Open_Data.xlsx&action=default&mobileredirect=true) in Sharepoint.
 
 
-| Name                                      | Common Acronym    | Primary Engineer | Old Repo                                                            |
-| ----------------------------------------- | ----------------- | ---------------- | ------------------------------------------------------------------- |
-| Capital Projects Database                 | CPDB              | -                | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   |
-| City Environmental Quality Review         | CEQR              | -                | [ceqr-app-data](https://github.com/NYCPlanning/ceqr-app-data)                   |
-| City Owned and Leased Properties Database | COLP              | -                | [db-colp](https://github.com/NYCPlanning/db-colp)                   |
-| Community Board Budget Requests           | CBBR              | -                | [db-cbbr](https://github.com/NYCPlanning/db-cbbr)                   |
-| Developments Database                     | DevDB / HousingDB | -                | [db-developments](https://github.com/NYCPlanning/db-developments)   |
-| Facilities Database                       | FacDB             | -                | [db-facilities](https://github.com/NYCPlanning/db-facilities)       |
-| Known Projects Database                   | KPDB              | -                | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) |
-| Population Fact Finder                    | PFF               | -                | [db-factfinder](https://github.com/NYCPlanning/db-factfinder)       |
-| Primary Land Use Tax Lot Output           | PLUTO             | -                | [db-pluto](https://github.com/NYCPlanning/db-pluto)                 |
-| ZAP Open Data                             | ZAP               | -            | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata)   |
-| Zoning Tax Lots Database                  | ZTL               | -                | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) |
-| Template Database                         | TDB               | -                | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) |
+| Name                                      | Acronym           | Old Repo                                                            |
+| ----------------------------------------- | ----------------- | ------------------------------------------------------------------- |
+| Capital Projects Database                 | CPDB              | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   |
+| City Environmental Quality Review         | CEQR              | [ceqr-app-data](https://github.com/NYCPlanning/ceqr-app-data)                   |
+| City Owned and Leased Properties Database | COLP              | [db-colp](https://github.com/NYCPlanning/db-colp)                   |
+| Community Board Budget Requests           | CBBR              | [db-cbbr](https://github.com/NYCPlanning/db-cbbr)                   |
+| Developments Database                     | DevDB / HousingDB | [db-developments](https://github.com/NYCPlanning/db-developments)   |
+| Facilities Database                       | FacDB             | [db-facilities](https://github.com/NYCPlanning/db-facilities)       |
+| Known Projects Database                   | KPDB              | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) |
+| Population Fact Finder                    | PFF               | [db-factfinder](https://github.com/NYCPlanning/db-factfinder)       |
+| Primary Land Use Tax Lot Output           | PLUTO             | [db-pluto](https://github.com/NYCPlanning/db-pluto)                 |
+| ZAP Open Data                             | ZAP               | [db-zap-opendata](https://github.com/NYCPlanning/db-zap-opendata)   |
+| Zoning Tax Lots Database                  | ZTL               | [db-zoningtaxlots](https://github.com/NYCPlanning/db-zoningtaxlots) |
+| Template Database                         | TDB               | [db-template-repo](https://github.com/NYCPlanning/db-template-repo) |
 
 ## Other data products
 
