@@ -1,8 +1,9 @@
 ## Planning
+> [!WARNING]
+> We no longer need to use milestones to group related issues. See the new "Projects by sprint" view [here](https://github.com/orgs/NYCPlanning/projects/27/views/4). This page will be updated ASAP to reflect this change.
 
 To plan and track work we use
 
-- [milestones](https://github.com/NYCPlanning/data-engineering/milestones?direction=asc&sort=due_date&state=open)
 - [issues](https://github.com/NYCPlanning/data-engineering/issues)
 - the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
 - the Data Engineering channel in Microsoft Teams
