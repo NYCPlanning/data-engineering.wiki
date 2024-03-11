@@ -42,14 +42,13 @@ Our periodic meetings are:
 Previously, every data product the team built had it's own repo. We now use:
 
 - [`data-engineering`](https://github.com/NYCPlanning/data-engineering) to build all data products, build, the [QA app](https://de-qaqc.nycplanningdigital.com/), and extract source data to S3 file storage
+- [`edm-data-operations`](https://github.com/NYCPlanning/edm-data-operations) to alert ITD's QA team of certain data updates
 - [`db-gru-qaqc`](https://github.com/NYCPlanning/db-gru-qaqc) to run QAQC checks for GRU-maintained products
 - [`python-geosupport`](https://github.com/NYCPlanning/python-geosupport) to create python bindings for DCP's geocoding software called Geosupport
 
-> :construction: Although we've consolidated our primary data products and archived their repos, there are some that are still maintained and built in their own repos.
-
 ### Branches
 
-We have a single `main` branch and many feature branches. Feature branches are merged to `main` via Pull Requests.
+We have a single `main` branch and many feature branches. Feature branches are merged to `main` via pull requests.
 
 ### Commits
 
@@ -61,13 +60,13 @@ In the interest of more atomic and meaningful commits on `main`, we strongly enc
 To clean up commits on a dev branch:
 
 1. Casually make commits to your dev branch
-2. Rewrite the dev branch history using either `git rebase -i main` or `git reset --soft main`
+2. Locally rewrite your dev branch's history using `git rebase -i main` or `git reset --soft main`
 3. Force push the new commits via `git push --force-with-lease`
 
 > [!NOTE]
 > See [these tips](https://stackoverflow.com/a/6217314/3984170) to split up a commit on a dev branch.
 
-### Pull Requests
+### Pull requests
 
 Open a draft PR early in the development process. A descriptive title, links to relevant issues, or a short description are good ways to help reviewers get relevant information.
 
@@ -86,13 +85,13 @@ Implement changes as needed, re-request final review (from same reviewer) after 
 Generally, these are the programs we use for local development:
 
 - VS Code
-- Docker Desktop
 - Cyberduck
 - DBeaver
+- Docker Desktop
 
-With VS Code, we use [dev containers](https://code.visualstudio.com/docs/devcontainers/containers) to create isolated local environments. These containers are defined in a repo using files in a top-level directory named `.devcontainer`.
+With VS Code, we can use [dev containers](https://code.visualstudio.com/docs/devcontainers/containers) to create isolated local environments. These containers are defined in a repo using files in a top-level directory named `.devcontainer`.
 
-Outside of a dev container, we may use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [tutorial](https://realpython.com/intro-to-pyenv/)).
+Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [tutorial](https://realpython.com/intro-to-pyenv/)).
 
 > [!TIP]
 > To install a compiled list of packages in a venv use `python3 -m pip install --requirement requirements.txt`
@@ -103,20 +102,20 @@ Outside of a dev container, we may use python virtual environments. There are ma
 
 In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
 
-1. write a list of packages in a file like `requirements.in` or `pyproject.toml`
-2. compile a list of their pinned versions and dependencies to generate a `requirements.txt`
-3. install the compiled list of packages
+1. Write a list of packages in a file like `requirements.in` or `pyproject.toml`
+2. Compile a list of their pinned versions and dependencies to generate a `requirements.txt`
+3. Install the compiled list of packages
 
 ## Database management
 
 For most product builds, we use our persistent Postgres DB cluster named `edm-data`. Each product has it's own DB.
 
 To create a new DB for a product using DBeaver:
-1. Right click on `edm-data` in the Navigator panel and select Connection View -> Advanced
-2. Right click on `edm-data` and select Create -> Database
-3. For Database name, use the existing convention of `db-producct_acronym`
-4. Change the Tablespace selection from pg_default to Default
-5. Click OK
+1. Right click on `edm-data` in the Navigator panel and select `Connection View -> Advanced`
+2. Right click on `edm-data` and select `Create -> Database`
+3. For database name, use our convention of `db-product-name`
+4. Change the `Tablespace` selection from `pg_default` to `Default`
+5. Click `OK`
 6. Add the postgres extensions we typically use in a build:
 
     ```sql
