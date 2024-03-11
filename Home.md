@@ -2,8 +2,6 @@
 
 The Department of City Planning (DCP) is New York City’s primary land use agency and is instrumental in designing the City’s physical and socioeconomic framework. DCP’s ambition is to make all of New York a better place to live, to maintain what works, and improve what doesn’t.
 
-[Glossary of Zoning Terms](https://www.nyc.gov/site/planning/zoning/glossary.page)
-
 ## About us
 
 Data Engineering is a team within DCP’s Geographic Data and Engineering (GDE) group.
