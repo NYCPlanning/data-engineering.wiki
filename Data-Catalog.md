@@ -11,10 +11,11 @@ Details on all DCP Open Data products are in the [GIS Open Data excel file](http
 | Name                                      | Acronym           | Old Repo                                                            |
 | ----------------------------------------- | ----------------- | ------------------------------------------------------------------- |
 | Capital Projects Database                 | CPDB              | [db-cpdb](https://github.com/NYCPlanning/db-cpdb)                   |
-| City Environmental Quality Review         | CEQR              | [ceqr-app-data](https://github.com/NYCPlanning/ceqr-app-data)                   |
+| City Environmental Quality Review         | CEQR              | [ceqr-app-data](https://github.com/NYCPlanning/ceqr-app-data)       |
 | City Owned and Leased Properties Database | COLP              | [db-colp](https://github.com/NYCPlanning/db-colp)                   |
 | Community Board Budget Requests           | CBBR              | [db-cbbr](https://github.com/NYCPlanning/db-cbbr)                   |
 | Developments Database                     | DevDB / HousingDB | [db-developments](https://github.com/NYCPlanning/db-developments)   |
+| Equitable Development Data Tool           | EDDE              | TODO [db-equitable-development-tool](https://github.com/NYCPlanning/db-equitable-development-tool) |
 | Facilities Database                       | FacDB             | [db-facilities](https://github.com/NYCPlanning/db-facilities)       |
 | Known Projects Database                   | KPDB              | [db-knownprojects](https://github.com/NYCPlanning/db-knownprojects) |
 | Population Fact Finder                    | PFF               | [db-factfinder](https://github.com/NYCPlanning/db-factfinder)       |
