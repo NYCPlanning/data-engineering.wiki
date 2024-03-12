@@ -8,10 +8,11 @@
 <summary>Product Wikis</summary>
 
 - [CBBR](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CBBR)
-- #TODO CEQR
+- TODO CEQR
 - [COLP](https://github.com/NYCPlanning/data-engineering/wiki/Product:-COLP)
 - [CPDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CPDB)
 - [DevDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-DevDB)
+- TODO EDDE
 - [FacDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-FacDB)
 - [KPDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-KPDB)
 - [PFF](https://github.com/NYCPlanning/data-engineering/wiki/Product:-Population-Factfinder)
