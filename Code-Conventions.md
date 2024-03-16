@@ -1,7 +1,9 @@
 ## dbt
+
 See dbt's own [style guide](https://docs.getdbt.com/best-practices/how-we-style/0-how-we-style-our-dbt-projects) for reference
 
 ### Model Folders/File Structure
+
 We largely follow dbt's conventions but don't love the term "marts" for product/output tables, so we have
 - staging
 - intermediate
@@ -37,7 +39,7 @@ For code comments, we recommend using consistent tags (inspired by [Better Comme
 # ? Should this variable be renamed for consistency?
 ```
 
-### External Style Guides
+### Style guides
 
 #### Code
 
@@ -53,3 +55,7 @@ For code comments, we recommend using consistent tags (inspired by [Better Comme
 - [pre-commit dbt](https://docs.getdbt.com/blog/enforcing-rules-pre-commit-dbt)
 - [Gitlab data infrastructure](https://about.gitlab.com/handbook/business-technology/data-team/platform/infrastructure/)
 - [Column names as contracts](https://emilyriederer.netlify.app/post/column-name-contracts/)
+
+## Learning resources
+
+- [dbt video series](https://www.youtube.com/playlist?list=PLy4OcwImJzBLJzLYxpxaPUmCWp8j1esvT)
