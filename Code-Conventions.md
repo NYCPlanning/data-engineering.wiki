@@ -31,13 +31,13 @@ We largely follow dbt's conventions but don't love the term "marts" for product/
 
 #### `product`
 
-**product**s are output tables. They often have columns renamed for the purpose of business users. Every table that is exported and packaged as part of a build should be defined here.
+**product** models are output tables. They often have columns renamed for the purpose of business users. Every table that is exported and packaged as part of a build should be defined here.
 
 Product tables do **not** need a prefix.
 
 #### `staging`
 
-**staging** largely follows [dbt](https://docs.getdbt.com/best-practices/how-we-structure/2-staging)'s idea - any preprocessing step that **does not join other tables** and does relatively simple operations on data **without fundamentally changing the structure of the data** can be a staging table.
+**staging** models largely follows [dbt](https://docs.getdbt.com/best-practices/how-we-structure/2-staging)'s idea - any preprocessing step that **does not join other tables** and does relatively simple operations on data **without fundamentally changing the structure of the data** can be a staging table.
 
 All staging tables should have `stg__` prefix.
 
@@ -45,7 +45,7 @@ We're still deciding a bit if every data source needs a staging table, for now w
 
 #### `intermediate`
 
-**intermediate** tables are everything else, i.e. the actual "transformation" logic of the pipeline.
+**intermediate** models are everything else, i.e. the actual "transformation" logic of the pipeline.
 
 All intermediate tables should have `int__` prefixes. It's perfectly fine to have a bunch of intermediate files all at the root level of this folder, if they're logically named. However, we encourage grouping by subfolders within the intermediate folder logically by the entities represented.
 
