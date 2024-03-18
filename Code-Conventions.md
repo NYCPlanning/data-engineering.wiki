@@ -1,4 +1,4 @@
-## Format
+## Code formatting
 
 We use [`black`](https://black.readthedocs.io/en/stable/) and [`sqlfluff`](https://docs.sqlfluff.com/en/stable/index.html) to lint and format our python and SQL code.
 
@@ -20,7 +20,13 @@ For code comments, we recommend using consistent tags (inspired by [Better Comme
 ```
 ## dbt
 
-See dbt's own [style guide](https://docs.getdbt.com/best-practices/how-we-style/0-how-we-style-our-dbt-projects) for reference
+See dbt's own [style guide](https://docs.getdbt.com/best-practices/how-we-style/0-how-we-style-our-dbt-projects) for reference.
+
+We use [`dbt-checkpoint`](https://github.com/dbt-checkpoint/dbt-checkpoint) to validate our dbt project conventions.
+
+```bash
+...
+```
 
 ### Model Folders/File Structure
 
