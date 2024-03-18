@@ -29,8 +29,6 @@ We largely follow dbt's conventions but don't love the term "marts" for product/
 - intermediate
 - product
 
-I'm going to describe them out of order of "operation" but in order of simplicity instead.
-
 #### `product`
 
 **product**s are output tables. They often have columns renamed for the purpose of business users. Every table that is exported and packaged as part of a build should be defined here.
