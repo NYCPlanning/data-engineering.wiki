@@ -25,7 +25,10 @@ See dbt's own [style guide](https://docs.getdbt.com/best-practices/how-we-style/
 We use [`dbt-checkpoint`](https://github.com/dbt-checkpoint/dbt-checkpoint) to validate our dbt project conventions.
 
 ```bash
-...
+# Environment variables required by the product's profiles.yml file must be set
+dbt deps --profiles-dir products/product_directory --project-dir products/product_directory
+dbt seed --profiles-dir products/product_directory --project-dir products/product_directory
+pre-commit run --all-files
 ```
 
 ### Model Folders/File Structure
