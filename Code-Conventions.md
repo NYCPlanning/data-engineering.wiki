@@ -80,3 +80,4 @@ In the case of `green_fast_track`, many different data sources had transformatio
 ## Learning resources
 
 - [dbt video series](https://www.youtube.com/playlist?list=PLy4OcwImJzBLJzLYxpxaPUmCWp8j1esvT)
+- [dbt jinja cheat sheet](https://datacoves.com/post/dbt-jinja-functions-cheat-sheet)
