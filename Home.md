@@ -12,6 +12,8 @@ As data engineers we develop data products. We’re responsible for creating new
 
 The data we produce are used by planners and civic technologists alike in analyses, which help inform decisions that ultimately shape NYC. Our data products also power downstream applications, such as NYC’s Zoning and Land Use Map, used by planners, policy makers, and the public. Therefore, it’s imperative that we publish data and supporting documentation of the highest quality.
 
+Email: DataEngineering_DL@planning.nyc.gov
+
 ## Our mission
 
 ### Product
