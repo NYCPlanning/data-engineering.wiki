@@ -1,6 +1,6 @@
 ## NYC Planning
 
-The Department of City Planning (DCP) is New York City’s primary land use agency and is instrumental in designing the City’s physical and socioeconomic framework. DCP’s ambition is to make all of New York a better place to live, to maintain what works, and improve what doesn’t.
+The [Department of City Planning](https://www.nyc.gov/site/planning/about/department.page) (DCP) is New York City’s primary land use agency and is instrumental in designing the City’s physical and socioeconomic framework. DCP’s ambition is to make all of New York a better place to live, to maintain what works, and improve what doesn’t.
 
 ## About us
 
