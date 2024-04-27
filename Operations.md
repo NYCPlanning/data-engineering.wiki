@@ -91,7 +91,7 @@ Generally, these are the programs we use for local development:
 
 With VS Code, we can use [dev containers](https://code.visualstudio.com/docs/devcontainers/containers) to create isolated local environments. These containers are defined in a repo using files in a top-level directory named `.devcontainer`.
 
-Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [tutorial](https://realpython.com/intro-to-pyenv/)).
+Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)).
 
 > [!TIP]
 > To install a compiled list of packages in a venv use `python3 -m pip install --requirement requirements.txt`
