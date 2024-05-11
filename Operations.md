@@ -91,14 +91,16 @@ Generally, these are the programs we use for local development:
 
 With VS Code, we can use [dev containers](https://code.visualstudio.com/docs/devcontainers/containers) to create isolated local environments. These containers are defined in a repo using files in a top-level directory named `.devcontainer`.
 
+### python
+
 Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)).
 
-> [!TIP]
-> To install a compiled list of packages in a venv use `python3 -m pip install --requirement requirements.txt`
->
-> To update installed packages use `python3 -m pip install --ignore-installed -r requirements.txt`
->
-> To install `dcpy` use `python3 -m pip install --editable . -c constraints.txt`
+To install this repo's python packages and the `dcpy` package:
+
+```bash
+python3 -m pip install --requirement python/requirements.txt
+python3 -m pip install --editable . -c constraints.txt
+``
 
 In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
 
