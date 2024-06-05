@@ -99,7 +99,7 @@ To install this repo's python packages and the `dcpy` package:
 
 ```bash
 python3 -m pip install --requirement python/requirements.txt
-python3 -m pip install --editable . -c constraints.txt
+python3 -m pip install --editable . -c python/constraints.txt
 ```
 
 In order to manage python packages for each data product codebase or repo, we often use [pip-tools](https://github.com/jazzband/pip-tools) to allow us to:
