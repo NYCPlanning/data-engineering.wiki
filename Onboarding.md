@@ -9,6 +9,7 @@ This repository is our primary location for code, issues, and automated workflow
 ## Dev Setup
 <details>
 <summary><b>Tools/Installation</b></summary>
+
 #### VSCode
 Most developers at DCP use [VSCode](https://code.visualstudio.com/download)
 
