@@ -50,7 +50,7 @@ We use [DigitalOcean](https://www.digitalocean.com/). Request access from a team
 
 <details>
 
-<summary><b>Local Development</b></summary>
+<summary><b>Development Environment</b></summary>
 This section describes general workflow how to run code (qa app, data pipeline, etc) locally
 
 ### Step 1: Code setup
