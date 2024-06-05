@@ -13,15 +13,19 @@ This repository is our primary location for code, issues, and automated workflow
 #### VSCode
 Most developers at DCP use [VSCode](https://code.visualstudio.com/download)
 
-Common Extensions:
-- Jupyter Notebooks
-- Python  
-- Docker  
+Definite extensions to install:
+- Python
+- Dev Containers
+- Pylance
+- Docker
+
+Other potentially useful ones
+- Jupyter
 - GitLens
 - CodeRunner
-- Pylance
-- Bandit Linter
-- Dev Containers
+- Rainbow CSV
+- Data Wrangler
+- power user for dbt
 
 #### 1password
 We store secrets, credentials, etc in 1password. Talk to a teammate to get set up
