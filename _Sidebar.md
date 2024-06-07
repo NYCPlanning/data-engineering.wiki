@@ -12,7 +12,7 @@
 - [COLP](https://github.com/NYCPlanning/data-engineering/wiki/Product:-COLP)
 - [CPDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CPDB)
 - [DevDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-DevDB)
-- TODO EDDE
+- [EDDE](https://github.com/NYCPlanning/data-engineering/wiki/Product:-EDDE)
 - [FacDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-FacDB)
 - TODO GFT
 - [KPDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-KPDB)
