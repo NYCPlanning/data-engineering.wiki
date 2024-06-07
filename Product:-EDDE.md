@@ -1,5 +1,5 @@
 > [!CAUTION]
-> This is the archived product README
+> This is the archived product README.
 
 # Equitable Development Tool
 
@@ -37,6 +37,6 @@ Workflows can be run in github actions manually via workflow dispatch. Census ex
 ***
 
 > [!CAUTION]
-> This is the archived product wiki
+> This is the archived product wiki.
 
 [Archived wiki](https://github.com/NYCPlanning/db-equitable-development-tool/wiki)
