@@ -87,4 +87,3 @@ There are (at least) 2 ways to spin up the container:
 We specify instructions in the `docker-compose.yml` file which directories (Docker refers to them as 'volumes') we need in the container. In our case, it's `..:/workspace:cache` which is our entire `data-engineering` directory. 
 
 We can interact with git/GitHub as usual while working from a Docker container: i.e. pulling and pushing code. 
-</details>
