@@ -1,3 +1,17 @@
+## Building data products
+
+We use github actions to build data products.
+
+Builds expect all source data to be extracted to our S3 bucket named `edm-recipes`. We use [`db-data-library`](https://github.com/NYCPlanning/db-data-library) to do those extractions.
+
+Runs of our primary build action are [here](https://github.com/NYCPlanning/data-engineering/actions/workflows/build.yml).
+
+For some data products, we use our [Data Engineering QA website](https://de-qaqc.nycplanningdigital.com) to review build outputs.
+
+### Steps
+
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
+
 ## Planning and tracking work
 > [!WARNING]
 > We no longer need to use milestones to group related issues. See the new "Projects by sprint" view [here](https://github.com/orgs/NYCPlanning/projects/27/views/4). This page has been updated to reflect this change.
