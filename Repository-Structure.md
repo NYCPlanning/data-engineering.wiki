@@ -12,7 +12,7 @@ This folder contains bash utilities that are used across product builds, as well
 
 ## docker
 
-This folder contains bash scripts, DockerFiles, and more that are used to manage our various [docker images](https://hub.docker.com/orgs/nycplanning/members). In addition to being used for our dev container image for development, these images are used for most of our github actions.
+This folder contains bash scripts, DockerFiles, and more that are used to manage our various [docker images](https://hub.docker.com/orgs/nycplanning/repositories). In addition to being used for our dev container image for development, these images are used for most of our github actions.
 
 ## docs
 
