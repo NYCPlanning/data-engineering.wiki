@@ -3,7 +3,7 @@
 This wiki contains documentation pertaining to the mission, code, infrastructure, and practices of DCP Data Engineering.
 
 ### Getting started
-- Intro to DE
+- [Intro to DE](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
 - Developer Setup
 
 ### Code/Infrastructure
