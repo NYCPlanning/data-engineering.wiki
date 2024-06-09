@@ -1,34 +1,13 @@
-## [Home](https://github.com/NYCPlanning/data-engineering/wiki)
+### Getting started
+- [Intro to DE](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
+- [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
 
-## [Data Glossary](https://github.com/NYCPlanning/data-engineering/wiki/Data-Glossary)
+### Code/Infrastructure
+- [Repository Structure](https://github.com/NYCPlanning/data-engineering/wiki/Repository-Structure)
+- [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)
+- [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
+- [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
 
-## [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
-
-<details>
-<summary>Product Wikis</summary>
-
-- [CBBR](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CBBR)
-- TODO CEQR
-- [COLP](https://github.com/NYCPlanning/data-engineering/wiki/Product:-COLP)
-- [CPDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-CPDB)
-- [DevDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-DevDB)
-- [EDDE](https://github.com/NYCPlanning/data-engineering/wiki/Product:-EDDE)
-- [FacDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-FacDB)
-- TODO GFT
-- [KPDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-KPDB)
-- [PFF](https://github.com/NYCPlanning/data-engineering/wiki/Product:-Population-Factfinder)
-- [PLUTO](https://github.com/NYCPlanning/data-engineering/wiki/Product:-PLUTO)
-- [ZAP](https://github.com/NYCPlanning/data-engineering/wiki/Product:-ZAP)
-- [ZTL](https://github.com/NYCPlanning/data-engineering/wiki/Product:-ZTL)
-- [TDB](https://github.com/NYCPlanning/data-engineering/wiki/Product:-TDB)
-
-</details>
-
-## Team
-
-- [Operations](https://github.com/NYCPlanning/data-engineering/wiki/Operations)
-- [Code Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
-- [Onboarding](https://github.com/NYCPlanning/data-engineering/wiki/Onboarding)
-
-## [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
-
+### Data Products
+- [Operations/Product Lifecycle](https://github.com/NYCPlanning/data-engineering/wiki/Product-Lifecycle)
+- [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog) (Docs for products)
