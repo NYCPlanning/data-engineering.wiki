@@ -10,6 +10,7 @@ This wiki contains documentation pertaining to the mission, code, infrastructure
 - Repository Structure
 - [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)
 - [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
+- [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
 
 ### Data Operations
 - Source Data Ingestion
