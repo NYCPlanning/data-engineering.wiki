@@ -21,3 +21,4 @@ This wiki contains documentation pertaining to the mission, code, infrastructure
   - package/distribute
 
 ### Data Product Documentation
+- [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
