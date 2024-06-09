@@ -19,5 +19,9 @@ We do have a single cloud vm, a DO "Droplet". This hosts a streamlit app which w
 
 ### Overview
 
+`edm-inbox` is a bucket that we dump raw data into. We're phasing this out
+
+`edm-distributions` has been scrapped in favor of handling packaging/distribution in `edm-publishing`
+
 <a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='1000'>
 
