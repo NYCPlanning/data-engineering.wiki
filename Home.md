@@ -4,12 +4,12 @@ This wiki contains documentation pertaining to the mission, code, infrastructure
 
 ### Getting started
 - [Intro to DE](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
-- Developer Setup
+- [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
 
 ### Code/Infrastructure
 - Repository Structure
-- Cloud Infrastructure
-- Coding Conventions
+- [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)
+- [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
 
 ### Data Operations
 - Source Data Ingestion
