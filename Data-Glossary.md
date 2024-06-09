@@ -4,8 +4,4 @@ This glossary provides brief descriptions of planning and zoning terminology fou
 
 This description is complete sentences.
 
-#### Name
-
-This description is complete sentences.
-
 
