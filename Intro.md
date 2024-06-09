@@ -4,9 +4,9 @@ The [Department of City Planning](https://www.nyc.gov/site/planning/about/depart
 
 ## DCP Data Engineering
 
-Data Engineering (DE) is a team within DCP’s Geographic Data and Engineering (GDE) group. Before it was started in 2018, various complex datasets were produced, published, and maintained by technologists, planners and analysts throughout the agency, before it was argued and decided that a team was needed specifically for maintaining infrastructure around transforming data. At this point, we produce 11 primary datasets (or rather data _products_), and the production, QA, and distribution of these products are our primary focus and responsibility.
+Data Engineering (DE) is a team within DCP’s Geographic Data and Engineering (GDE) group. Various complex datasets were produced, published, and maintained by technologists, planners and analysts throughout the agency. In 2018, it was argued and decided that a team was needed specifically for maintaining infrastructure around transforming data, and Data Engineering at DCP began. 
 
-The data we produce are used by planners and civic technologists alike in analyses, which help inform decisions that ultimately shape NYC. Our data products also power downstream applications, such as NYC’s Zoning and Land Use Map, used by planners, policy makers, and the public. Therefore, it’s imperative that we publish data and supporting documentation of the highest quality.
+The data we produce are used by planners and civic technologists alike in analyses, which help inform decisions that ultimately shape NYC. Our data products also power downstream applications, such as NYC’s Zoning and Land Use Map, used by planners, policy makers, and the public. Therefore, it’s imperative that we publish data and supporting documentation of the highest quality. At this point, we produce 11 primary datasets (or rather data _products_), and the production, QA, and distribution of these products are our primary focus and responsibility.
 
 While production of data is our primary responsibility, that breaks down into some slightly more discrete tasks and responsibilities of DE. On the technical side of things, we are responsible for
 - Maintenance/creation of infrastructure
