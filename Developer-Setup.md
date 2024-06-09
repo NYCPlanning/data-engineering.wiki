@@ -4,11 +4,19 @@ Welcome to Data Engineering at DCP! This guide is intended to help you get you s
 This repository is our primary location for code, issues, and automated workflows.
 1. If you don't already have a Github account, create one, and have a team member add you to the NYCPlanning organization. You can either use a personal account to link to the organization or make one for DCP purposes (some of us on the team do each).
 2. [Generate SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and add your key to Github account.
-3. [Clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository  )
+3. [Clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+4. Create a `.env` file in the local `data-engineering` directory. Add environment variables to the `.env` file; they will be used when creating a Docker `dev` container (see docker). A few others are included, but the basic ones needed for most of our pipelines are
 
-## Dev Setup
-<details>
-<summary><b>Tools/Installation</b></summary>
+    ```
+    BUILD_ENGINE
+    AWS_S3_ENDPOINT
+    AWS_SECRET_ACCESS_KEY
+    AWS_ACCESS_KEY_ID
+    ```
+
+    Most of the relevant secrets can be found in 1password.
+
+## Tools
 
 #### VSCode
 Most developers at DCP use [VSCode](https://code.visualstudio.com/download)
@@ -43,38 +51,14 @@ For Spatial Analysis:
 - [QGIS](https://qgis.org/en/site/)
 - [Carto](https://carto.com/) Request a login from a team member
 
-### Cloud Platform
-We use [DigitalOcean](https://www.digitalocean.com/). Request access from a team-member
-
 ### Tools that are less used or being phased out
 - R
 - Poetry (Python package manager)
 
-</details>
-
-<details>
-
-<summary><b>Development Environment</b></summary>
+## Environment
 This section describes general workflow how to run code (qa app, data pipeline, etc) locally
 
-### Step 1: Code setup
-
-Clone `data-engineering` repo from GitHub to local machine.
-
-Create a `.env` file in the local `data-engineering` directory. Add environment variables to the `.env` file; they will be used when creating a Docker `dev` container (see docker). A few others are included, but the basic ones needed for most of our pipelines are
-
-```
-BUILD_ENGINE
-AWS_S3_ENDPOINT
-AWS_SECRET_ACCESS_KEY
-AWS_ACCESS_KEY_ID
-```
-
-Most of the relevant secrets can be found in 1password.
-
-### Step 2: Environment
-
-The simplest way to run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
+The simplest way to develop and run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
 
 All files needed for the container are stored in the `data-engineering/.devcontainer/` directory: 
 
