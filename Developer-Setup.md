@@ -87,3 +87,12 @@ There are (at least) 2 ways to spin up the container:
 We specify instructions in the `docker-compose.yml` file which directories (Docker refers to them as 'volumes') we need in the container. In our case, it's `..:/workspace:cache` which is our entire `data-engineering` directory. 
 
 We can interact with git/GitHub as usual while working from a Docker container: i.e. pulling and pushing code. 
+
+Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)).
+
+To install this repo's python packages and the `dcpy` package:
+
+```bash
+python3 -m pip install --requirement python/requirements.txt
+python3 -m pip install --editable . -c python/constraints.txt
+```
