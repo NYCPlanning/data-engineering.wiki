@@ -1,3 +1,6 @@
+> [!Warning]
+> This page is a bit of a stub at the moment
+
 ## Code formatting
 
 We use [`black`](https://black.readthedocs.io/en/stable/) and [`sqlfluff`](https://docs.sqlfluff.com/en/stable/index.html) to lint and format our python and SQL code.
