@@ -17,7 +17,7 @@ As far as our builds go, we don't actually have managed computing resources. We 
 
 We do have a single cloud vm, a DO "Droplet". This hosts a streamlit app which we use to QA the outputs of our builds. 
 
-### Overview
+### Diagram
 
 `edm-inbox` is a bucket that we dump raw data into. We're phasing this out
 
