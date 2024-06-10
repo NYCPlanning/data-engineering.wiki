@@ -81,3 +81,12 @@ In the case of `green_fast_track`, many different data sources had transformatio
 
 - [dbt video series](https://www.youtube.com/playlist?list=PLy4OcwImJzBLJzLYxpxaPUmCWp8j1esvT)
 - [dbt jinja cheat sheet](https://datacoves.com/post/dbt-jinja-functions-cheat-sheet)
+
+### Links
+- python
+  - sql database connections ([Gitlab orchestration_utils example](https://gitlab.com/gitlab-data/gitlab-data-utils/-/blob/master/gitlabdata/orchestration_utils.py))
+- sql
+  - [Boosting PostGIS Performance](https://symphony.is/blog/boosting-postgis-performance)
+- bash
+  - raising errors with [`set -e`](http://mywiki.wooledge.org/BashFAQ/105)
+- github [Emoji-Cheat-Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
