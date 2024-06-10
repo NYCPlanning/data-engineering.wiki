@@ -7,6 +7,8 @@ The release schedule for our data products is in the
 
 Details on all DCP Open Data products are in the [GIS Open Data excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/_layouts/15/Doc.aspx?sourcedoc=%7B6735537B-8D8E-437A-B5E5-3A6B54194B24%7D&file=Open_Data.xlsx&action=default&mobileredirect=true) in Sharepoint.
 
+Some docs still exist in the deprecated [docs repo](https://github.com/NYCPlanning/data-engineering-doc) ([actual docs site](https://nycplanning.github.io/data-engineering-doc/#/))
+
 
 | Name                                      | Acronym           | Old Repo                                                            |
 | ----------------------------------------- | ----------------- | ------------------------------------------------------------------- |
