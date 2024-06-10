@@ -9,8 +9,8 @@ This wiki contains documentation pertaining to the mission, code, infrastructure
 ### Code/Infrastructure
 - [Repository Structure](https://github.com/NYCPlanning/data-engineering/wiki/Repository-Structure)
 - [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)
-- [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
 - [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
+- [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
 - [Database Management](https://github.com/NYCPlanning/data-engineering/wiki/Database-Management)
 
 ### Data Products
