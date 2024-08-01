@@ -10,14 +10,12 @@ base feeds into 3 of our other four images. Let's call these our "production" im
 
 Then we also have **docker-geosupport**. This is a bare container with python and geosupport. This is potentially slightly more public-facing. It doesn't pull from build base, nor do we build "dev" versions of it.
 
-### Motivation
-In #390 I added some logic to build our three "production" images as part of PR tests when relevant code changes have occured, to allow testing of logic with new python requirements (or other changes to production environment). However, at some point I pulled out our "base" image so that we didn't have to build gdal from source each time we built one of these images. Our "base" image seemed static enough, so for the time I simply did not add any functionality for using a dev "base" image. 
+### Dev Images (NOT dev containers!)
 
-The downside of course is that this makes isolated testing of things like #950 (or bumping gdal versions, etc) tough.
+We maybe should have chosen a different word to avoid the confusion. These are not images that you use to build a dev container locally, but rather tags of our images _specific to dev/feature branches_
 
-### Changes
+Dev images are built automatically as part of PR tests if relevant code changes have been made in the PR.
 
-Basically, there's a bit of a decision tree now when we have a pr test
 ```mermaid
 flowchart
 1[Changes to base image in pr?] --Yes--> 2[Changes to base image since last push?]
@@ -32,13 +30,3 @@ flowchart
 4 --> 8
 11 --> 8
 ```
-
-In terms of practical changes, this meant
-- modifying logic in `docker` folder to put all "base" image-related logic in its own folder, so that we can tell from path-filter changes if changes to the base image have occured
-- tweaking the test action to follow our decision tree
-
-[Passing action building all dev images](https://github.com/NYCPlanning/data-engineering/actions/runs/9681237466)
-[Passing action using existing dev images](https://github.com/NYCPlanning/data-engineering/actions/runs/9680828784)
-[Passing action using existing base, rebuilding other images](https://github.com/NYCPlanning/data-engineering/actions/runs/9680997604)
-
-[Line in build](https://github.com/NYCPlanning/data-engineering/actions/runs/9680997604/job/26710565996#step:4:272) showing that dev non-base images pull from correctly supplied base image tag
