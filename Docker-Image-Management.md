@@ -1,6 +1,6 @@
 ## Our images
 
-We have 5 docker images
+We have 5 docker images, stored in [dockerhub](https://hub.docker.com/u/nycplanning) (along with some more out-of-date images we used to maintain).
 
 **base** - image with python installed, our standard command line utilities installed, and (currently) my forked gdal installed. This was created because we needed my gdal fork due to a bug in 3.8 (which seems maybe fixed now - 3.9.1 has resolved this bug but has changed api just slightly, breaking `library`), and it takes a long time to build gdal from source, so it made sense to create a "base" image that rarely gets updated.
 
@@ -12,7 +12,7 @@ base feeds into 3 of our other four images. Let's call these our "production" im
 
 Then we also have **docker-geosupport**. This is a bare container with python and geosupport. This is potentially slightly more public-facing. It doesn't pull from build base, nor do we build "dev" versions of it.
 
-## How we maintain them
+## How we maintain them - code
 
 Code for our images is mostly contained in our `docker` folder in the root level of the repository. In this folder, we have
 - five folders, one for each docker image. Each of these has
