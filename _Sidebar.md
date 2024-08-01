@@ -8,6 +8,7 @@
 - [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
 - [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
 - [Database Management](https://github.com/NYCPlanning/data-engineering/wiki/Database-Management)
+- [Docker Image Management](https://github.com/NYCPlanning/data-engineering/wiki/Docker-Image-Management)
 
 ### Data Products
 - [Operations/Product Lifecycle](https://github.com/NYCPlanning/data-engineering/wiki/Product-Lifecycle)
