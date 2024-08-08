@@ -1,7 +1,3 @@
-## NYC Department of City Planning Data Engineering
-
-This wiki contains documentation pertaining to the mission, code, infrastructure, and practices of DCP Data Engineering.
-
 ### Getting started
 - [Intro to DE](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
 - [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
@@ -9,6 +5,8 @@ This wiki contains documentation pertaining to the mission, code, infrastructure
 ### Code/Infrastructure
 - [Repository Structure](https://github.com/NYCPlanning/data-engineering/wiki/Repository-Structure)
 - [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)
+  - [`edm-recipes`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90recipes)
+  - [`edm-publishing`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90publishing)
 - [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
 - [Coding Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Code-Conventions)
 - [Database Management](https://github.com/NYCPlanning/data-engineering/wiki/Database-Management)
