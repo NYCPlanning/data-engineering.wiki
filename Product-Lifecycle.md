@@ -1,6 +1,6 @@
 <a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
 
-## Data Product Version Update Workflow
+# Data Product Version Update Workflow
 
 **Parent Issue Creation**: \
 The Data Engineering team (DE) creates a parent GitHub issue to track the entire version release lifecycle, from data loading to distribution.
@@ -11,7 +11,7 @@ DE updates the source data as needed and runs a build. The build is archived in 
 **Initial QA and Draft Promotion**: \
 DE conducts a QA on the build. If it passes, DE promotes the build to the `draft` folder in S3, initiating the QAQC process by domain experts.
 
-### QAQC workflow process with the GIS team
+# QAQC workflow process with the GIS team
 For data products reviewed by the GIS team, follow this workflow:
 
 1. **Draft Ready for Review**: \
