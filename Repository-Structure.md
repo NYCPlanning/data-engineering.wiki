@@ -15,7 +15,7 @@ Our apps folder contains any apps that we produce. For now, this is one - our QA
 
 ## bash
 
-This folder contains bash utilities that are used across product builds, as well as a few bash scripts that are used either in setting up environments, compiling python requirements, and other similar tasks in our builds/development. We're increasingly moving away from our bash utilities in favor of managing control flow of our processes in python, but for now they're still used across the codebase.
+This folder contains bash utilities that are used across product builds. We're increasingly moving away from our bash utilities in favor of managing control flow of our processes in python, but for now they're still used across the codebase.
 
 ## dcpy
 
