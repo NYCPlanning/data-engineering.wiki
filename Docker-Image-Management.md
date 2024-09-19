@@ -14,7 +14,7 @@ Then we also have **docker-geosupport**. This is a bare container with python an
 
 ## How we maintain them - code
 
-Code for our images is mostly contained in our `docker` folder in the root level of the repository. In this folder, we have
+Code for our images is mostly contained in our `docker` folder within `admin/run_environments`. In this folder, we have
 - five folders, one for each docker image. Each of these has
   - Dockerfile
   - setup.sh - if logic complex enough that it would be clunky to handle in the dockerfile, it can be run in a script here
@@ -42,12 +42,12 @@ Dev images are built automatically as part of PR tests if relevant code changes 
 
 ```mermaid
 flowchart
-1[Changes to base image in pr?] --Yes--> 2[Changes to base image since last push?]
+1[Changes to admin/run_environment/docker/base in pr?] --Yes--> 2[Changes to admin/run_environment/docker/base since last push?]
 1 --No--> 3[Use base:latest]
 2 --Yes--> 11["Build and use base:dev-{branch}"]
-3 --> 6[Changes to docker/python folders in pr?]
+3 --> 6[Changes to admin/run_environment in pr?]
 6 --No--> 7[Use build-geosupport/dev:latest]
-6 --Yes--> 8[Changes to docker/python folders since last push?]
+6 --Yes--> 8[Changes to admin/run_environment since last push?]
 8 --No--> 9["Use existing build-geosupport/dev:dev-{branch}"]
 8 --Yes--> 10["Build and use build-geosupport/dev:dev-{branch}"]
 2 --No--> 4["Use existing base:dev-{branch}"]
