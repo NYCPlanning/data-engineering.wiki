@@ -19,7 +19,9 @@ We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANN
 
 We use the [DE Goals and Projects](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) excel file in SharePoint to plan work for the year.
 
-We use the [GDE Goals and Initiatives (2025)](https://nyco365-my.sharepoint.com/:u:/r/personal/adoyle_planning_nyc_gov/Documents/ADMIN/GDE_Strategic_Planning_FY2025_202407_DParish.vsdx?d=w13baf058583a4838a20d4926e725a841&csf=1&web=1&e=WMlv7z) diagram in Sharepoint to align quarterly plans across teams.
+We use the [GDE Goals and Initiatives (2025)](https://nyco365-my.sharepoint.com/:u:/r/personal/adoyle_planning_nyc_gov/Documents/ADMIN/GDE_Strategic_Planning_FY2025_202407_DParish.vsdx?d=w13baf058583a4838a20d4926e725a841&csf=1&web=1&e=WMlv7z) diagram in Sharepoint to align quarterly plans across GDE teams.
+
+We use the [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLANNING/itd/Lists/Simplified%20Portfolio%20for%20Review/View%20by%20team.aspx) in Sharepoint to align plans across the division.
 
 ## Meetings
 
