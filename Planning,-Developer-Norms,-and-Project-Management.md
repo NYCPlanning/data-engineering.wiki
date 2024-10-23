@@ -3,10 +3,8 @@
 Our [github project](https://github.com/orgs/NYCPlanning/projects/27) reflects our data updates, projects, and timelines. It focuses on issues rather than PRs.
 
 To plan and track our work we use:
-- [issues](https://github.com/NYCPlanning/data-engineering/issues)
-- [project issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3Aproject)
-- [data update issues](https://github.com/NYCPlanning/data-engineering/issues?q=is%3Aissue+label%3A%22data+update%22)
 - Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
+- Data Updates [github project](https://github.com/orgs/NYCPlanning/projects/37/views/6)
 - Data Engineering channel in Microsoft Teams
 
 When we plan to work on something that will require multiple issues, we use a project issue as a home base for discussions and tracking of those smaller tasks.
