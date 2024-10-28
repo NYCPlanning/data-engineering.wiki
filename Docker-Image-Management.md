@@ -42,15 +42,15 @@ Dev images are built automatically as part of PR tests if relevant code changes 
 
 ```mermaid
 flowchart
-1[Changes to admin/run_environment/docker/base in pr?] --Yes--> 2[Changes to admin/run_environment/docker/base since last push?]
-1 --No--> 3[Use base:latest]
-2 --Yes--> 11["Build and use base:dev-{branch}"]
+1[Changes to admin/run_environment/docker/base in pr?] -- Yes --> 2[Changes to admin/run_environment/docker/base since last push?]
+1 -- No --> 3[Use base:latest]
+2 -- Yes --> 11["Build and use base:dev-{branch}"]
 3 --> 6[Changes to admin/run_environment in pr?]
-6 --No--> 7[Use build-geosupport/dev:latest]
-6 --Yes--> 8[Changes to admin/run_environment since last push?]
-8 --No--> 9["Use existing build-geosupport/dev:dev-{branch}"]
-8 --Yes--> 10["Build and use build-geosupport/dev:dev-{branch}"]
-2 --No--> 4["Use existing base:dev-{branch}"]
+6 -- No --> 7[Use build-geosupport/dev:latest]
+6 -- Yes --> 8[Changes to admin/run_environment since last push?]
+8 -- No --> 9["Use existing build-geosupport/dev:dev-{branch}"]
+8 -- Yes --> 10["Build and use build-geosupport/dev:dev-{branch}"]
+2 -- No --> 4["Use existing base:dev-{branch}"]
 4 --> 8
 11 --> 8
 ```
