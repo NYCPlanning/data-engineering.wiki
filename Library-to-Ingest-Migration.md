@@ -6,13 +6,12 @@ In terms of how datasets are being prioritized in migration, see the project man
 
 # Migrating a dataset
 ## Writing the new template
-{ template }
-
-
-Then it's time to validate, and iterate as needed.
+Easiest thing to do is copy the library template into the ingest folder, then start building the new template above it. Schema for the template can be found here: https://github.com/NYCPlanning/data-engineering/blob/main/dcpy/models/lifecycle/ingest.py, though it's just as if not more helpful to look at the other examples in the `templates` folder. Do take some care to determine the `type` of the source - if we have a link to s3, make it an s3 source, not a url. If that s3 link was just us dumping it in `edm-recipes/inbox`, we can actually just make it a local file now, since `ingest` archives the raw dataset - no need for `inbox`. 
 
 ### `columns` field
-Columns are tough to define when starting, since you haven't looked at any of the data yet - leave them blank. Once the new template has been validated, there's a CLI target - `get_columns` that will print out copy and paste-able yml to dump into the template. You should definitely run ingest again after adding the columns field to ensure that all fields are valid.
+The templates have a `columns` field, where we can list columns with both `id` and `data_type`. Columns are tough to define when starting, since you haven't looked at any of the data yet - leave them blank. Once the new template has been validated, there's a CLI target - `get_columns` that will print out copy and paste-able yml to dump into the template. You should definitely run ingest again after adding the columns field to ensure that all fields are valid.
+
+With a (mostly) finished template, it's time to validate and iterate as needed.
 
 ## Requirements
 You'll be running ingest and library via command line. gdal has breaking changes in 3.9.x to library, so if you have a later version installed locally, you'll either need to downgrade, or run in a docker container (such as the dev container). I have moved away from working inside the dev container, so for this, I built the dev container but did not have vs code run within it, and simply prefix commands with `docker exec de ...` (the container is named "de" now) to run the commands below in the running container.
