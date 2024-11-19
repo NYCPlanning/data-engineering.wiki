@@ -58,12 +58,16 @@ This has a couple options, all of which you will likely use. With no options, it
 - columns/schema
 - data - simple comparison (`select * from left except select * from right` essentially).
 
-That might return empty dataframes for the data comparison. If so, great! We're done. But more likely we have to make changes. But we could also run a few more commands first potentially, depending on result of our first command.
+Your first, option-free command might return empty dataframes for the data comparison. If so, great! We're done. But more likely we have to make changes. But before iterating on the template, based on what we see it might be helpful to run with some options first.
 
-### sql error
-The most common error I've gotten is non-comparable data types of the columns - str vs date, str vs int, etc. In this case, the most informative command will be running the same command but with the `-c` option. This skips the data comparison and will just print out the rows and column name/type comparison, so that you can see what you need to do to "fix" the ingest template. Likely, you'll need to add `clean_column_names` step and `coerce_column_types` maybe as well.
+### `-c` option - column/schema-only comparison
+With `-c` specified, it skips the data comparison. This is sometimes helpful (or necessary) as a first pass.
 
-### uninformative dump of rows in one table but not the other
+If you got a sql error instead of a report, this is for you. The only error I've gotten is from invalid data comparison - str vs date, str vs int, etc. Running with `-c`, the print out the nrows and column name/type comparison will give you enough info to hopefully "fix" the ingest template. Likely, you'll need to add `clean_column_names` step and `coerce_column_types`.
+
+### `-k` option - key columns
+With `-k` option, you can specify key column(s) to make the data comparison more informative
+
 It's tough to just compare rows. But maybe now looking at the output, or querying the tables in dbeaver, you can see a little bit of structure - this table looks like it's one row per `bbl`, or `sdlbl`, or what have you. Great - we can run compare now with the `-k` option to specify a `key` for this table, so we can compare by key. I.e., for bbl '1000010001', what values have changed? It's a much more informative comparison.
 
 If you have a compound key (say, `boro`, `block`, and `lot`), you can specify multiple - `python3 -m dcpy.cli lifecycle scripts validate_ingest compare dcp_zoningtaxlots -k bbl -k boro -k block -k lot` is what was needed to identify unique keys in ztl and then make comparisons. This keyed report both summarizes any keys present in one table but not the other, then also compares other columns for each key.
