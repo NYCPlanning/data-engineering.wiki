@@ -97,7 +97,7 @@ These aren't run by default for a couple reasons
 - not ALL geospatial datasets are actually coerced to `multi` by library
 - when adding new datasets, we might prefer a difference scheme of cleaning names (and certainly would prefer to not automatically turn polygons to multi)
 
-However, they are both probably needed for many datasets. For multi, a quick search of our codebase shows that several transformations rely on logic along the lines of `WHERE st_geometrytype(geom) = 'MultiPolygon`. Unless you're certain that this dataset is fine, in general convert polygons to multi. It seems more common that we did not coerce to multi in the case of points (dcp_addresspoints, for one). 
+However, they are both probably needed for many datasets. For multi, a quick search of our codebase shows that several transformations rely on logic along the lines of `WHERE st_geometrytype(geom) = 'MultiPolygon'`. Unless you're certain that this dataset is fine, in general convert polygons to multi. It seems more common that we did not coerce to multi in the case of points (dcp_addresspoints, for one). 
 
 #### other processing steps
 For shapefiles, you'll likely need
