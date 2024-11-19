@@ -1,3 +1,15 @@
+TLDR:
+- create a new template
+- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare { my_dataset }`
+- iterate
+  - tweak template
+  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { my_dataset }`
+  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { my_dataset } (-k { key_column })`
+- add columns to template (from output of `python3 -m dcpy.cli lifecycle scripts validate_ingest get_columns { my_dataset }`)
+- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { my_dataset }` to make sure final template is valid
+
+# Context
+
 We are migrating from `dcpy.library` to `dcpy.lifecycle.ingest` as our tool of choice for ingesting (extracting, some amount of minimal processing/transforming, then archiving) source datasets to edm-recipes, our bucket that's used as a long term data store.
 
 This migration is being done on a dataset-by-dataset basis. Our [github actions](https://github.com/NYCPlanning/data-engineering/blob/main/.github/workflows/ingest_single.yml) that previously targeted `library` or `ingest` now hit `dcpy.lifecycle.scripts.ingest_with_library_fallback`, which runs `ingest` to archive a dataset if a template for it exists in `dcpy/lifecycle/ingest/templates`, and falls back to trying to use `library` if it doesn't. This cli target is `python3 -m dcpy.cli lifecycle scripts ingest_or_library_archive { dataset } { ... }`.
