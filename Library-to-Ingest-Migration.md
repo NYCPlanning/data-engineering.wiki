@@ -15,7 +15,7 @@ We are migrating from `dcpy.library` to `dcpy.lifecycle.ingest` as our tool of c
 
 This migration is being done on a dataset-by-dataset basis. Our [github actions](https://github.com/NYCPlanning/data-engineering/blob/main/.github/workflows/ingest_single.yml) that previously targeted `library` or `ingest` now hit `dcpy.lifecycle.scripts.ingest_with_library_fallback`, which runs `ingest` to archive a dataset if a template for it exists in `dcpy/lifecycle/ingest/templates`, and falls back to trying to use `library` if it doesn't. This cli target is `python3 -m dcpy.cli lifecycle scripts ingest_or_library_archive { dataset } { ... }`.
 
-In terms of how datasets are being prioritized, see the project managing the migration: https://github.com/NYCPlanning/data-engineering/issues/1255.
+In terms of how datasets are being prioritized, see the [project managing the migration](https://github.com/NYCPlanning/data-engineering/issues/1255).
 
 # Migrating a dataset
 ## Writing the new template
