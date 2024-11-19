@@ -19,6 +19,8 @@ In terms of how datasets are being prioritized in migration, see the project man
 
 # Migrating a dataset
 ## Writing the new template
+**First step - check if the template is in `dcpy/lifecycle/ingest/dev_templates`!** These aren't finished, as code has moved and they haven't been maintained, but they'd be good starting points over the library template.
+
 Easiest thing to do is copy the library template into the ingest folder, then start building the new template above it. Schema for the template can be found here: https://github.com/NYCPlanning/data-engineering/blob/main/dcpy/models/lifecycle/ingest.py, though it's just as if not more helpful to look at the other examples in the `templates` folder. Do take some care to determine the `type` of the source - if we have a link to s3, make it an s3 source, not a url. If that s3 link was just us dumping it in `edm-recipes/inbox`, we can actually just make it a local file now, since `ingest` archives the raw dataset - no need for `inbox`. 
 
 ### `columns` field
@@ -93,6 +95,15 @@ These aren't run by default for a couple reasons
 However, they are both probably needed for many datasets. For multi, a quick search of our codebase shows that several transformations rely on logic along the lines of `WHERE st_geometrytype(geom) = 'MultiPolygon`. Unless you're certain that this dataset is fine, in general convert polygons to multi. It seems more common that we did not coerce to multi in the case of points (dcp_addresspoints, for one). 
 
 #### other processing steps
+For shapefiles, you'll likely need
+```yml
+  - name: rename_columns
+    args:
+      map: {"geom": "wkb_geometry"}
+```
+A necessary evil. May we one day rid ourselves of the column "wkb_geometry". Today is not that day.
+
+There are a variety of steps
 
 ### code changes to ingest
 There's a chance you'll want to preprocess in some way, and that function doesn't exist! For example, for dcp_dcmstreetcenterline, the dataset actually is of POINTZ geometry - 3D points. However, after running library and ingest and querying the database, I found that all z values were zero. So both to make identical with library (and as it turned out without losing any actual data), the dates needed to be coerced to 2d. There's actually a gpd geoseries function to do just that, and we had a preprocessor to call a generic **pd Series** function, so [I extended it](https://github.com/NYCPlanning/data-engineering/pull/1254/commits/8481c7ec1e793a9be615081cfc57fdfa7c03e4ce) to also allow for GeoSeries function calls as well.
