@@ -58,7 +58,8 @@ This has a couple options, all of which you will likely use. With no options, it
 - columns/schema
 - data - simple comparison (`select * from left except select * from right` essentially).
 
-That might return empty dataframes for the data comparison. If so, great! We're done. But more likely we have to make changes
+That might return empty dataframes for the data comparison. If so, great! We're done. But more likely we have to make changes. But we could also run a few more commands first potentially, depending on result of our first command.
+
 ### sql error
 The most common error I've gotten is non-comparable data types of the columns - str vs date, str vs int, etc. In this case, the most informative command will be running the same command but with the `-c` option. This skips the data comparison and will just print out the rows and column name/type comparison, so that you can see what you need to do to "fix" the ingest template. Likely, you'll need to add `clean_column_names` step and `coerce_column_types` maybe as well.
 
