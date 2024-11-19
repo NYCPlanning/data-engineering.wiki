@@ -37,7 +37,7 @@ You'll be running ingest and library via command line. gdal has breaking changes
 Likely, you will need to do more than just run this one command
 
 ## Running ingest/library
-The code to run both tools lives mostly in https://github.com/NYCPlanning/data-engineering/blob/main/dcpy/lifecycle/scripts/ingest_validation.py, and it's targets from here that are hit. That file contains logic to
+The code to run both tools lives mostly in [`dcpy/lifecycle/scripts/ingest_validation.py`](https://github.com/NYCPlanning/data-engineering/blob/main/dcpy/lifecycle/scripts/ingest_validation.py), and it's targets from here that are hit. That file contains logic to
 1. run the tool(s) - library and ingest - without pushing to s3, just keeping file outputs local
 2. load to the database `sandbox` in `edm-data` (in schema based on your env)
 3. run utilities from `dcpy.data.compare` to compare the two
@@ -50,7 +50,7 @@ The first two points are bundled into a (few) single command(s)
 The first runs both library and ingest, the second/third is a target to just run one of them. Typically, you'll start with the first (or the one-liner to run and compare from up above), and then re-run ingest as needed. Version can be supplied as an option to either command.
 
 ## Comparing outputs
-The code to compare lives in https://github.com/NYCPlanning/data-engineering/tree/main/dcpy/data/compare.py, though we still access it only through the lifecycle script we've already been using. 
+The code to compare lives in [`dcpy/data/compare.py`](https://github.com/NYCPlanning/data-engineering/tree/main/dcpy/data/compare.py), though we still access it only through the lifecycle script we've already been using. 
 - `python3 -m dcpy.cli lifecycle scripts validate_ingest compare dcp_specialpurpose`
 
 This has a couple options, all of which you will likely use. With no options, it returns a `SqlReport` object that compares
