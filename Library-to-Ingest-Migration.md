@@ -1,13 +1,13 @@
 TLDR:
 - create a new template
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare { my_dataset }`
+- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare { ds }`
 - iterate
-  - tweak template
-  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { my_dataset }`
-  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { my_dataset } (-k { key_column })`
-- add columns to template (from output of `python3 -m dcpy.cli lifecycle scripts validate_ingest get_columns { my_dataset }`)
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { my_dataset }` to make sure final template is valid
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { my_dataset } (-k { key_column })` and copy-paste output into tracking issue
+  - tweak template/code as needed
+  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { ds }`
+  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { ds } (-k { key_column })`
+- add columns to template (from output of `python3 -m dcpy.cli lifecycle scripts validate_ingest get_columns { ds }`)
+- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { ds }` to make sure final template is valid
+- run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { ds } (-k { key_column })` and copy-paste output into tracking issue
 
 # Context
 
