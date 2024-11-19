@@ -77,7 +77,7 @@ Hopefully at this point, you have some sort of informative comparison. So the da
 ## Iterating - types of changes needed
 There's one blanket change that we've decided is acceptable. `character varying` columns are now being created as `text`.
 
-Beyond that, you might need to do a variety of things. Particularly with geometry differences, you might need to query the database
+Beyond that, you might need to do a variety of things. Particularly with geometry differences, you might need to query the database, and determine if the differences need changing, and how. You will need to do one or two things to tweak the data
 
 ### Add processing steps
 #### Old default steps
