@@ -4,61 +4,25 @@ This migration is being done on a dataset-by-dataset basis. Our [github actions]
 
 In terms of how datasets are being prioritized in migration, see the project managing the migration: https://github.com/NYCPlanning/data-engineering/issues/1255.
 
-## Migrating a dataset
-### Writing the new template
+# Migrating a dataset
+## Writing the new template
 { template }
 
 
 Then it's time to validate, and iterate as needed.
 
-#### `columns` field
-Columns are tough to define when starting, since you haven't looked at any of the data yet - leave them blank. Once the new template has been validated, you can run this query, changing the first line, to generate the list of columns (copy and paste-able) to be put in the template
+### `columns` field
+Columns are tough to define when starting, since you haven't looked at any of the data yet - leave them blank. Once the new template has been validated, there's a CLI target - `get_columns` that will print out copy and paste-able yml to dump into the template. You should definitely run ingest again after adding the columns field to ensure that all fields are valid.
 
-```sql
-with setup(schema, table_name) as (select 'fvk_ztl_cm', 'dcp_dcmstreetcenterline'),
-all_rows as (
-select 
-	'- id: ' || column_name as t,
-	ordinal_position as n
-from information_schema."columns" c
-inner join setup s 
-	on c.table_name = s.table_name || '_ingest' 
-	and c.table_schema = s.schema
-where column_name not in ('ogc_fid', 'data_library_version')
-union all
-select 
-	'  data_type: ' || (
-        CASE 
-            WHEN data_type = 'USER-DEFINED' THEN udt_name
-            when data_type = 'bigint' then 'integer'
-            when data_type = 'smallint' then 'integer'
-            when data_type = 'double_precision' then 'decimal'
-            when data_type = 'timestamp with time zone' then 'datetime'
-            when data_type = 'timestamp without time zone' then 'datetime'
-            ELSE data_type
-        END
-	) as t, 
-	ordinal_position + 0.5 as n
-from information_schema."columns" c
-inner join setup s 
-	on c.table_name = s.table_name || '_ingest' 
-	and c.table_schema = s.schema
-where column_name not in ('ogc_fid', 'data_library_version')
-)
-select t from all_rows order by n
-```
-
-You should definitely run ingest again after adding the columns field to ensure that all fields are valid.
-
-### Requirements
+## Requirements
 You'll be running ingest and library via command line. gdal has breaking changes in 3.9.x to library, so if you have a later version installed locally, you'll either need to downgrade, or run in a docker container (such as the dev container). I have moved away from working inside the dev container, so for this, I built the dev container but did not have vs code run within it, and simply prefix commands with `docker exec de ...` (the container is named "de" now) to run the commands below in the running container.
 
-### One-liner to run and compare
+## One-liner to run and compare
 `python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare dcp_specialpurpose`
 
 Likely, you will need to do more than just run this one command
 
-### Running the tools
+## Running ingest/library
 The code to run both tools lives mostly in https://github.com/NYCPlanning/data-engineering/blob/main/dcpy/lifecycle/scripts/ingest_validation.py, and it's targets from here that are hit. That file contains logic to
 1. run the tool(s) - library and ingest - without pushing to s3, just keeping file outputs local
 2. load to the database `sandbox` in `edm-data` (in schema based on your env)
@@ -69,8 +33,58 @@ The first two points are bundled into a (few) single command(s)
 - `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single library dcp_specialpurpose`
 - `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest dcp_specialpurpose -v 20241001`
 
-The first runs both library and ingest.
+The first runs both library and ingest, the second/third is a target to just run one of them. Typically, you'll start with the first (or the one-liner to run and compare from up above), and then re-run ingest as needed. Version can be supplied as an option to either command.
 
-https://github.com/NYCPlanning/data-engineering/tree/main/dcpy/data
+## Comparing outputs
+The code to compare lives in https://github.com/NYCPlanning/data-engineering/tree/main/dcpy/data/compare.py, though we still access it only through the lifecycle script we've already been using. 
+- `python3 -m dcpy.cli lifecycle scripts validate_ingest compare dcp_specialpurpose`
 
-### Colum
+This has a couple options, all of which you will likely use. With no options, it returns a `SqlReport` object that compares
+- row count
+- columns/schema
+- data - simple comparison (`select * from left except select * from right` essentially).
+
+That might return empty dataframes for the data comparison. If so, great! We're done. But more likely we have to make changes
+### sql error
+The most common error I've gotten is non-comparable data types of the columns - str vs date, str vs int, etc. In this case, the most informative command will be running the same command but with the `-c` option. This skips the data comparison and will just print out the rows and column name/type comparison, so that you can see what you need to do to "fix" the ingest template. Likely, you'll need to add `clean_column_names` step and `coerce_column_types` maybe as well.
+
+### uninformative dump of rows in one table but not the other
+It's tough to just compare rows. But maybe now looking at the output, or querying the tables in dbeaver, you can see a little bit of structure - this table looks like it's one row per `bbl`, or `sdlbl`, or what have you. Great - we can run compare now with the `-k` option to specify a `key` for this table, so we can compare by key. I.e., for bbl '1000010001', what values have changed? It's a much more informative comparison.
+
+If you have a compound key (say, `boro`, `block`, and `lot`), you can specify multiple - `python3 -m dcpy.cli lifecycle scripts validate_ingest compare dcp_zoningtaxlots -k bbl -k boro -k block -k lot` is what was needed to identify unique keys in ztl and then make comparisons. This keyed report both summarizes any keys present in one table but not the other, then also compares other columns for each key.
+
+Hopefully at this point, you have some sort of informative comparison. So the data is different - what do we do?
+
+## Iterating - types of changes needed
+There's one blanket change that we've decided is acceptable. `character varying` columns are now being created as `text`.
+
+Beyond that, you might need to do a variety of things. Particularly with geometry differences, you might need to query the database
+
+### Add processing steps
+#### Old default steps
+Library by default
+- always lowercased column names and replaced spaces with underscores
+- generally coerced polygons to multipolygons
+
+v0 of ingest had these steps baked in, but they're being removed from the code of ingest, meaning they likely will need to be defined in your template.
+```yml
+  processing_steps:
+  - name: clean_column_names
+    args: {"replace": {" ": "_"}, "lower": True}
+  - name: multi
+```
+These aren't run by default for a couple reasons
+- if they're not needed for a specific dataset, it's nice to run less steps
+- not ALL geospatial datasets are actually coerced to `multi` by library
+- when adding new datasets, we might prefer a difference scheme of cleaning names (and certainly would prefer to not automatically turn polygons to multi)
+
+However, they are both probably needed for many datasets. For multi, a quick search of our codebase shows that several transformations rely on logic along the lines of `WHERE st_geometrytype(geom) = 'MultiPolygon`. Unless you're certain that this dataset is fine, in general convert polygons to multi. It seems more common that we did not coerce to multi in the case of points (dcp_addresspoints, for one). 
+
+#### other processing steps
+
+### code changes to ingest
+There's a chance you'll want to preprocess in some way, and that function doesn't exist! For example, for dcp_dcmstreetcenterline, the dataset actually is of POINTZ geometry - 3D points. However, after running library and ingest and querying the database, I found that all z values were zero. So both to make identical with library (and as it turned out without losing any actual data), the dates needed to be coerced to 2d. There's actually a gpd geoseries function to do just that, and we had a preprocessor to call a generic **pd Series** function, so [I extended it](https://github.com/NYCPlanning/data-engineering/pull/1254/commits/8481c7ec1e793a9be615081cfc57fdfa7c03e4ce) to also allow for GeoSeries function calls as well.
+
+Processing steps should be as generic and parameterizable as possible.
+
+If you need to write a new processing function, you also need to write a test for it. Thems the rules.
