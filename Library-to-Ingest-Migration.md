@@ -5,7 +5,7 @@ TLDR:
   - tweak template/code as needed
   - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { ds }`
   - run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { ds } (-k { key_column })`
-- add columns to template (from output of `python3 -m dcpy.cli lifecycle scripts validate_ingest get_columns { ds }`)
+- add columns to template (output of `python3 -m dcpy.cli lifecycle scripts validate_ingest get_columns { ds }`)
 - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest { ds }` to make sure final template is valid
 - run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare { ds } (-k { key_column })` and copy-paste output into tracking issue
 
