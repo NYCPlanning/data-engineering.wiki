@@ -142,4 +142,5 @@ There are several definite failures
 - for text, inequality other than handling of newlines
 
 ### Data changes - geometry
-Geometry MUST be spatially equal.
+Geometry MUST be spatially equal. But equality goes beyond that. Ideally, we have complete equality. Before adding a `make_valid` call within ingest, I was seeing cases where ordering of polygons within a multi polygon are different. This is fine.
+
