@@ -125,3 +125,21 @@ There's a chance you'll want to preprocess in some way, and that function doesn'
 Processing steps should be as generic and parameterizable as possible.
 
 If you need to write a new processing function, you also need to write a test for it. Thems the rules.
+
+## Acceptance criteria
+The report doesn't give a binary yes/no or pass/fail to our new dataset. How do we make that decision?
+
+### Column/Schema changes
+Relatively simple here, as we just have two types of changes
+- new/missing columns - all columns and their names must match. There's an argument that this could be limited to columns we use, and I wouldn't add a new processing step just for some column we'll never reference. But if a column can be fixed with a preprocessing step that's already being called, let's include it
+- data type changes. different text types is the exception. But no numeric to text or vice-versa, or datetime to text, etc.
+
+### Data changes
+There are several definite failures
+- new/missing rows
+- for keyed comparison, differing keys present
+- for numeric columns, inequality other than small (< 0.01% let's say) rounding errors
+- for text, inequality other than handling of newlines
+
+### Data changes - geometry
+Geometry MUST be spatially equal.
