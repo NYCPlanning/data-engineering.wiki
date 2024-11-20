@@ -1,5 +1,6 @@
 TLDR:
-- create a new template in `dcpy/lifecycle/ingest/templates`
+- run `python3 -m dcpy.cli lifecycle scripts validate_ingest convert {ds}` to create a template scaffold in `dcpy/lifecycle/ingest/templates`
+- complete the generated template to best of your abilities
 - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare {ds}`
 - iterate
   - tweak template/code as needed
