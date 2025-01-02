@@ -93,6 +93,6 @@ Outside of a dev container, we can use python virtual environments. There are ma
 To install this repo's python packages and the `dcpy` package:
 
 ```bash
-python3 -m pip install --requirement python/requirements.txt
-python3 -m pip install --editable . -c python/constraints.txt
+python3 -m pip install --requirement ./admin/run_environment/requirements.txt
+python3 -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
 ```
