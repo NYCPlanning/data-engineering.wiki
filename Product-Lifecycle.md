@@ -12,6 +12,9 @@ DE updates the source data as needed and runs a build. The build is archived in 
 DE conducts a QA on the build. If it passes, DE promotes the build to the `draft` folder in S3, initiating the QAQC process by domain experts.
 
 ## QAQC workflow process with the GIS team
+
+GIS team [Open Data Update document](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/DOCUMENTATION/GIS/Open%20Data%20Update%20Cycle%20Instructions.docx?d=wfe79c434743f4847b56bd1603963c243&csf=1&web=1&e=H5jPsj)
+
 For data products reviewed by the GIS team, follow this workflow:
 
 1. **Draft Ready for Review**: \
