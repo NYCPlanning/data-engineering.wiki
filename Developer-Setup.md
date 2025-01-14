@@ -84,9 +84,11 @@ There are (at least) 2 ways to spin up the container:
     * navigate to `data-engineering/.devcontainer/` directory
     * run command `docker-compose up`. This command will use existing `.yml` file to set up the container.
 
-We specify instructions in the `docker-compose.yml` file which directories (Docker refers to them as 'volumes') we need in the container. In our case, it's `..:/workspace:cache` which is our entire `data-engineering` directory. 
+We specify instructions in the `docker-compose.yml` file which directories (Docker refers to them as 'volumes') we need in the container. In our case, it's `..:/workspace:cache` which is our entire `data-engineering` directory.
 
-We can interact with git/GitHub as usual while working from a Docker container: i.e. pulling and pushing code. 
+We can interact with git/GitHub as usual while working from a Docker container: i.e. pulling and pushing code.
+
+Running `docker compose up -d && docker exec -ti de bash` will setup the container and open a terminal prompt in it.
 
 Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)).
 
