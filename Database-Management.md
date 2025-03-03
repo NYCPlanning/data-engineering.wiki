@@ -19,6 +19,7 @@ To create a new DB for a product using DBeaver:
 
 ```sql
 -- Create a database cluster role
+SELECT * FROM pg_roles;
 CREATE ROLE readonly;
 GRANT CONNECT ON DATABASE db-pluto TO readonly;
 GRANT CONNECT ON DATABASE db-colp TO readonly;
@@ -30,6 +31,7 @@ GRANT USAGE ON SCHEMA nightly_qa TO readonly;
 GRANT SELECT ON ALL TABLES IN SCHEMA nightly_qa TO readonly;
 
 -- Create a user assigned to a role
+SELECT * FROM pg_users;
 CREATE USER first_last WITH PASSWORD 'A_GOOD_PASSWORD';
 GRANT readonly TO first_last;
 ```
