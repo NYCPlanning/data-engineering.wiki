@@ -15,10 +15,24 @@ To create a new DB for a product using DBeaver:
     CREATE EXTENSION postgis;
     CREATE EXTENSION fuzzystrmatch;
     ```
-
 ## Handy code
 
-### SQL
+```sql
+-- Create a database cluster role
+CREATE ROLE readonly;
+GRANT CONNECT ON DATABASE db-pluto TO readonly;
+GRANT CONNECT ON DATABASE db-colp TO readonly;
+GRANT CONNECT ON DATABASE db-devdb TO readonly;
+
+-- Grant privileges to a role
+-- Queries about schemas will be applied to the database of the current conenction
+GRANT USAGE ON SCHEMA nightly_qa TO readonly;
+GRANT SELECT ON ALL TABLES IN SCHEMA nightly_qa TO readonly;
+
+-- Create a user assigned to a role
+CREATE USER first_last WITH PASSWORD 'A_GOOD_PASSWORD';
+GRANT readonly TO first_last;
+```
 
 ```sql
 -- Query to see the size of all schemas in a database
