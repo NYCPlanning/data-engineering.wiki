@@ -23,6 +23,9 @@ We use the [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLAN
 
 ## Meetings
 
+> [!WARNING]
+> This section must be updated to reflect new planning/retro approach, our quarterly planning, and relevant docs.
+
 Our periodic meetings are:
 - daily standup
 - biweekly sprint retro & planning
