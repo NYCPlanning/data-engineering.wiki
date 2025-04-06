@@ -21,13 +21,10 @@ We use the [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLAN
 
 ## Meetings
 
-> [!WARNING]
-> This section must be updated to reflect new planning/retro approach, our quarterly planning, and relevant docs.
-
 Our periodic meetings are:
-- daily standup
-- biweekly sprint retro & planning
-  - during the first standup of the sprint
+- standup on Monday/Wednesday/Friday
+- biweekly sprint planning and retro
+  - on the first and last days a sprint
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Sprint%20plannings.docx?d=wbb6b79c4814f49be878d058f6f954138&csf=1&web=1&e=psR8TW)
 - biweekly roadmapping
   - the first Wednesday of a sprint
