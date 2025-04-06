@@ -74,4 +74,4 @@ For especially significant code, try to explain it for reviewers or request inpu
 
 Mark the PR as Ready for Review and request the reviewer(s) when development on the branch is finished.
 
-Implement changes as needed, re-request final review (from same reviewer) after significant changes, and merge to main when the PR is approved! 🎉
+Implement changes as needed, re-request final review after significant changes, and merge to main when the PR is approved! 🎉
