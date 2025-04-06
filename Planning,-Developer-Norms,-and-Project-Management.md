@@ -1,7 +1,5 @@
 ## Planning and tracking work
 
-Our [github project](https://github.com/orgs/NYCPlanning/projects/27) reflects our data updates, projects, and timelines. It focuses on issues rather than PRs.
-
 To plan and track our work we use:
 - Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
 - Data Updates [github project](https://github.com/orgs/NYCPlanning/projects/37/views/6)
