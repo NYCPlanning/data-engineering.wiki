@@ -16,13 +16,11 @@ To coordinate cross-team work we use our github project, the [`edm-overview`](ht
 > [!WARNING]
 > This section must be updated to reflect new planning/retro approach, our quarterly planning, and relevant docs.
 
-We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) excel file in SharePoint to document the release schedule for our data products.
+We use the [Data Engineering](https://nyco365.sharepoint.com/:o:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/Data%20Engineering?d=wedf48b9d421e4c0d8fb9d5b18ca9acc8&csf=1&web=1&e=aZguUc) OneNote notebook to document goals and initiatives for each quarter of the year.
 
-We use the [DE Goals and Projects](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/DE%20Projects%20by%20year.xlsx?d=wf9ab3db6a20548f4bec2e9283b86fb01&csf=1&web=1&e=Q0khf8&nav=MTVfezA3NUJDNTBDLTdDN0YtNDA0NC04Q0NBLTU2RjFENkE2NTZFN30) excel file in SharePoint to plan work for the year.
+We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) spreadsheet to document the release schedule for our data products.
 
-We use the [GDE Strategic Planning](https://nyco365-my.sharepoint.com/personal/adoyle_planning_nyc_gov/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fadoyle%5Fplanning%5Fnyc%5Fgov%2FDocuments%2FADMIN&view=0) diagrams in Sharepoint to align quarterly plans across GDE teams.
-
-We use the [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLANNING/itd/Lists/Simplified%20Portfolio%20for%20Review/View%20by%20team.aspx) in Sharepoint to align plans across the division.
+We use the [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLANNING/itd/Lists/Simplified%20Portfolio%20for%20Review/View%20by%20team.aspx) to align plans across the division.
 
 ## Meetings
 
