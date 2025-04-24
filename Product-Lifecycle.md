@@ -27,3 +27,6 @@ For data products reviewed by the GIS team, follow this workflow:
     * If the draft passes QA, DE promotes it to the `publish` folder.
     * If it fails, DE addresses the issues, creates a new build, and repeats the process, starting from step 1 with a new child issue for GIS QAQC.
 
+**⚠️ Note on PLUTO Minor**:
+
+The DE team doesn't create parent Github issues for PLUTO Minor to track the lifecycle. Instead, the GIS team builds PLUTO minor and promotes it to the `drafts` folder as a part of the [Zoning Tax lots - 📁 DataLoading](https://github.com/NYCPlanning/data-engineering/actions/workflows/zoningtaxlots_dataloading.yml) action. This action will automatically create an issue for PLUTO Minor QA which the GIS team can find under the "Issues" tab and mark it with the `GIS` tag. 
