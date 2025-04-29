@@ -55,6 +55,8 @@ ORDER BY schema_name;
 
 # MSSQL
 
+## Restoring a backup using docker
+
 To restore an mssql backup, the following steps can be taken.
 
 First, pull/run the image
