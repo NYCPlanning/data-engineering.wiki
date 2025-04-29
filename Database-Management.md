@@ -1,6 +1,8 @@
 > [!Warning]
 > This page is a stub
 
+# Production Database
+
 For most product builds, we use our persistent Postgres DB cluster named `edm-data`. Each product has it's own DB.
 
 To create a new DB for a product using DBeaver:
@@ -49,4 +51,40 @@ FROM (
 ) t
 GROUP BY schema_name
 ORDER BY schema_name;
+```
+
+# MSSQL
+
+To restore an mssql backup, the following steps can be taken.
+
+First, pull/run the image
+```bash
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=[my_secure_pw]" -p 1433:1433 -v [path_to_folder_with_backup_file]:/tmp/db_backup -d mcr.microsoft.com/mssql/server
+```
+- `mcr.microsoft.com/mssql/server` is the image we want
+- set your pw - mssql will error if it is less than 8 characters and doesn't contain at least 3 different types of characters (lowercase, uppercase, number, special)
+- you'll want to mount a volume if you are restoring a backup as give the database access to the file
+
+Then, connect to your database with your method of choice. The default user is "sa".
+
+Then, you can run the following commands. I've added some comments with what this looked like restoring AIMS data
+```tsql
+-- First, inspect the backup file
+RESTORE FILELISTONLY
+FROM DISK = '/tmp/db_backup/AIMS_backup_2025_01_04_070429_9170129.bak' ;
+-- AIMS	     F:\SQL Data\AIMS.mdf
+-- AIMS_log  F:\SQL Logs\AIMS_log.ldf
+
+-- Without telling it where to put data, it errors
+-- because it uses the filepaths for storing data found in the backup file
+RESTORE DATABASE AIMS
+FROM DISK = '/tmp/db_backup/AIMS_backup_2025_01_04_070429_9170129.bak';
+-- " Directory lookup for the file "F:\SQL Data\AIMS.mdf" failed with the operating system error 2(The system cannot find the file specified.)."
+
+-- Run command telling it where to store data.
+-- this docker image stores data in /var/opt/mssql/data/ and logs in /var/opt/mssql/log/ by default
+RESTORE DATABASE AIMS
+FROM DISK = '/tmp/db_backup/AIMS_backup_2025_01_04_070429_9170129.bak'
+WITH MOVE 'AIMS' TO '/var/opt/mssql/data/AIMS.mdf', 
+     MOVE 'AIMS_log' TO '/var/opt/mssql/log/AIMS_log.ldf'
 ```
