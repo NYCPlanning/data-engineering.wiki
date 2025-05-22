@@ -1,6 +1,7 @@
 ## Common Workflows
 ### adding a python package to dcpy
 If you need to add a single package for use in dcpy, use the following steps
+
 0. be up-to-date with main. If you have a long-running pr with merge conflicts in requirement files, it's going to be far easier to take latest main, add new packages, and recompile.
 1. add additional packages needed to admin/run_environment/requirements.in
 2. run `admin/ops/python_compile_requirements.sh --no-upgrade`
