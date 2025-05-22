@@ -3,7 +3,7 @@
 This folder is a bit of a catch all for more admin/devops-related things. For now it contains two subfolders
 #### run_environment
 This contains all files related to maintaining our run environments. This includes 
-- python requirements. We define our requirements in `requirements.in`, and compile them using pip-tools to resolve versions in `requirements.txt`. We also generate a `constraints.txt` which is `requirements.txt` but slightly reformatted so that it can be used by `pip` as a constraints file. This constraints file is then used to ensure that all of our docker images, regardless of what packages are actually installed on that image, are using the same versions of each python package we use. The script that compiles them lives in `admin/ops`
+- python requirements. We define our requirements in `requirements.in`, and compile them using uv to resolve versions in `requirements.txt`. We also generate a `constraints.txt` which is `requirements.txt` but slightly reformatted so that it can be used by `pip` as a constraints file. This constraints file is then used to ensure that all of our docker images, regardless of what packages are actually installed on that image, are using the same versions of each python package we use. The script that compiles them lives in `admin/ops`
 - a `docker` subfolder. This folder contains bash scripts, DockerFiles, and more that are used to manage our various [docker images](https://hub.docker.com/orgs/nycplanning/repositories). In addition to being used for our dev container image for development, these images are used for most of our github actions. See more about our docker images [here](https://github.com/NYCPlanning/data-engineering/wiki/Docker-Image-Management)
 
 #### ops
