@@ -1,4 +1,22 @@
-## Our images
+## Common Workflows
+### adding a python package to dcpy
+If you need to add a single package for use in dcpy, use the following steps
+0. be up-to-date with main. If you have a long-running pr with merge conflicts in requirement files, it's going to be far easier to take latest main, add new packages, and recompile.
+1. add additional packages needed to admin/run_environment/requirements.in
+2. run `admin/ops/python_compile_requirements.sh --no-upgrade`
+3. add packages to dcpy's explicit requirements in pyproject.toml
+
+There's a chance this doesn't work - the `--no-upgrade` flag is attempting to resolve the new package and its requirements with the existing pinned packages and versions in `admin/run_environment/requirements.txt`, and there's a chance there's conflicts. In this case, I would just run `admin/ops/python_compile_requirements.sh` without the flag. It'll potentially upgrade a bunch of unrelated python packages, which could always result in unexpected behavior, but generally it's fine. You could also try pinning certain packages selectively in requirements.in (for running the compile script -> unpin afterwards), but that might be more hassle than just dealing with the upgraded packages.
+
+No other action is needed as far as CI goes. PR tests will build your new image and run tests in it. As far as your local setup, either update your venv with the newly generated `admin/run_environments/requirements.txt` or once CI tests have run, build your dev container using the "dev" image generated (`nycplanning/dev:dev-{your branch name}`) as part of tests. See https://github.com/NYCPlanning/data-engineering/wiki/Docker-Image-Management/#dev-images-not-dev-containers for more info on these.
+
+## Python packages - what is defined/required where
+[stub]
+
+## Local Setup
+[stub] - essentially, talk about dev container vs venv + required binaries
+
+## Docker images
 
 We have 5 docker images, stored in [dockerhub](https://hub.docker.com/u/nycplanning) (along with some more out-of-date images we used to maintain).
 
@@ -12,7 +30,7 @@ base feeds into 3 of our other four images. Let's call these our "production" im
 
 Then we also have **docker-geosupport**. This is a bare container with python and geosupport. This is potentially slightly more public-facing. It doesn't pull from build base, nor do we build "dev" versions of it.
 
-## How we maintain them - code
+### How we maintain them - code
 
 Code for our images is mostly contained in our `docker` folder within `admin/run_environments`. In this folder, we have
 - five folders, one for each docker image. Each of these has
@@ -34,7 +52,7 @@ If you're looking to add functionality to our images, you should likely put it e
 
 It's very possible we simplify these down the road and move towards fewer images. With the growth of `dcpy` the build images are getting bigger, and we're not getting as much out of having some slightly lighter-weight images.
 
-## Dev Images (NOT dev containers!)
+### Dev Images (NOT dev containers!)
 
 We maybe should have chosen a different word to avoid the confusion. These are not images that you use to build a dev container locally, but rather tags of our images _specific to dev/feature branches_
 
