@@ -1,5 +1,5 @@
 ### Getting started
-- [Intro to DE](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
+- [Intro](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
 - [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
 
 ### Code/Infrastructure
