@@ -22,7 +22,7 @@ GRANT readonly TO first_last;
 ```
 
 ```sql
--- Query to see the size of all schemas in a database
+-- See the size of all schemas in a database
 SELECT schema_name,
        pg_size_pretty(sum(table_size)::bigint),
        (sum(table_size) / pg_database_size(current_database())) * 100 as percent_of_db
@@ -34,6 +34,45 @@ FROM (
 ) t
 GROUP BY schema_name
 ORDER BY schema_name;
+```
+
+```sql
+-- Check if two tables are identical or different
+WITH table1_check AS (
+    SELECT COUNT(*) as row_count, 
+           MD5(CAST((array_agg(t.*::text ORDER BY t.*::text)) AS text)) as checksum
+    FROM shema_1.table_name t
+),
+table2_check AS (
+    SELECT COUNT(*) as row_count,
+           MD5(CAST((array_agg(t.*::text ORDER BY t.*::text)) AS text)) as checksum 
+    FROM shema_2.table_name t
+)
+SELECT 
+    CASE 
+        WHEN t1.row_count = t2.row_count AND t1.checksum = t2.checksum
+        THEN 'Tables are identical'
+        ELSE 'Tables are different'
+    END as comparison_result
+FROM table1_check t1
+CROSS JOIN table2_check t2;
+```
+
+```sql
+-- Compare two tables in different schemas and return records
+(SELECT *, 'Only in original' as difference
+ FROM original_shema.table_name
+ EXCEPT
+ SELECT *, 'Only in original'
+ FROM modified_shema.table_name)
+
+UNION all
+
+(SELECT *, 'Only in modified'
+ FROM modified_shema.table_name
+ EXCEPT
+ SELECT *, 'Only in modified'
+ FROM original_shema.table_name);
 ```
 
 # MSSQL
