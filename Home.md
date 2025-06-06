@@ -11,9 +11,8 @@
   - [`edm-data`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90data)
   - [`edm-publishing`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90publishing)
 - [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
-- [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
-- [Database Management](https://github.com/NYCPlanning/data-engineering/wiki/Database-Management)
 - [Environment Management](https://github.com/NYCPlanning/data-engineering/wiki/Environment-Management)
+- [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
 
 ### Data Products
 - [Operations/Product Lifecycle](https://github.com/NYCPlanning/data-engineering/wiki/Product-Lifecycle)
