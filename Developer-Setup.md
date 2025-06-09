@@ -58,6 +58,7 @@ For Spatial Analysis:
 ## Environment
 This section describes general workflow how to run code (qa app, data pipeline, etc) locally
 
+### Option 1 - Dev Container
 The simplest way to develop and run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
 
 All files needed for the container are stored in the `data-engineering/.devcontainer/` directory: 
@@ -90,7 +91,12 @@ We can interact with git/GitHub as usual while working from a Docker container: 
 
 Running `docker compose up -d && docker exec -ti de bash` will setup the container and open a terminal prompt in it.
 
-Outside of a dev container, we can use python virtual environments. There are many ways to do this and one of our favorites is `pyenv` ([repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)).
+### Option 2 - `venv` or other virtual environment
+Outside of a dev container, we can use python virtual environments. There are many ways to do this we typically use `venv` or `pyenv` (pyenv [repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)). If you're familiar with conda, conda would probably work fine as well, most of us just don't use conda.
+
+To install our python packages, you will need
+1. a virtualenv of your choice set up and activated
+2. [gdal](https://gdal.org/en/stable/download.html) binaries install. On mac, easiest way is using homebrew. None of us use windows, so with a grain of salt, looks like conda forge might be your best bet. 
 
 To install this repo's python packages and the `dcpy` package:
 
