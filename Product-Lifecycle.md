@@ -8,8 +8,21 @@ The Data Engineering team (DE) creates a parent GitHub issue to track the entire
 **Source Data Update and Build**: \
 DE updates the source data as needed and runs a build. The build is archived in the `build` folder.
 
-**Initial QA and Draft Promotion**: \
-DE conducts a QA on the build. If it passes, DE promotes the build to the `draft` folder in S3, initiating the QAQC process by domain experts.
+**Initial QA and Draft Promotion**: 
+
+DE conducts QA on the build and addresses (if applicable):
+
+* All Github sub-issues under the parent issue, including:
+
+  * Issues created by other teams (e.g., GIS, domain stakeholders) under the parent issue.
+  * Issues communicated by email (DE will create a GitHub issue if notified this way).
+
+* Any failed QA checks during the build — refer to the data check descriptions for context.
+
+* The QAQC Streamlit page checks. Refer to the table blurbs for guidance.
+
+Once everything is addressed, DE promotes the build to the `draft` folder in S3, initiating the QAQC process by domain experts.
+
 
 ## QAQC workflow process with the GIS team
 
