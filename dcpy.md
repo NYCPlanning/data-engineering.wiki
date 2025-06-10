@@ -21,6 +21,8 @@ The replacement to library and the most upstream part of our data lifecycle. At 
 
 `run.py` has the "top-level" logic of what actually happens going from a template to an archived dataset, with other files for the various steps outlined above
 
+See [this presentation](https://docs.google.com/presentation/d/1-sS4y0AuAw6-7jbvCHwtL28ybe0K9G84GkTfVFFG5ak/edit?usp=sharing) for more details on ingest
+
 ### `builds`
 Would prefer "`build`" but that's a special folder in python, so the tense does not match, alas. All python logic related to a product build is in here. For now, that's really setting up a build.
 - "planning" a build from its definition in its [recipe yaml file](https://github.com/NYCPlanning/data-engineering/blob/main/products/green_fast_track/recipe.yml)
