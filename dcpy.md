@@ -8,6 +8,8 @@ This is really the meat of dcpy. All code related to actually running the higher
 
 While we have a `builds` submodule, you'll notice it's focused on everything leading up to the build - this is one bit of disconnect within lifecycle: we prepare the build generally with dcpy utilities, then the build happens somewhat separate (bash/sql/dbt), and then dcpy lifecycle code continues from there.
 
+The submodules of `lifecycle` are:
+
 ### `ingest`
 The replacement to library and the most upstream part of our data lifecycle. At it's core, this module is responsible for extracting, normalizing, and archiving all of our source data in a long term datastore (currently [`edm-recipes`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90recipes), a Digital Ocean "Space" (essentially s3 bucket). In more detail, what ingest does is
 - read in a template file, and "compute" certain aspects of it. Things like looking up a version of the source of the data provides some sort of mechanism for versioning
