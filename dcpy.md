@@ -4,7 +4,9 @@
 [dcpy](https://github.com/NYCPlanning/data-engineering/tree/main/dcpy) is our internal python package. While we have longer-term hopes to make this a publicly available package, for now it is our product-agnostic code used for a variety of purposes. It contains various submodules
 
 ### `lifecycle`
-All code related to actually running the higher-level processes within the lifecycle of a product. Within `lifecycle`, we have
+This is really the meat of dcpy. All code related to actually running the higher-level processes within the lifecycle of a product. Its submodules correspond to the different stages of our data lifecycle. These operations are very generalized - within `lifecycle`, you shouldn't see logic specific to any one dataset (input or output), but instead generalized tooling for managing these entities and how they relate to each other (and feed into one another).
+
+While we have a `builds` submodule, you'll notice it's focused on everything leading up to the build - this is one bit of disconnect within lifecycle: we prepare the build generally with dcpy utilities, then the build happens somewhat separate (bash/sql/dbt), and then dcpy lifecycle code continues from there.
 
 #### `ingest`
 The replacement to library and the most upstream part of our data lifecycle. At it's core, this module is responsible for extracting, normalizing, and archiving all of our source data in a long term datastore (currently [`edm-recipes`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90recipes), a Digital Ocean "Space" (essentially s3 bucket). In more detail, what ingest does is
