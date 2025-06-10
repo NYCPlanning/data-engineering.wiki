@@ -97,6 +97,7 @@ Outside of a dev container, we can use python virtual environments. There are ma
 To install our python packages, you will need
 1. a virtualenv of your choice set up and activated
 2. [gdal](https://gdal.org/en/stable/download.html) binaries install. On mac, easiest way is using homebrew. None of us use windows, so with a grain of salt, looks like conda forge might be your best bet. 
+3. on windows, [install geosupport desktop](https://www.nyc.gov/content/planning/pages/resources/geocoding/geosupport-desktop-edition)
 
 To install this repo's python packages and the `dcpy` package:
 
