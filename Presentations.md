@@ -5,5 +5,5 @@ DE Infrastructure/Code
 - School of Data 2024 - [DCP DE Overview](https://docs.google.com/presentation/d/1AivIBAEd2kDbRuQnjpzDtKimBvLZC9wb089-jK7AxF0/edit?usp=sharing) (starting to be a little outdated but still good context)
 - Data Users Group 2024 - [data library](https://docs.google.com/presentation/d/1j8pvrAToYTips7vQAALexOAGhzg6U5qS9knVUhZBxV8/edit?usp=sharing) (a bit outdated with creation of dcpy.lifecycle.ingest)
 
-Assorted Topics
+Specific Concepts/Tools
 - Data Users Group April 2025 - [(Geo)Parquet!](https://docs.google.com/presentation/d/1kCV7MctYzNDcaZRaim6EhskCFm9OGcve2QPjmFMkRfk/edit?usp=sharing)
