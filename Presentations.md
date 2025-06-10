@@ -7,4 +7,4 @@ DE Infrastructure/Code
 
 Specific Concepts/Tools
 - Data Users Group April 2025 - [(Geo)Parquet!](https://docs.google.com/presentation/d/1kCV7MctYzNDcaZRaim6EhskCFm9OGcve2QPjmFMkRfk/edit?usp=sharing)
-- Analytics Exchange 2024 - [DuckDB and dbt](https://docs.google.com/presentation/d/1477Mqcn3IihMbOh_RuUPdZTqoX6RJTj7oExXVRfAqxs/edit?slide=id.g30bf9aef919_0_10#slide=id.g30bf9aef919_0_10)
+- Analytics Exchange 2024 - [DuckDB and dbt](https://docs.google.com/presentation/d/1477Mqcn3IihMbOh_RuUPdZTqoX6RJTj7oExXVRfAqxs)
