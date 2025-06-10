@@ -1,0 +1,9 @@
+DE Infrastructure/Code
+
+- Open Data Week 2025 - [dcpy.lifecycle ingest](https://docs.google.com/presentation/d/1-sS4y0AuAw6-7jbvCHwtL28ybe0K9G84GkTfVFFG5ak/edit?usp=sharing)
+- Open Data Week 2025 - [dcpy.lifecycle package and distribute](https://docs.google.com/presentation/d/1UdJNrf46h94X4ds3SGlNvIS7CAbc890ve0hwih1Tbek/edit?usp=sharing)
+- School of Data 2024 - [DCP DE Overview](https://docs.google.com/presentation/d/1AivIBAEd2kDbRuQnjpzDtKimBvLZC9wb089-jK7AxF0/edit?usp=sharing)
+- Data Users Group 2024 - [data library](https://docs.google.com/presentation/d/1j8pvrAToYTips7vQAALexOAGhzg6U5qS9knVUhZBxV8/edit?usp=sharing)
+
+Assorted Topics
+- Data Users Group April 2025 - [(Geo)Parquet!](https://docs.google.com/presentation/d/1kCV7MctYzNDcaZRaim6EhskCFm9OGcve2QPjmFMkRfk/edit?usp=sharing)
