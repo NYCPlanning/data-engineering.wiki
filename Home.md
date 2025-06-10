@@ -22,3 +22,4 @@
 - [SQL Reference](https://github.com/NYCPlanning/data-engineering/wiki/SQL-Reference)
 - [SFTP Management](https://github.com/NYCPlanning/data-engineering/wiki/SFTP-Management)
 - [Library -> Ingest Migration](https://github.com/NYCPlanning/data-engineering/wiki/Library-to-Ingest-Migration)
+- [DE Presentations](https://github.com/NYCPlanning/data-engineering/wiki/Presentations)
