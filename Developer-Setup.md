@@ -39,17 +39,17 @@ Other potentially useful ones
 We store secrets, credentials, etc in 1password. Talk to a teammate to get set up
 
 ### Other Tools
-- [Homebrew](https://brew.sh/)
-- [IPython](https://ipython.org/install.html)
-  - If running notebooks in VSCode, extensions can take care of install/setup
+#### Required
 - [Docker](https://docs.docker.com/get-docker/)
-- [Postgres](https://www.postgresql.org/download/) or [Postgres.app](https://postgresapp.com/downloads.html)
 - [DBeaver](https://dbeaver.io/download/)
 - [Cyberduck](https://cyberduck.io/download/)
 
-For Spatial Analysis:
+#### Recommended
+- [Homebrew](https://brew.sh/) if on mac
+- [IPython](https://ipython.org/install.html)
+  - If running notebooks in VSCode, extensions can take care of install/setup
+- [Postgres](https://www.postgresql.org/download/) or [Postgres.app](https://postgresapp.com/downloads.html)
 - [QGIS](https://qgis.org/en/site/)
-- [Carto](https://carto.com/) Request a login from a team member
 
 ### Tools that are less used or being phased out
 - R
