@@ -7,4 +7,4 @@ DE Infrastructure/Code
 
 Specific Concepts/Tools
 - Data Users Group April 2025 - [(Geo)Parquet!](https://docs.google.com/presentation/d/1kCV7MctYzNDcaZRaim6EhskCFm9OGcve2QPjmFMkRfk/edit?usp=sharing)
-- Analytics Exchange 2024 - [DuckDB and dbt](https://docs.google.com/presentation/d/1477Mqcn3IihMbOh_RuUPdZTqoX6RJTj7oExXVRfAqxs)
+- Analytics Exchange 2024 - [DuckDB and dbt slides](https://docs.google.com/presentation/d/1477Mqcn3IihMbOh_RuUPdZTqoX6RJTj7oExXVRfAqxs), [`anex-summit-2024-demo` repo](https://github.com/NYCPlanning/anex-summit-2024-demo)
