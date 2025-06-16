@@ -58,7 +58,7 @@ We store secrets, credentials, etc in 1password. Talk to a teammate to get set u
 # Environment
 This section describes general workflow how to run code (qa app, data pipeline, etc) locally
 
-## Option 1 - Dev Container
+## Option 1 - Docker
 The simplest way to develop and run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
 
 All files needed for the container are stored in the `data-engineering/.devcontainer/` directory: 
@@ -68,7 +68,7 @@ All files needed for the container are stored in the `data-engineering/.devconta
 * `devcontainer.json` is specifically used to create our `dev` container in **VSCode**. We don't need this file if we create `dev` container from a terminal. It handles things like expected extensions for VSCode while running in the container, commands that should be run before or after starting the container, etc.
 
 There are (at least) 2 ways to spin up the container:
-* From VSCode:
+* From VSCode (which also will then run VS Code within the container):
     * Open VSCode
     * Open the cloned `data-engineering` directory 
     * VSCode will detect an existing container config file. Click on "Reopen in Container":
@@ -80,16 +80,11 @@ There are (at least) 2 ways to spin up the container:
     * If the container was started successfully, the page will look like this:
 ![Alt text](./images/image-2.png)
 
-
 * From terminal:
     * navigate to `data-engineering/.devcontainer/` directory
-    * run command `docker-compose up`. This command will use existing `.yml` file to set up the container.
-
-We specify instructions in the `docker-compose.yml` file which directories (Docker refers to them as 'volumes') we need in the container. In our case, it's `..:/workspace:cache` which is our entire `data-engineering` directory.
-
-We can interact with git/GitHub as usual while working from a Docker container: i.e. pulling and pushing code.
-
-Running `docker compose up -d && docker exec -ti de bash` will setup the container and open a terminal prompt in it.
+    * run command `docker-compose up (-d)`. This command will use existing `.yml` file to set up the container. With `-d`, it will keep running in the background
+    * if you go this route, you can run VS Code outside of the container or within. Both have advantages - inside the container, you can see performance issues. However, outside the container, you need just a little more decoration around running commands inside the container.
+    * Running `docker exec -ti de bash` open a terminal prompt in it.
 
 ## Option 2 - manual setup.
 Outside of a dev container, we use tools like homebrew and python virtual environments. There are many ways to do this we typically use `venv` or `pyenv` (pyenv [repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)). If you're familiar with conda, conda would probably work fine as well, most of us just don't use conda.
