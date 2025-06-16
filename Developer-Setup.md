@@ -1,6 +1,6 @@
 Welcome to Data Engineering at DCP! This guide is intended to help you get you set up to contribute to our codebase.
 
-## Code
+# Code
 This repository is our primary location for code, issues, and automated workflows.
 1. If you don't already have a Github account, create one, and have a team member add you to the NYCPlanning organization. You can either use a personal account to link to the organization or make one for DCP purposes (some of us on the team do each).
 2. [Generate SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and add your key to Github account.
@@ -16,9 +16,9 @@ This repository is our primary location for code, issues, and automated workflow
 
     Most of the relevant secrets can be found in 1password.
 
-## Tools
+# Tools
 
-#### VSCode
+## VSCode
 Most developers at DCP use [VSCode](https://code.visualstudio.com/download)
 
 Definite extensions to install:
@@ -35,30 +35,30 @@ Other potentially useful ones
 - Data Wrangler
 - power user for dbt
 
-#### 1password
+## 1password
 We store secrets, credentials, etc in 1password. Talk to a teammate to get set up
 
-### Other Tools
-#### Required
+## Other Tools
+### Required
 - [Docker](https://docs.docker.com/get-docker/)
 - [DBeaver](https://dbeaver.io/download/)
 - [Cyberduck](https://cyberduck.io/download/)
 
-#### Recommended
+### Recommended
 - [Homebrew](https://brew.sh/) if on mac
 - [IPython](https://ipython.org/install.html)
   - If running notebooks in VSCode, extensions can take care of install/setup
 - [Postgres](https://www.postgresql.org/download/) or [Postgres.app](https://postgresapp.com/downloads.html)
 - [QGIS](https://qgis.org/en/site/)
 
-### Tools that are less used or being phased out
+## Tools that are less used or being phased out
 - R
 - Poetry (Python package manager)
 
-## Environment
+# Environment
 This section describes general workflow how to run code (qa app, data pipeline, etc) locally
 
-### Option 1 - Dev Container
+## Option 1 - Dev Container
 The simplest way to develop and run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
 
 All files needed for the container are stored in the `data-engineering/.devcontainer/` directory: 
@@ -91,10 +91,10 @@ We can interact with git/GitHub as usual while working from a Docker container: 
 
 Running `docker compose up -d && docker exec -ti de bash` will setup the container and open a terminal prompt in it.
 
-### Option 2 - manual setup.
+## Option 2 - manual setup.
 Outside of a dev container, we use tools like homebrew and python virtual environments. There are many ways to do this we typically use `venv` or `pyenv` (pyenv [repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)). If you're familiar with conda, conda would probably work fine as well, most of us just don't use conda.
 
-#### Mac
+### Mac
 
 With homebrew, install
 - `gdal` - if possible, the same version as in `admin/run_environment/requirements.txt`
@@ -111,4 +111,4 @@ python3 -m pip install --requirement ./admin/run_environment/requirements.txt
 python3 -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
 ```
 
-#### Windows
+### Windows
