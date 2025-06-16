@@ -91,13 +91,18 @@ We can interact with git/GitHub as usual while working from a Docker container: 
 
 Running `docker compose up -d && docker exec -ti de bash` will setup the container and open a terminal prompt in it.
 
-### Option 2 - `venv` or other virtual environment
-Outside of a dev container, we can use python virtual environments. There are many ways to do this we typically use `venv` or `pyenv` (pyenv [repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)). If you're familiar with conda, conda would probably work fine as well, most of us just don't use conda.
+### Option 2 - manual setup.
+Outside of a dev container, we use tools like homebrew and python virtual environments. There are many ways to do this we typically use `venv` or `pyenv` (pyenv [repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)). If you're familiar with conda, conda would probably work fine as well, most of us just don't use conda.
 
-To install our python packages, you will need
-1. a virtualenv of your choice set up and activated
-2. [gdal](https://gdal.org/en/stable/download.html) binaries install. On mac, easiest way is using homebrew. None of us use windows, so with a grain of salt, looks like conda forge might be your best bet. 
-3. on windows, [install geosupport desktop](https://www.nyc.gov/content/planning/pages/resources/geocoding/geosupport-desktop-edition)
+#### Mac
+
+With homebrew, install
+- `gdal` - if possible, the same version as in `admin/run_environment/requirements.txt`
+- postgres (latest version)
+
+To install our python packages, you will need a virtualenv of your choice set up and activated.
+- `python3 -m venv`
+- `source venv/bin/activate`
 
 To install this repo's python packages and the `dcpy` package:
 
@@ -105,3 +110,5 @@ To install this repo's python packages and the `dcpy` package:
 python3 -m pip install --requirement ./admin/run_environment/requirements.txt
 python3 -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
 ```
+
+#### Windows
