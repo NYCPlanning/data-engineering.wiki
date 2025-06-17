@@ -107,3 +107,27 @@ python3 -m pip install --editable . --constraint ./admin/run_environment/constra
 ```
 
 ### Windows
+
+### Windows
+
+With **Conda** (Miniconda/Anaconda) in a **Git Bash** terminal, install  
+- `gdal libgdal libgdal-pg` from the *conda-forge* channel (ensures PostGIS support)  
+- PostgreSQL (latest Windows installer)
+
+Create and activate a Python 3.13 environment  
+- `conda create -n myenv python=3.13`  
+- `conda activate myenv`
+
+*(Optional but handy)* — expose the PostgreSQL CLI tools to your shell  
+
+```bash
+echo 'export PATH="$PATH:/c/Program Files/PostgreSQL/17/bin"' >> ~/.bashrc
+source ~/.bashrc
+```
+
+To install this repo’s Python packages and the dcpy package:
+```bash
+python -m pip install --upgrade pip
+python -m pip install --requirement ./admin/run_environment/requirements.txt
+python -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
+```
