@@ -113,6 +113,7 @@ Create and activate a Python 3.13 environment
 - `conda create -n myenv python=3.13`  
 - `conda activate myenv`
 
+
 With **Conda** (Miniconda/Anaconda) in a **Git Bash** terminal, install  
 - `gdal libgdal libgdal-pg` from the *conda-forge* channel, run the following to ensure PostGIS support:
 ```bash 
@@ -127,6 +128,19 @@ conda install -c conda-forge gdal libgdal libgdal-pg
 echo 'export PATH="$PATH:/c/Program Files/PostgreSQL/17/bin"' >> ~/.bashrc
 source ~/.bashrc
 ```
+
+
+Fix psql encoding (UTF-8) - The Windows psql client defaults to WIN1252, but our dumps are UTF-8. Add one of the following:
+```bash
+# Option 1 — shell-level (add to ~/.bashrc or ~/.bash_profile)
+export PGCLIENTENCODING=UTF8
+```
+
+```bash
+-- Option 2 — psql-level (add to ~/.psqlrc)
+SET client_encoding = 'UTF8';
+```
+
 
 To install this repo’s Python packages and the dcpy package:
 ```bash
