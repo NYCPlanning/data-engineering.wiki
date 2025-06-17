@@ -111,7 +111,7 @@ python3 -m pip install --editable . --constraint ./admin/run_environment/constra
 ### Windows
 
 With **Conda** (Miniconda/Anaconda) in a **Git Bash** terminal, install  
-- `gdal libgdal libgdal-pg` from the *conda-forge* channel (ensures PostGIS support)  
+- `gdal libgdal libgdal-pg` from the *conda-forge* channel (ensures PostGIS support, run `conda install -c conda-forge gdal libgdal libgdal-pg`)  
 - PostgreSQL (latest Windows installer)
 
 Create and activate a Python 3.13 environment  
