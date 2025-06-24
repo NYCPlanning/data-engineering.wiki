@@ -11,7 +11,7 @@ To coordinate cross-team work we use our github project, the [`edm-overview`](ht
 
 ## Documents
 
-We use the [DE Planning](https://nyco365.sharepoint.com/:o:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/Data%20Engineering?d=wedf48b9d421e4c0d8fb9d5b18ca9acc8&csf=1&web=1&e=aZguUc) notebook to document goals and initiatives for each quarter of the year.
+We use the [DE Planning notebook](https://nyco365.sharepoint.com/:o:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/PROJECT%20PLANNING/Data%20Engineering?d=wedf48b9d421e4c0d8fb9d5b18ca9acc8&csf=1&web=1&e=aZguUc) to document goals and initiatives for each quarter of the year.
 
 We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) spreadsheet to document the release schedule for our data products.
 
