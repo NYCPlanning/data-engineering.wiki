@@ -9,17 +9,17 @@ This will walk through an example with just uv
 
 ## Example - `uv`
 
-[Install uv](https://docs.astral.sh/uv/getting-started/installation/)
+Install uv (see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
 
-unix
-```
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
+- unix
+  ```
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  ```
 
-Windows
-```
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-```
+- Windows
+  ```
+  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  ```
 
 Create a virtual environment
 
@@ -29,15 +29,15 @@ uv venv --python 3.13
 
 This should also activate the environment for further uv commands. If you bring up a fresh terminal at some point, you should activate it before running any uv commands
 
-unix
-```
-source .venv/bin/activate
-```
+- unix
+  ```
+  source .venv/bin/activate
+  ```
 
-Windows
-```
-.venv\Scripts\activate
-```
+- Windows
+  ```
+  .venv\Scripts\activate
+  ```
 
 Create your `requirements.in` in the root of your project
 
@@ -91,6 +91,8 @@ Install your packages!
 ```
 uv pip install -r requirements.txt
 ```
+
+You should be good to go! Just remember to activate the venv if you open up a new terminal.
 
 [stub] - will expand later on adding new packages and updating, but it's relatively straightforward
 
