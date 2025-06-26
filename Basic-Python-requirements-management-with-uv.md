@@ -27,7 +27,7 @@ Create a virtual environment
 uv venv --python 3.13
 ```
 
-This should also activate the environment for further uv commands. If you bring up a fresh terminal at some point, you should activate it before running any uv commands
+Activate your venv before running any more uv commands
 
 - unix
   ```
