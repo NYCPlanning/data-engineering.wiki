@@ -94,6 +94,8 @@ uv pip install -r requirements.txt
 
 You should be good to go! Just remember to activate the venv if you open up a new terminal.
 
+DO check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
+
 [stub] - will expand later on adding new packages and updating, but it's relatively straightforward
 
 
