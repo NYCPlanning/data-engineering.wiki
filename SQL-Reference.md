@@ -1,6 +1,7 @@
 # PostgresSQL
 
-## Handy code
+## Helpful Queries
+### Roles/users/permissions
 
 ```sql
 -- Create a database cluster role
@@ -21,6 +22,7 @@ CREATE USER first_last WITH PASSWORD 'A_GOOD_PASSWORD';
 GRANT readonly TO first_last;
 ```
 
+### Storage/size
 ```sql
 -- See the size of all schemas in a database
 SELECT schema_name,
@@ -34,8 +36,22 @@ FROM (
 ) t
 GROUP BY schema_name
 ORDER BY schema_name;
+
+-- Check size of indices
+select 
+    i.schemaname,
+    i.relname AS table_name,
+    indexrelname AS index_name,
+    pg_size_pretty(pg_total_relation_size(relid)) AS table_total_size,
+    pg_size_pretty(pg_indexes_size(relid)) AS table_size_all_indices,
+    pg_size_pretty(pg_relation_size(relid)) AS table_size,
+    pg_size_pretty(pg_relation_size(indexrelid)) AS index_size,
+FROM pg_stat_all_indexes i 
+INNER JOIN pg_class c ON i.relid = c.oid 
+WHERE i.relname = '{ your table }'
 ```
 
+### Data Comparisons
 ```sql
 -- Check if two tables are identical or different
 WITH table1_check AS (
