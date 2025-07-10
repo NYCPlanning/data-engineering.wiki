@@ -97,39 +97,3 @@ You should be good to go! Just remember to activate the venv if you open up a ne
 DO check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
 
 [stub] - will expand later on adding new packages and updating, but it's relatively straightforward
-
-
-## Example - `uv` or `pip-tools` and `venv`
-
-[stub, not finished - use the just uv one above!]
-
-This assumes you have python installed on your computer.
-
-Create a virtual environment
-
-```
-python3 -m venv .venv
-```
-
-Activate your virtual environemnt
-
-bash
-```
-source .venv/bin/activate
-```
-
-windows command prompt
-```
-.\.venv\Scripts\activate # or maybe .\.venv\Scripts\activate.exe
-```
-
-windows powershell
-```
-.\.venv\Scripts\Activate.ps1
-```
-
-Install `uv` - essentially super performant pip. This is our one install other than the compiled requirements. You could install it outside of your venv if
-
-```
-python3 -m pip install uv
-```
