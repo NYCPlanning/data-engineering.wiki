@@ -9,7 +9,7 @@ This will walk through an example with just uv
 
 ## Example - `uv`
 
-Install uv (see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
+Install uv (uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
 
 - unix
   ```
