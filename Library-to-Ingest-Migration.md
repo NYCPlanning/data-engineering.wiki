@@ -1,22 +1,22 @@
 TLDR:
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest convert {ds}` to create a template scaffold in `dcpy/lifecycle/ingest/templates`
+- run `python3 -m dcpy lifecycle scripts validate_ingest convert {ds}` to create a template scaffold in `dcpy/lifecycle/ingest/templates`
 - complete the generated template to best of your abilities
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare {ds}`
+- run `python3 -m dcpy lifecycle scripts validate_ingest run_and_compare {ds}`
 - iterate
   - tweak template/code as needed
-  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest {ds}`
-  - run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare {ds} (-k {key_column})`
+  - run `python3 -m dcpylifecycle scripts validate_ingest run_single ingest {ds}`
+  - run `python3 -m dcpy lifecycle scripts validate_ingest compare {ds} (-k {key_column})`
 - add `columns` field
-  - use `python3 -m dcpy.cli lifecycle scripts validate_ingest get_columns {ds}` to get all columns and types
+  - use `python3 -m dcpy lifecycle scripts validate_ingest get_columns {ds}` to get all columns and types
   - search codebase for table references (or use judgement) and add columns that we depend on to the `columns` field of template
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest {ds}` to make sure final template is valid
-- run `python3 -m dcpy.cli lifecycle scripts validate_ingest compare {ds} (-k {key_column})` and copy-paste output into tracking issue
+- run `python3 -m dcpy lifecycle scripts validate_ingest run_single ingest {ds}` to make sure final template is valid
+- run `python3 -m dcpy lifecycle scripts validate_ingest compare {ds} (-k {key_column})` and copy-paste output into tracking issue
 
 # Context
 
 We are migrating from `dcpy.library` to `dcpy.lifecycle.ingest` as our tool of choice for ingesting (extracting, some amount of minimal processing/transforming, then archiving) source datasets to edm-recipes, our bucket that's used as a long term data store.
 
-This migration is being done on a dataset-by-dataset basis. Our [github actions](https://github.com/NYCPlanning/data-engineering/blob/main/.github/workflows/ingest_single.yml) that previously targeted `library` or `ingest` now hit `dcpy.lifecycle.scripts.ingest_with_library_fallback`, which runs `ingest` to archive a dataset if a template for it exists in `dcpy/lifecycle/ingest/templates`, and falls back to trying to use `library` if it doesn't. This cli target is `python3 -m dcpy.cli lifecycle scripts ingest_or_library_archive { dataset } { ... }`.
+This migration is being done on a dataset-by-dataset basis. Our [github actions](https://github.com/NYCPlanning/data-engineering/blob/main/.github/workflows/ingest_single.yml) that previously targeted `library` or `ingest` now hit `dcpy.lifecycle.scripts.ingest_with_library_fallback`, which runs `ingest` to archive a dataset if a template for it exists in `dcpy/lifecycle/ingest/templates`, and falls back to trying to use `library` if it doesn't. This cli target is `python3 -m dcpy lifecycle scripts ingest_or_library_archive { dataset } { ... }`.
 
 In terms of how datasets are being prioritized, see the [project managing the migration](https://github.com/NYCPlanning/data-engineering/issues/1255).
 
@@ -27,7 +27,7 @@ In terms of how datasets are being prioritized, see the [project managing the mi
 Easiest thing to do is run the command
 
 ```bash
-python3 -m dcpy.cli lifecycle scripts validate_ingest convert {ds}
+python3 -m dcpy lifecycle scripts validate_ingest convert {ds}
 ```
 
 This creates a bit of a scaffold for the new template, with the copied in library template beneath it for reference. Schema for the template can be found [`dcpy/models/lifecycle/ingest.py`](https://github.com/NYCPlanning/data-engineering/blob/main/dcpy/models/lifecycle/ingest.py) (and json schema [here](https://nyc3.digitaloceanspaces.com/edm-publishing/data-engineering-devops/schemas/ingest/template.json) in s3), though it's just as if not more helpful to look at the other examples in the `templates` folder. Do take some care to determine the `type` of the source - if we have a link to s3, make it an s3 source, not a url. If that s3 link was just us dumping it in `edm-recipes/inbox`, we can actually just make it a local file now, since `ingest` archives the raw dataset - no need for `inbox`. 
@@ -41,7 +41,7 @@ With a (mostly) finished template, it's time to validate and iterate as needed.
 You'll be running ingest and library via command line. gdal has breaking changes in 3.9.x to library, so if you have a later version installed locally, you'll either need to downgrade, or run in a docker container (such as the dev container). I have moved away from working inside the dev container, so for this, I built the dev container but did not have vs code run within it, and simply prefix commands with `docker exec de ...` (the container is named "de" now) to run the commands below in the running container.
 
 ## One-liner to run and compare
-`python3 -m dcpy.cli lifecycle scripts validate_ingest run_and_compare dcp_specialpurpose`
+`python3 -m dcpy lifecycle scripts validate_ingest run_and_compare dcp_specialpurpose`
 
 Likely, you will need to do more than just run this one command
 
@@ -52,15 +52,15 @@ The code to run both tools lives mostly in [`dcpy/lifecycle/scripts/ingest_valid
 3. run utilities from `dcpy.data.compare` to compare the two
 
 The first two points are bundled into a (few) single command(s)
-- `python3 -m dcpy.cli lifecycle scripts validate_ingest run dcp_specialpurpose`
-- `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single library dcp_specialpurpose`
-- `python3 -m dcpy.cli lifecycle scripts validate_ingest run_single ingest dcp_specialpurpose -v 20241001`
+- `python3 -m dcpy lifecycle scripts validate_ingest run dcp_specialpurpose`
+- `python3 -m dcpy lifecycle scripts validate_ingest run_single library dcp_specialpurpose`
+- `python3 -m dcpy lifecycle scripts validate_ingest run_single ingest dcp_specialpurpose -v 20241001`
 
 The first runs both library and ingest, the second/third is a target to just run one of them. Typically, you'll start with the first (or the one-liner to run and compare from up above), and then re-run ingest as needed. Version can be supplied as an option to either command.
 
 ## Comparing outputs
 The code to compare lives in [`dcpy/data/compare.py`](https://github.com/NYCPlanning/data-engineering/tree/main/dcpy/data/compare.py), though we still access it only through the lifecycle script we've already been using. 
-- `python3 -m dcpy.cli lifecycle scripts validate_ingest compare dcp_specialpurpose`
+- `python3 -m dcpy lifecycle scripts validate_ingest compare dcp_specialpurpose`
 
 This has a couple options, all of which you will likely use. With no options, it returns a `SqlReport` object that compares
 - row count
@@ -79,7 +79,7 @@ With `-k` option, you can specify key column(s) to make the data comparison more
 
 It's tough to just compare rows. But maybe now looking at the output, or querying the tables in dbeaver, you can see a little bit of structure - this table looks like it's one row per `bbl`, or `sdlbl`, or what have you. Great - we can run compare now with the `-k` option to specify a `key` for this table, so we can compare by key. I.e., for bbl '1000010001', what values have changed? It's a much more informative comparison.
 
-If you have a compound key (say, `boro`, `block`, and `lot`), you can specify multiple - `python3 -m dcpy.cli lifecycle scripts validate_ingest compare dcp_zoningtaxlots -k bbl -k boro -k block -k lot` is what was needed to identify unique keys in ztl and then make comparisons. This keyed report both summarizes any keys present in one table but not the other, then also compares other columns for each key.
+If you have a compound key (say, `boro`, `block`, and `lot`), you can specify multiple - `python3 -m dcpy lifecycle scripts validate_ingest compare dcp_zoningtaxlots -k bbl -k boro -k block -k lot` is what was needed to identify unique keys in ztl and then make comparisons. This keyed report both summarizes any keys present in one table but not the other, then also compares other columns for each key.
 
 Hopefully at this point, you have some sort of informative comparison. So the data is different - what do we do?
 
