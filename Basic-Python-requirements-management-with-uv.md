@@ -18,6 +18,9 @@ Install uv (uv can be installed a couple ways - see full docs [here](https://doc
 
 - Windows
   ```
+  # on new laptops
+  winget install --id=astral-sh.uv  -e
+  # on old towers
   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
   ```
 
