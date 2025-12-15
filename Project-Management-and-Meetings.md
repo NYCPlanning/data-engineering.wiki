@@ -15,7 +15,7 @@ We use the [DE Planning notebook](https://nyco365.sharepoint.com/:o:/r/sites/NYC
 
 We use the [DE Data Catalog](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/Data%20Engineering%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=qFlS7g&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) spreadsheet to document the release schedule for our data products.
 
-We use the [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLANNING/itd/Lists/Simplified%20Portfolio%20for%20Review/View%20by%20team.aspx) and [ITD Project Intake](https://nyco365.sharepoint.com/:l:/r/sites/NYCPLANNING/electronic-submission/Lists/Project%20Intake?e=riS2S4) to align plans across the division.
+We use these to align plans across the division: [GDE Roadmap](https://nyco365.sharepoint.com/sites/NYCPLANNING/itd/edm/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FNYCPLANNING%2Fitd%2Fedm%2FShared%20Documents%2FDOCUMENTATION), [ITD Projects Portfolio](https://nyco365.sharepoint.com/sites/NYCPLANNING/itd/Lists/Simplified%20Portfolio%20for%20Review/View%20by%20team.aspx), [ITD Project Intake](https://nyco365.sharepoint.com/:l:/r/sites/NYCPLANNING/electronic-submission/Lists/Project%20Intake?e=riS2S4).
 
 ## Meetings
 
