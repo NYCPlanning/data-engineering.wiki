@@ -25,4 +25,6 @@ We do have a single cloud vm, a DO "Droplet". This hosts a streamlit app which w
 
 <a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='1000'>
 
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/azure_architecture.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/azure_architecture.drawio.png" width='1000'>
+The diagram below is our planned architecture in Azure.
+
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/azure_architecture.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/azure_architecture_simple.drawio.png" width='1000'>
