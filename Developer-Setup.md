@@ -92,7 +92,7 @@ Outside of a dev container, we use tools like homebrew and python virtual enviro
 ### Mac
 
 With homebrew, install
-- `gdal` - if possible, the same version as in `admin/run_environment/requirements.txt`
+- `gdal` - the same version as in `admin/run_environment/requirements.txt` if possible. if not, edit the `gdal` version in that file
 - postgres (latest version)
 
 To install our python packages, you will need a virtualenv of your choice set up and activated.
