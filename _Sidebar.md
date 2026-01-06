@@ -16,7 +16,7 @@
 
 ### Data Products
 - [Data Update Workflow](https://github.com/NYCPlanning/data-engineering/wiki/Data-Update-Workflow)
-- [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog) (Docs for products)
+- [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
 
 ### Resources/Reference
 - [Basic Python requirements management with UV](https://github.com/NYCPlanning/data-engineering/wiki/Basic-Python-requirements-management-with-UV)
