@@ -15,7 +15,7 @@
 - [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
 
 ### Data Products
-- [Operations/Product Lifecycle](https://github.com/NYCPlanning/data-engineering/wiki/Data-Update-Workflow)
+- [Data Update Workflow](https://github.com/NYCPlanning/data-engineering/wiki/Data-Update-Workflow)
 - [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog) (Docs for products)
 
 ### Resources/Reference
