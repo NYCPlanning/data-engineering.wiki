@@ -1,20 +1,20 @@
 ## Overview
 
-Package dependencies/conflicts can be a pain in the butt, which you've probably learned if you've ever tried to continually add packages to a project/env via pip. Our preferred solution for dealing with conflicting dependencies, adding new packages to an environment, and bumping versions mainly consists of
-- declaring all of our requirements in a file named `requirements.in`
-- compiling them to `requirements.txt` via pip-tools or uv
-- installing `requirements.txt` in its entirely into some sort of virtual environment (uv, venv, pyenv, or conda)
+Package dependencies/conflicts can be a pain, which you've probably learned if you've ever tried to continually add packages to a project/env via `pip`.
 
-This will walk through an example with just uv
+Our preferred solution for dealing with conflicting dependencies, adding new packages to an environment, and bumping versions mainly consists of:
+1. listing our required packages in a `requirements.in`
+2. compiling them to a `requirements.txt` via `pip-tools` or `uv`
+3. creating a virtual environment and installing packages using `requirements.txt`
 
-## Example - `uv`
+## Using `uv`
 
 Install uv (uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
 
-- unix
-  ```
-  curl -LsSf https://astral.sh/uv/install.sh | sh
-  ```
+unix:
+```
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
 
 - Windows
   ```
