@@ -29,6 +29,8 @@ uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/
   ```
 
 ### Manage python versions
+> [!WARNING]
+> Without installing uv-managed python interpreters, uv will use any interpreters it can find on the machine to create virtual environments. This may cause issues, especially on Windows, and disrupts the isolated/self-contained approach of uv.
 
 Python version 3.13 is used as the example version, these instructions are applicable to any version.
 
