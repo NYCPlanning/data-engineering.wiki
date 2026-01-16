@@ -9,28 +9,43 @@ Our preferred solution for dealing with conflicting dependencies, adding new pac
 
 ## Using `uv`
 
-Install uv (uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
+### Install
 
-unix:
-```
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
+uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
 
-- Windows
+- unix
   ```
-  # on new laptops
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  ```
+
+- Windows (new laptops)
+  ```
   winget install --id=astral-sh.uv  -e
-  # on old towers
+  ```
+
+- Windows (old desktop PCs)
+  ```
   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
   ```
 
-Create a virtual environment
+### Manage python versions
+
+Python version 3.13 is used as the example version, these instructions are applicable to any version.
+
+```
+uv python list
+uv python install 3.13
+```
+
+If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes necessary files.
+
+### Virtual environment
 
 ```
 uv venv --python 3.13
 ```
 
-Activate your venv before running any more uv commands
+Activate your virtual environment before running any more uv commands
 
 - unix
   ```
@@ -41,6 +56,8 @@ Activate your venv before running any more uv commands
   ```
   .venv\Scripts\activate
   ```
+
+### List and install packages
 
 Create your `requirements.in` in the root of your project
 
@@ -92,11 +109,9 @@ tzdata==2025.2
 
 Install your packages!
 ```
-uv pip install -r requirements.txt
+uv pip sync requirements.txt
 ```
 
 You should be good to go! Just remember to activate the venv if you open up a new terminal.
 
 DO check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
-
-[stub] - will expand later on adding new packages and updating, but it's relatively straightforward
