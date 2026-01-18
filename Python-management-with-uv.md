@@ -7,22 +7,25 @@ Our preferred solution for dealing with conflicting dependencies, adding new pac
 2. compiling them to a `requirements.txt` via `pip-tools` or `uv`
 3. creating a virtual environment and installing packages using `requirements.txt`
 
+> [!NOTE]
+> All command line examples here are for a `bash` terminal. On a DCP laptop, the easiest way to get `bash` is to [install](https://git-scm.com/install/) `git`.
+
 ## Install
 
 uv can be installed with a standalone installer or a package manager (see full docs [here](https://docs.astral.sh/uv/getting-started/installation/)):
 
 - macOS and Linux
-  ```
+  ```bash
   curl -LsSf https://astral.sh/uv/install.sh | sh
   ```
 
 - Windows (new DCP laptops)
-  ```
+  ```bash
   winget install --id=astral-sh.uv  -e
   ```
 
 - Windows (old DCP desktop PCs)
-  ```
+  ```bash
   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
   ```
 
@@ -33,7 +36,7 @@ uv can be installed with a standalone installer or a package manager (see full d
 
 Python version 3.13 is used as the example version, these instructions are applicable to any version.
 
-```
+```bash
 uv python list
 uv python install 3.13
 ```
@@ -42,19 +45,19 @@ If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes nece
 
 ## Virtual environment
 
-```
+```bash
 uv venv --python 3.13
 ```
 
 Activate your virtual environment before running any more uv commands
 
 - macOS and Linux
-  ```
+  ```bash
   source .venv/bin/activate
   ```
 
 - Windows
-  ```
+  ```bash
   .venv\Scripts\activate
   ```
 
@@ -62,13 +65,14 @@ Activate your virtual environment before running any more uv commands
 
 Create your `requirements.in` in the root of your project
 
-```
+```bash
 pandas
 torch
 ```
 
-Compile!
-```
+Compile the `requirements.txt` file
+
+```bash
 uv pip compile requirements.in --output-file requirements.txt
 ```
 
@@ -109,10 +113,19 @@ tzdata==2025.2
 ```
 
 Install your packages!
-```
+
+```bash
 uv pip sync requirements.txt
 ```
 
 You should be good to go! Just remember to activate the venv if you open up a new terminal.
 
-DO check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
+Do check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
+
+## Extra
+
+Use the `--upgrade` flag to upgrade compiled package versions in `requirements.txt` (or delete the file and run without the flag).
+
+```bash
+uv pip compile --upgrade requirements.in --output-file requirements.txt
+```
