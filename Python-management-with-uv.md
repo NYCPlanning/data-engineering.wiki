@@ -7,9 +7,7 @@ Our preferred solution for dealing with conflicting dependencies, adding new pac
 2. compiling them to a `requirements.txt` via `pip-tools` or `uv`
 3. creating a virtual environment and installing packages using `requirements.txt`
 
-## Using `uv`
-
-### Install
+## Install
 
 uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
 
@@ -28,7 +26,8 @@ uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/
   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
   ```
 
-### Manage python versions
+## Manage python versions
+
 > [!WARNING]
 > Without installing uv-managed python interpreters, uv will use any interpreters it can find on the machine to create virtual environments. This may cause issues, especially on Windows, and disrupts the isolated/self-contained approach of uv.
 
@@ -41,7 +40,7 @@ uv python install 3.13
 
 If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes necessary files.
 
-### Virtual environment
+## Virtual environment
 
 ```
 uv venv --python 3.13
@@ -59,7 +58,7 @@ Activate your virtual environment before running any more uv commands
   .venv\Scripts\activate
   ```
 
-### List and install packages
+## List and install packages
 
 Create your `requirements.in` in the root of your project
 
