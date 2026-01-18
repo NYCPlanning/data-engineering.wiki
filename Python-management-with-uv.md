@@ -45,11 +45,13 @@ If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes nece
 
 ## Virtual environment
 
+Create a virtual environment
+
 ```bash
 uv venv --python 3.13
 ```
 
-Activate your virtual environment before running any more uv commands
+Activate the virtual environment before running any more uv commands
 
 - macOS and Linux
   ```bash
@@ -116,6 +118,13 @@ Install your packages!
 
 ```bash
 uv pip sync requirements.txt
+```
+
+Confirm the active python environment and its packages
+
+```bash
+which python
+uv pip list
 ```
 
 You should be good to go! Just remember to activate the venv if you open up a new terminal.
