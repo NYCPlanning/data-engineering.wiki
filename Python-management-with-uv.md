@@ -120,18 +120,18 @@ Install your packages!
 uv pip sync requirements.txt
 ```
 
+You should be good to go! Just remember to activate the venv if you open up a new terminal.
+
+Do check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
+
+## Extra
+
 Confirm the active python environment and its packages
 
 ```bash
 which python
 uv pip list
 ```
-
-You should be good to go! Just remember to activate the venv if you open up a new terminal.
-
-Do check in your requirements.in and requirements.txt in git. Don't check in your virtual env! Make sure that the folder it's in is `.gitignore`d.
-
-## Extra
 
 Use the `--upgrade` flag to upgrade compiled package versions in `requirements.txt` (or delete the file and run without the flag).
 
