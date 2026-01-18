@@ -9,19 +9,19 @@ Our preferred solution for dealing with conflicting dependencies, adding new pac
 
 ## Install
 
-uv can be installed a couple ways - see full docs [here](https://docs.astral.sh/uv/getting-started/installation/))
+uv can be installed with a standalone installer or a package manager (see full docs [here](https://docs.astral.sh/uv/getting-started/installation/)):
 
-- unix
+- macOS and Linux
   ```
   curl -LsSf https://astral.sh/uv/install.sh | sh
   ```
 
-- Windows (new laptops)
+- Windows (new DCP laptops)
   ```
   winget install --id=astral-sh.uv  -e
   ```
 
-- Windows (old desktop PCs)
+- Windows (old DCP desktop PCs)
   ```
   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
   ```
@@ -48,7 +48,7 @@ uv venv --python 3.13
 
 Activate your virtual environment before running any more uv commands
 
-- unix
+- macOS and Linux
   ```
   source .venv/bin/activate
   ```
