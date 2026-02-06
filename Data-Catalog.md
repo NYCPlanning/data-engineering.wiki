@@ -5,7 +5,7 @@ Each data product has a wiki page under the sidebar section `Product Wikis` on t
 The release schedule for our data products is in the
 [DE Data Catalog excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/Shared%20Documents/Data%20Engineering/DE%20Data%20Catalog.xlsx?d=w044c6dbbc2e546fe962e062264e627be&csf=1&web=1&e=9x6fwQ&nav=MTJfQTFfezJFQjM3QzhCLUExRkItNEM4Ny1CNEEzLTNFMjE0REY4RUY1M30) in SharePoint.
 
-Details on all DCP Open Data products are in the [GIS Open Data excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/_layouts/15/Doc.aspx?sourcedoc=%7B6735537B-8D8E-437A-B5E5-3A6B54194B24%7D&file=Open_Data.xlsx&action=default&mobileredirect=true) in Sharepoint.
+Details on all DCP Open Data products are in the [GIS Open Data excel file](https://nyco365.sharepoint.com/:x:/r/sites/NYCPLANNING/itd/edm/_layouts/15/Doc.aspx?sourcedoc=%7B6735537B-8D8E-437A-B5E5-3A6B54194B24%7D&file=Open_Data.xlsx&action=default&mobileredirect=true) and the [GDE Standards for Publishing Open Data doc](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/DOCUMENTATION/GIS/GDE%20Standards%20for%20Publishing%20Open%20Data.docx?d=w28433f4833de40698119a34c59945a51&csf=1&web=1&e=4KN4Uc) in Sharepoint.
 
 Some docs still exist in the deprecated [docs repo](https://github.com/NYCPlanning/data-engineering-doc) ([actual docs site](https://nycplanning.github.io/data-engineering-doc/#/))
 
