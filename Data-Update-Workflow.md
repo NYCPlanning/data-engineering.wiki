@@ -1,4 +1,4 @@
-# Data Product Version Update Workflow
+# Workflow
 
 **Parent Issue Creation**: \
 The Data Engineering team (DE) creates a parent GitHub issue to track the entire version release lifecycle, from data loading to distribution.
