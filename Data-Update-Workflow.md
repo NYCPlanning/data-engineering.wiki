@@ -1,5 +1,3 @@
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
-
 # Data Product Version Update Workflow
 
 **Parent Issue Creation**: \
@@ -22,6 +20,8 @@ DE conducts QA on the build and addresses (if applicable):
 * The QAQC Streamlit page checks. Refer to the table blurbs for guidance.
 
 Once everything is addressed, DE promotes the build to the `draft` folder in S3, initiating the QAQC process by domain experts.
+
+<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
 
 
 ## QAQC workflow process with the GIS team
