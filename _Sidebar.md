@@ -1,5 +1,5 @@
 ### Getting started
-- [Intro](https://github.com/NYCPlanning/data-engineering/wiki/Intro)
+- [About Us](https://github.com/NYCPlanning/data-engineering/wiki/About-Us)
 - [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
 - [Developer Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Conventions)
 - [Project Management and Meetings](https://github.com/NYCPlanning/data-engineering/wiki/Project-Management-and-Meetings)
