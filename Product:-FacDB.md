@@ -1,8 +1,9 @@
 # Home
 
 # Facilities database (FacDB) 🏭 🏥 🏨 
-![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/NYCPlanning/db-facilities?label=version)
-![Build](https://github.com/NYCPlanning/db-facilities/workflows/Build/badge.svg)
+
+> [!WARNING]
+> This wiki is carried over from the deprecated github repo [NYCPlanning/db-facilities](https://github.com/) and may not reflect the latest technical details of how FacDB is built.
 
 ## I. Overview
 
