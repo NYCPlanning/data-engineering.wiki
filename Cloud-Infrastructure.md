@@ -4,7 +4,9 @@ Breaking our cloud resources into various categories, this is an inventory of ou
 
 ## Applications
 
-We use Azure for internal applications. They are only accessible from within CityNet.
+- QA App [getting Digital Ocean URL]
+
+We use Digital Ocean for internal applications and plan to use Azure. They are only accessible from within CityNet.
 - [QA App](https://de-qa-server.lemonocean-952d31da.eastus2.azurecontainerapps.io/) to QA drafts of data update
 - [Notebook Server](https://de-notebook-server.blackground-01958ae0.eastus2.azurecontainerapps.io/) to use `marimo` notebooks and apps
 
