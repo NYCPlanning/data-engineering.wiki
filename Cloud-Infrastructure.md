@@ -4,9 +4,12 @@ Breaking our cloud resources into various categories, this is an inventory of ou
 
 ## Applications
 
-We use Digital Ocean for internal applications and plan to use Azure. They are only accessible from within CityNet.
+We use Digital Ocean to host our [DE Tools](https://de-qaqc.nycplanningdigital.com): a collection of applications to build, QA, and explore our team's data. We plan to host it on Azure. 
 - [QA App](https://de-qaqc.nycplanningdigital.com) to QA drafts of data update
+- [in-progress] Dagster Server to orchestrate data pipelines
 - [in-progress] Notebook Server to use `marimo` notebooks and apps
+
+DE Tools is password-protected and only accessible from specific IP addresses within CityNet (e.g. DCP's network).
 
 ## Storage
 
