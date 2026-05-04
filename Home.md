@@ -1,11 +1,8 @@
-### Getting Started
+### Team & Planning
 - [About Us](https://github.com/NYCPlanning/data-engineering/wiki/About-Us)
+- [Project Management and Meetings](https://github.com/NYCPlanning/data-engineering/wiki/Project-Management-and-Meetings)
 - [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
 - [Developer Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Conventions)
-
-### Team & Planning
-- [Project Management and Meetings](https://github.com/NYCPlanning/data-engineering/wiki/Project-Management-and-Meetings)
-- [Roadmap](https://github.com/NYCPlanning/data-engineering/wiki/Roadmap)
 
 ### Infrastructure
 - [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)

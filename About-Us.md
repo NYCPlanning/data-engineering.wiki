@@ -16,6 +16,16 @@ We want to minimize the time and effort spent on data updates, empower people to
 
 We plan to simplify, modernize, and expand DCP’s data operations and analytics.
 
+We want data engineering infrastructure that:
+- reduces time spent building and maintaining data pipelines
+- reduces time spent performing updates and QA of datasets
+- standardizes the approaches and code used to build datasets
+
+The data platform we're working toward will:
+- extract and store unstructured source data
+- load source data to a persistent build database
+- transform data in the build database to build data products
+
 ### Principles
 
 To describe how we work and what we make, these are some of the most important principles to our team.
