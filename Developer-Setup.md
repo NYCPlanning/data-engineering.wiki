@@ -86,51 +86,65 @@ There are (at least) 2 ways to spin up the container:
     * if you go this route, you can run VS Code outside of the container or within. Both have advantages - inside the container, you can see performance issues. However, outside the container, you need just a little more decoration around running commands inside the container.
     * Running `docker exec -ti de bash` open a terminal prompt in it.
 
-## Option 2 - manual setup.
-Outside of a dev container, we use tools like homebrew and python virtual environments. There are many ways to do this we typically use `venv` or `pyenv` (pyenv [repo](https://github.com/pyenv/pyenv), [usage](https://github.com/pyenv/pyenv?tab=readme-ov-file#usage), [tutorial](https://realpython.com/intro-to-pyenv/)). If you're familiar with conda, conda would probably work fine as well, most of us just don't use conda.
+## Option 2 - manual setup
 
-### Mac
+Outside of a dev container, we use [uv](https://docs.astral.sh/uv/) for Python version and package management.
 
-With homebrew, install
-- `gdal` - the same version as in `admin/run_environment/requirements.txt` if possible. if not, edit the `gdal` version in that file to align with the version returned from running `gdalinfo --version`
-- postgres (latest version)
+### Install uv
 
-To install our python packages, you will need a virtualenv of your choice set up and activated.
-- `python3 -m venv`
-- `source venv/bin/activate`
+- macOS and Linux
+  ```bash
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  ```
+- Windows (new DCP laptops)
+  ```bash
+  winget install --id=astral-sh.uv  -e
+  ```
+- Windows (old DCP desktop PCs)
+  ```bash
+  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  ```
 
-To install this repo's python packages and the `dcpy` package:
+> [!NOTE]
+> If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes necessary files.
+
+### Manage Python versions
+
+> [!WARNING]
+> Without installing uv-managed Python interpreters, uv will use any interpreters it finds on the machine. This may cause issues, especially on Windows.
 
 ```bash
-python3 -m pip install --requirement ./admin/run_environment/requirements.txt
-python3 -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
+uv python list
+uv python install 3.13
 ```
 
-### Windows
+### Install system dependencies
 
+#### Mac
 
-Create and activate a Python 3.13 environment  
-- `conda create -n myenv python=3.13`  
-- `conda activate myenv`
+With homebrew, install:
+- `gdal` - the same version as in `admin/run_environment/requirements.txt` if possible. If not, edit the `gdal` version in that file to align with the version returned from running `gdalinfo --version`
+- postgres (latest version)
 
+#### Windows
 
-With **Conda** (Miniconda/Anaconda) in a **Git Bash** terminal, install  
-- `gdal libgdal libgdal-pg` from the *conda-forge* channel, run the following to ensure PostGIS support:
-```bash 
+With **Conda** (Miniconda/Anaconda) in a **Git Bash** terminal, install `gdal` from the conda-forge channel to ensure PostGIS support:
+
+```bash
 conda install -c conda-forge gdal libgdal libgdal-pg
 ```
-- PostgreSQL (latest Windows installer)
 
+Install [PostgreSQL](https://www.postgresql.org/download/windows/) using the latest Windows installer.
 
-*(Optional but handy)* — expose the PostgreSQL CLI tools to your shell  
+*(Optional)* — expose the PostgreSQL CLI tools to your shell:
 
 ```bash
 echo 'export PATH="$PATH:/c/Program Files/PostgreSQL/17/bin"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
+Fix psql encoding (UTF-8) — the Windows psql client defaults to WIN1252, but our dumps are UTF-8:
 
-Fix psql encoding (UTF-8) - The Windows psql client defaults to WIN1252, but our dumps are UTF-8. Add one of the following:
 ```bash
 # Option 1 — shell-level (add to ~/.bashrc or ~/.bash_profile)
 export PGCLIENTENCODING=UTF8
@@ -141,10 +155,169 @@ export PGCLIENTENCODING=UTF8
 SET client_encoding = 'UTF8';
 ```
 
+### Set up a virtual environment
 
-To install this repo’s Python packages and the dcpy package:
+- macOS and Linux
+  ```bash
+  uv venv --python 3.13
+  source .venv/bin/activate
+  ```
+- Windows
+  ```bash
+  uv venv --python 3.13
+  .venv\Scripts\activate
+  ```
+
+### Install this repo's packages
+
 ```bash
-python -m pip install --upgrade pip
 python -m pip install --requirement ./admin/run_environment/requirements.txt
 python -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
 ```
+
+### Managing packages with uv
+
+When adding or updating packages in a project, our preferred workflow is:
+1. List required packages in a `requirements.in`
+2. Compile them to a pinned `requirements.txt` via uv
+3. Install from `requirements.txt`
+
+```bash
+# Compile
+uv pip compile requirements.in --output-file requirements.txt
+
+# Install
+uv pip sync requirements.txt
+```
+
+Use the `--upgrade` flag to update pinned versions:
+
+```bash
+uv pip compile --upgrade requirements.in --output-file requirements.txt
+```
+
+Confirm the active environment and its packages:
+
+```bash
+which python
+uv pip list
+```
+
+Do check in `requirements.in` and `requirements.txt`. Don't check in your virtual environment — make sure the folder is in `.gitignore`.## Option 2 - manual setup
+
+Outside of a dev container, we use [uv](https://docs.astral.sh/uv/) for Python version and package management.
+
+### Install uv
+
+- macOS and Linux
+  ```bash
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  ```
+- Windows (new DCP laptops)
+  ```bash
+  winget install --id=astral-sh.uv  -e
+  ```
+- Windows (old DCP desktop PCs)
+  ```bash
+  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  ```
+
+> [!NOTE]
+> If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes necessary files.
+
+### Manage Python versions
+
+> [!WARNING]
+> Without installing uv-managed Python interpreters, uv will use any interpreters it finds on the machine. This may cause issues, especially on Windows.
+
+```bash
+uv python list
+uv python install 3.13
+```
+
+### Install system dependencies
+
+#### Mac
+
+With homebrew, install:
+- `gdal` - the same version as in `admin/run_environment/requirements.txt` if possible. If not, edit the `gdal` version in that file to align with the version returned from running `gdalinfo --version`
+- postgres (latest version)
+
+#### Windows
+
+With **Conda** (Miniconda/Anaconda) in a **Git Bash** terminal, install `gdal` from the conda-forge channel to ensure PostGIS support:
+
+```bash
+conda install -c conda-forge gdal libgdal libgdal-pg
+```
+
+Install [PostgreSQL](https://www.postgresql.org/download/windows/) using the latest Windows installer.
+
+*(Optional)* — expose the PostgreSQL CLI tools to your shell:
+
+```bash
+echo 'export PATH="$PATH:/c/Program Files/PostgreSQL/17/bin"' >> ~/.bashrc
+source ~/.bashrc
+```
+
+Fix psql encoding (UTF-8) — the Windows psql client defaults to WIN1252, but our dumps are UTF-8:
+
+```bash
+# Option 1 — shell-level (add to ~/.bashrc or ~/.bash_profile)
+export PGCLIENTENCODING=UTF8
+```
+
+```bash
+-- Option 2 — psql-level (add to ~/.psqlrc)
+SET client_encoding = 'UTF8';
+```
+
+### Set up a virtual environment
+
+- macOS and Linux
+  ```bash
+  uv venv --python 3.13
+  source .venv/bin/activate
+  ```
+- Windows
+  ```bash
+  uv venv --python 3.13
+  .venv\Scripts\activate
+  ```
+
+### Install this repo's packages
+
+```bash
+python -m pip install --requirement ./admin/run_environment/requirements.txt
+python -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
+```
+
+### Managing packages with uv
+
+When adding or updating packages in a project, our preferred workflow is:
+1. List required packages in a `requirements.in`
+2. Compile them to a pinned `requirements.txt` via uv
+3. Install from `requirements.txt`
+
+```bash
+# Compile
+uv pip compile requirements.in --output-file requirements.txt
+
+# Install
+uv pip sync requirements.txt
+```
+
+Use the `--upgrade` flag to update pinned versions:
+
+```bash
+uv pip compile --upgrade requirements.in --output-file requirements.txt
+```
+
+Confirm the active environment and its packages:
+
+```bash
+which python
+uv pip list
+```
+
+Do check in `requirements.in` and `requirements.txt`. Don't check in your virtual environment — make sure the folder is in `.gitignore`.
