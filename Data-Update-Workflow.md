@@ -1,45 +1,33 @@
-# Workflow
+# Data Product Update Workflow
 
-**Parent Issue Creation**: \
-The Data Engineering team (DE) creates a parent GitHub issue to track the entire version release lifecycle, from data loading to distribution.
+Describes the lifecycle of a data product release from source data update through public distribution.
 
-**Source Data Update and Build**: \
-DE updates the source data as needed and runs a build. The build is archived in the `build` folder.
+<a href="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png">
+  <img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width="1000">
+</a>
 
-**Initial QA and Draft Promotion**: 
+## Stages
 
-DE conducts QA on the build and addresses (if applicable):
+### 1. Ingest & Build
+Create a parent GitHub issue to track the release. Update source data as needed, then run a build. The build output is archived in the `build` folder in S3.
 
-* All Github sub-issues under the parent issue, including:
+### 2. Internal QA → Draft
+DE reviews the build and addresses:
+- All open GitHub sub-issues under the parent issue (including those filed by GIS or domain stakeholders)
+- Any failed automated QA checks (refer to data check descriptions for context)
+- QAQC Streamlit page checks
 
-  * Issues created by other teams (e.g., GIS, domain stakeholders) under the parent issue.
-  * Issues communicated by email (DE will create a GitHub issue if notified this way).
+Once resolved, promote the build to the `draft` folder in S3. This initiates QAQC by domain experts.
 
-* Any failed QA checks during the build — refer to the data check descriptions for context.
+### 3. GIS Team Review (for applicable products)
+1. Add a yellow "GIS" tag to the parent issue and create a child issue for GIS QAQC, named `<Product> <Version> QA - Draft <N>` (e.g. "FacDB 24v2 QA - Draft 1"), assigned to all GIS team members.
+2. GIS conducts review and records results in the child issue, then closes it regardless of outcome.
+3. If the draft passes: promote to `publish` folder. If it fails: rebuild and repeat from step 1 with a new child issue.
 
-* The QAQC Streamlit page checks. Refer to the table blurbs for guidance.
+### 4. Publish
+Promote the approved draft to the `publish` folder in S3 for distribution.
 
-Once everything is addressed, DE promotes the build to the `draft` folder in S3, initiating the QAQC process by domain experts.
+## Notes
 
-<a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/workflow_product_build.drawio.png" width='1000'>
-
-
-## QAQC workflow process with the GIS team
-
-GIS team [Open Data Update document](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/DOCUMENTATION/GIS/Open%20Data%20Update%20Cycle%20Instructions.docx?d=wfe79c434743f4847b56bd1603963c243&csf=1&web=1&e=H5jPsj)
-
-For data products reviewed by the GIS team, follow this workflow:
-
-1. **Draft Ready for Review**: \
-    Once the draft is ready, DE adds a yellow "GIS" tag to the parent GitHub issue and creates a child GitHub issue for GIS QAQC. This issue is assigned to all GIS team members, named in the format: `<Product Name> <Release Version> QA - Draft <Number>` (e.g., "FacDB 24v2 QA - Draft 1").
-
-2. **GIS Team Review**: \
-    The GIS team conducts the QA review, recording the results in the child issue. They close the issue after completing the review, regardless of the outcome.
-
-3. **Draft Promotion or Rebuild**:
-    * If the draft passes QA, DE promotes it to the `publish` folder.
-    * If it fails, DE addresses the issues, creates a new build, and repeats the process, starting from step 1 with a new child issue for GIS QAQC.
-
-**⚠️ Note on PLUTO Minor**:
-
-The DE team doesn't create parent Github issues for PLUTO Minor to track the lifecycle. Instead, the GIS team builds PLUTO minor and promotes it to the `drafts` folder as a part of the [Zoning Tax lots - 📁 DataLoading](https://github.com/NYCPlanning/data-engineering/actions/workflows/zoningtaxlots_dataloading.yml) action. This action will automatically create an issue for PLUTO Minor QA which the GIS team can find under the "Issues" tab and mark it with the `GIS` tag. 
+- **PLUTO Minor** is an exception: GIS builds PLUTO Minor and promotes it to `drafts` directly via the [Zoning Tax lots DataLoading](https://github.com/NYCPlanning/data-engineering/actions/workflows/zoningtaxlots_dataloading.yml) action. A QA issue is created automatically.
+- GIS team reference: [Open Data Update Cycle Instructions](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/DOCUMENTATION/GIS/Open%20Data%20Update%20Cycle%20Instructions.docx?d=wfe79c434743f4847b56bd1603963c243&csf=1&web=1&e=H5jPsj) (SharePoint)
