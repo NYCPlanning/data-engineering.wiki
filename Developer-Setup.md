@@ -175,6 +175,13 @@ python -m pip install --requirement ./admin/run_environment/requirements.txt
 python -m pip install --editable . --constraint ./admin/run_environment/constraints.txt
 ```
 
+> [!NOTE]
+> If you set up the venv via `uv sync` (e.g. in a git worktree) rather than `uv venv` + activate, use `uv pip install` instead — the synced venv has no `pip` module:
+> ```bash
+> uv pip install --requirement ./admin/run_environment/requirements.txt
+> uv pip install --editable . --constraint ./admin/run_environment/constraints.txt
+> ```
+
 ### Managing packages with uv
 
 When adding or updating packages in a project, our preferred workflow is:
