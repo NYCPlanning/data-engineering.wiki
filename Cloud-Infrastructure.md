@@ -9,7 +9,8 @@ We use Digital Ocean to host our [DE Tools](https://de-qaqc.nycplanningdigital.c
 - [in-progress] Dagster Server to orchestrate data pipelines
 - [in-progress] Notebook Server to use `marimo` notebooks and apps
 
-DE Tools is password-protected and only accessible from specific IP addresses within CityNet (e.g. DCP's network).
+> [!IMPORTANT]
+> DE Tools is password-protected and only accessible from specific IP addresses within CityNet (e.g. DCP's network). Contact Data Engineering for login details.
 
 ## Storage
 
