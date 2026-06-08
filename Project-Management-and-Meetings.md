@@ -22,7 +22,7 @@ We use these to align plans across the division: [GDE Roadmap](https://nyco365.s
 Our periodic meetings are:
 - standup on Monday/Wednesday/Friday
 - biweekly sprint planning and retro
-  - on the first and last days a sprint
+  - the first and last days a sprint
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Sprint%20plannings.docx?d=wbb6b79c4814f49be878d058f6f954138&csf=1&web=1&e=psR8TW)
 - biweekly roadmapping
   - the first Wednesday of a sprint
