@@ -24,8 +24,8 @@ Our periodic meetings are:
 - biweekly sprint planning and retro
   - the first and last days a sprint
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Sprint%20plannings.docx?d=wbb6b79c4814f49be878d058f6f954138&csf=1&web=1&e=psR8TW)
-- biweekly roadmapping
-  - the first Wednesday of a sprint
+- monthly roadmapping
+  - the first Wednesday of a month
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Roadmap%20meetings.docx?d=wadc92334813f474fb7a6ef9817008612&csf=1&web=1&e=vwIIsr)
 - quarterly retro & planning
   - during the last sprint of a quarter
