@@ -35,6 +35,8 @@ We do have a single cloud vm, a DO "Droplet". This hosts a streamlit app which w
 
 `edm-distributions` has been scrapped in favor of handling packaging/distribution in `edm-publishing`
 
+The diagram below is the data flow for our data updates.
+
 <a href=https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png><img src="https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/data_platform.drawio.png" width='1000'>
 
 The diagram below is our current architecture using Digital Ocean.
