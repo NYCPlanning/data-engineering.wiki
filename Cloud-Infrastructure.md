@@ -17,6 +17,8 @@ We use Digital Ocean to host our [DE Tools](https://de-qaqc.nycplanningdigital.c
 We use [DO Spaces](https://try.digitalocean.com/cloud-storage/?utm_campaign=amer_brand_kw_en_cpc&utm_adgroup=digitalocean_spaces_exact&_keyword=digital%20ocean%20spaces&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gad_source=1&gclid=EAIaIQobChMI-Jfu4_TOhgMVc2hHAR0L8gaWEAAYASAAEgID8fD_BwE) for cloud object/file storage. This is effectively AWS S3 (it even uses the same API and is likely just S3 under the hood). We have two main buckets here
 - [`edm-recipes`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90recipes) is our "data lake" and long term store for data. All source data we ingest is stored and versioned here, and never deleted. Once product builds are complete, they are archived here as well. The recipes bucket supplies (almost) all source data for product builds, and we have a python api for things like pulling a dataset, finding available versions of a dataset, etc
 - [`edm-publishing`](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90publishing) is where we dump outputs of product builds, make them available for other teams, and eventually package and distribute from. It's a bit of a long term store as well, with our historical build outputs for all versions of each data product we produce. The difference being here has the whole data product "package" - outputs in various formats, multiple datasets per product, etc - while any archived dataset in recipes is much more regular and tabular, intended to be treated closer to a database than `publishing` which is more focused on, well, publishing.
+- `edm-inbox` is a bucket that we dump raw data into. We're phasing this out
+- `edm-distributions` has been scrapped in favor of handling packaging/distribution in `edm-publishing`
 
 ## Database
 A database obviously has both storage and compute resources, but is a bit of its own entity and we use it much differently than our other storage, hence it having its own section.
@@ -30,10 +32,6 @@ As far as our builds go, we don't actually have managed computing resources. We 
 We do have a single cloud vm, a DO "Droplet". This hosts a streamlit app which we use to QA the outputs of our builds. 
 
 ## Diagram
-
-`edm-inbox` is a bucket that we dump raw data into. We're phasing this out
-
-`edm-distributions` has been scrapped in favor of handling packaging/distribution in `edm-publishing`
 
 The diagram below is the data flow for our data updates.
 
