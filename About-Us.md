@@ -4,13 +4,26 @@ The [Department of City Planning](https://www.nyc.gov/site/planning/about/depart
 
 ## DCP Data Engineering
 
-Data Engineering (DE) is a team within DCP’s Geographic Data and Engineering (GDE) group. We design, produce, and publish data using open-source technology and cloud infrastructure.
+Data Engineering (DE) is a team within DCP’s Geographic Data and Engineering (GDE) group.
 
-### Vision
+We design, produce, and publish data using open-source technology and cloud infrastructure to [inform decisions](https://www.nyc.gov/content/planning/pages/about-us/about) and public policy, both within and beyond the agency.
 
-People need good data to plan for the future of New York City. As the Data Engineering team at the Department of City Planning, we create and publish data to inform decisions and public policy, both within and beyond the agency.
+We focus on two core operations:
+1. create data files for the public
+2. facilitate data usage within DCP
 
-We think that we spend more time than we should on routine data operations, that people would like their data work to be modernized and more centralized, and that high-impact planning work is hindered by the current state of data complexity, usability, and access.
+## Our team's vision
+
+People need good information to plan for the future of New York City. Some of that information can only by collected and published by the City and is often a core part of city operations, policy, and planning. We have a responsibility to serve the public good by producing data that is high-quality, singular, and useful.
+
+### Present
+
+We think that:
+- we spend more time than we should on routine data operations
+- people would like their data work to be modernized and more centralized
+- high-impact planning work is hindered by the current state of data complexity, usability, and access
+
+### Future
 
 We want to minimize the time and effort spent on data updates, empower people to do advanced data analytics, and facilitate agency and citywide initiatives.
 
@@ -25,6 +38,7 @@ The data platform we're working toward will:
 - extract and store unstructured source data
 - load source data to a persistent build database
 - transform data in the build database to build data products
+- populate a data warehouse for agency analytics
 
 ### Principles
 
