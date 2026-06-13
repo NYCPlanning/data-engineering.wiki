@@ -1,16 +1,3 @@
-## Common Workflows
-### adding a python package to dcpy
-If you need to add a single package for use in dcpy, use the following steps
-
-0. be up-to-date with main. If you have a long-running pr with merge conflicts in requirement files, it's going to be far easier to take latest main, add new packages, and recompile.
-1. add additional packages needed to admin/run_environment/requirements.in
-2. run `admin/ops/python_compile_requirements.sh --no-upgrade`
-3. add packages to dcpy's explicit requirements in pyproject.toml
-
-There's a chance this doesn't work - the `--no-upgrade` flag is attempting to resolve the new package and its requirements with the existing pinned packages and versions in `admin/run_environment/requirements.txt`, and there's a chance there's conflicts. In this case, I would just run `admin/ops/python_compile_requirements.sh` without the flag. It'll potentially upgrade a bunch of unrelated python packages, which could always result in unexpected behavior, but generally it's fine. You could also try pinning certain packages selectively in requirements.in (for running the compile script -> unpin afterwards), but that might be more hassle than just dealing with the upgraded packages.
-
-No other action is needed as far as CI goes. PR tests will build your new image and run tests in it. As far as your local setup, either update your venv with the newly generated `admin/run_environments/requirements.txt` or once CI tests have run, build your dev container using the "dev" image generated (`nycplanning/dev:dev-{your branch name}`) as part of tests. See [Dev images](https://github.com/NYCPlanning/data-engineering/wiki/Environment-Management#dev-images-not-dev-containers) below for more info on these.
-
 ## Python packages - what is defined/required where
 [stub]
 
