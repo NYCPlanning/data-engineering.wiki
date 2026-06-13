@@ -19,7 +19,7 @@ This folder contains bash utilities that are used across product builds. We're i
 
 ## dcpy
 
-`dcpy` is our internal python package. Python is increasingly our language of choice for various parts of our product lifecycle, and `dcpy` contains numerous submodules for things like utilities, connectors to third parties, and our orchestrating `lifecycle` code. For more info, see [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
+`dcpy` is our internal python package. Python is increasingly our language of choice for various parts of our product lifecycle, and `dcpy` contains numerous submodules for things like utilities, connectors to third parties, and our orchestrating `lifecycle` code.
 
 ## docs
 

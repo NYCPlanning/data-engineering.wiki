@@ -2,7 +2,6 @@
 - [About Us](https://github.com/NYCPlanning/data-engineering/wiki/About-Us)
 - [Project Management and Meetings](https://github.com/NYCPlanning/data-engineering/wiki/Project-Management-and-Meetings)
 - [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
-- [Developer Conventions](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Conventions)
 
 ### Infrastructure
 - [Cloud Infrastructure](https://github.com/NYCPlanning/data-engineering/wiki/Cloud-Infrastructure)
@@ -11,7 +10,6 @@
   - [`edm-data` database](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90data)
 - [Repository Structure](https://github.com/NYCPlanning/data-engineering/wiki/Repository-Structure)
 - [Environment Management](https://github.com/NYCPlanning/data-engineering/wiki/Environment-Management)
-- [dcpy](https://github.com/NYCPlanning/data-engineering/wiki/dcpy)
 
 ### Data Products
 - [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
