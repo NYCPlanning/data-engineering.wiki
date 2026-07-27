@@ -1,6 +1,6 @@
 ### Team & Planning
 - [About Us](https://github.com/NYCPlanning/data-engineering/wiki/About-Us)
-- [Project Management and Meetings](https://github.com/NYCPlanning/data-engineering/wiki/Project-Management-and-Meetings)
+- [Planning and Tracking Work](https://github.com/NYCPlanning/data-engineering/wiki/Planning-and-Tracking-Work)
 - [Developer Setup](https://github.com/NYCPlanning/data-engineering/wiki/Developer-Setup)
 
 ### Infrastructure
