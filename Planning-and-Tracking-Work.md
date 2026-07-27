@@ -31,7 +31,7 @@ Our periodic meetings are:
 
 ## How we use issues
 
-These conventions primarily apply to issues in the Data Engineering project.
+These conventions apply to issues in the Data Engineering project.
 
 ### Project issues
 
