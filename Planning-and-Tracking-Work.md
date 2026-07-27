@@ -67,6 +67,8 @@ There shouldn't be any `New` or `Backlog` issues in the current sprint.
 
 Issues opened by scheduled actions are typed and labeled like any other issue (e.g. `Bug` for a `Scheduled Action Failure`, `Task` for a QA draft).
 
+QA draft issues are sub-issues of their product build issue. A new draft supersedes the previous one and any that are still open when the build is distributed should be closed.
+
 Repeat failures of the same action are deduplicated: keep the latest open issue, note the first-seen date, and close the rest as duplicates.
 
 ### Retiring issues
