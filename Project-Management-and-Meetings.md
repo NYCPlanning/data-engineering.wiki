@@ -5,9 +5,61 @@ To plan and track our work we use:
 - Data Updates [github project](https://github.com/orgs/NYCPlanning/projects/37/views/6)
 - Data Engineering channel in Microsoft Teams
 
-When we plan to work on something that will require multiple issues, we use a project issue as a home base for discussions and tracking of those smaller tasks.
-
 To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
+
+## Data Engineering github project usage
+
+### Project issues
+
+Issues with the type `Project` capture a set of work that will take more than two sprints to complete. They should have sub-issues breaking down the work involved.
+
+Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicated when it was completed.
+
+Their Priority is relative to all other open Projects.
+
+### Issues
+
+Non-project issues capture work that will take a sprint or two. They may have sub-issues to help break down the work involved.
+
+Their Sprint indicates when they'll be worked on.
+
+Their Priority is relative to the other issues in the same sprint.
+
+Closing a parent issue requires resolving its open sub-issues first.
+
+### Triage
+
+An issue is triaged if it has a type, status, priority, and any relevant labels.
+
+Untriaged issues have a `New` status. An issue still in `New` after 30 days should either be triaged or closed.
+
+### Sprints
+
+Issues in the current sprint are planned to be completed in this sprint.
+
+There shouldn't be any `New` or `Backlog` issues in the current sprint.
+
+### Automated issues
+
+Issues opened by scheduled actions are typed and labeled like any other issue (e.g. `Bug` for a `Scheduled Action Failure`, `Task` for a QA draft).
+
+Repeat failures of the same action are deduplicated: keep the latest open issue, note the first-seen date, and close the rest as duplicates.
+
+## Retiring issues
+
+An issue with no activity for 12 months that isn't a Project or a sub-issue of one should be closed as "not planned".
+
+## Goals
+
+(draft idea, not using yet)
+
+Some Project issues declare a SMART goal rather than hold a container of work. A goal Project:
+
+- states its outcome and its deadline in the title
+- enumerates its full scope as sub-issues, so that sub-issue progress is the measured goal progress
+- names what's in scope rather than counting it ("convert the PLUTO, DevDB, and FacDB builds to dbt", not "convert 5 builds to dbt")
+
+Project issues whose scope can't be enumerated up front stay containers of work.
 
 ## Documents
 
