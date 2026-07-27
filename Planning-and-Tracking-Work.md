@@ -1,4 +1,4 @@
-## Planning and tracking work
+## Where we track work
 
 To plan and track our work we use:
 - Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
@@ -29,13 +29,15 @@ Our periodic meetings are:
   - during the last sprint of a quarter
   - [meeting notes](https://nyco365.sharepoint.com/:w:/r/sites/NYCPLANNING/itd/edm/Shared%20Documents/PROJECTS/DATA%20ENGINEERING/Project%20planning/DE%20Quarterly%20plannings.docx?d=w6f207d5bf45a435a8d7d1fa19d9cfa57&csf=1&web=1&e=0Frzzm)
 
-## Data Engineering github project usage
+## How we use issues
+
+These conventions primarily apply to issues in the Data Engineering project.
 
 ### Project issues
 
 Issues with the type `Project` capture a set of work that will take more than two sprints to complete. They should have sub-issues breaking down the work involved.
 
-Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicated when it was completed.
+Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicate when it was completed.
 
 Their Priority is relative to all other open Projects.
 
@@ -67,11 +69,11 @@ Issues opened by scheduled actions are typed and labeled like any other issue (e
 
 Repeat failures of the same action are deduplicated: keep the latest open issue, note the first-seen date, and close the rest as duplicates.
 
-## Retiring issues
+### Retiring issues
 
 An issue with no activity for 12 months that isn't a Project or a sub-issue of one should be closed as "not planned".
 
-## Goals
+### Goals
 
 (draft idea, not using yet)
 
