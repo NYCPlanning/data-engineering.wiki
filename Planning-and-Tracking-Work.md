@@ -33,16 +33,6 @@ Our periodic meetings are:
 
 These conventions apply to issues in the Data Engineering project.
 
-### Project issues
-
-Issues with the type `Project` capture a goal or collection of work that will take more than two sprints to complete.
-
-They should have sub-issues to enumerate their full scope so that sub-issue progress is the measured goal progress.
-
-Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicate the target/actual completion date.
-
-Their Priority is relative to all other open Projects.
-
 ### Issues
 
 Non-project issues capture work that will take a sprint or two. They may have sub-issues to help break down the work involved.
@@ -52,6 +42,16 @@ Their Sprint indicates when they'll be worked on.
 Their Priority is relative to the other issues in the same sprint.
 
 Closing a parent issue requires resolving its open sub-issues first.
+
+### Project issues
+
+Issues with the type `Project` capture a goal or collection of work that will take more than two sprints to complete.
+
+They should have sub-issues to enumerate their full scope so that sub-issue progress is the measured goal progress.
+
+Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicate the target/actual completion date.
+
+Their Priority is relative to all other open Projects.
 
 ### Triage
 
