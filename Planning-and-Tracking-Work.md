@@ -35,9 +35,11 @@ These conventions apply to issues in the Data Engineering project.
 
 ### Project issues
 
-Issues with the type `Project` capture a set of work that will take more than two sprints to complete. They should have sub-issues breaking down the work involved.
+Issues with the type `Project` capture a goal or collection of work that will take more than two sprints to complete.
 
-Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicate when it was completed.
+They should have sub-issues to enumerate their full scope so that sub-issue progress is the measured goal progress.
+
+Their Quarter indicates when they'll be worked on. A sprint may be assigned to indicate the target/actual completion date.
 
 Their Priority is relative to all other open Projects.
 
@@ -74,15 +76,3 @@ Repeat failures of the same action are deduplicated: keep the latest open issue,
 ### Retiring issues
 
 An issue with no activity for 12 months that isn't a Project or a sub-issue of one should be closed as "not planned".
-
-### Goals
-
-(draft idea, not using yet)
-
-Some Project issues declare a SMART goal rather than hold a container of work. A goal Project:
-
-- states its outcome and its deadline in the title
-- enumerates its full scope as sub-issues, so that sub-issue progress is the measured goal progress
-- names what's in scope rather than counting it ("convert the PLUTO, DevDB, and FacDB builds to dbt", not "convert 5 builds to dbt")
-
-Project issues whose scope can't be enumerated up front stay containers of work.
