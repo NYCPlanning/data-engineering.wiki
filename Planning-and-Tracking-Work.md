@@ -1,8 +1,8 @@
 ## Where we track work
 
 To plan and track our work we use:
-- Data Engineering [github project](https://github.com/orgs/NYCPlanning/projects/27)
-- Data Updates [github project](https://github.com/orgs/NYCPlanning/projects/37/views/6)
+- [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27)
+- [Data Updates github project](https://github.com/orgs/NYCPlanning/projects/37/views/6)
 - Data Engineering channel in Microsoft Teams
 
 To coordinate cross-team work we use our github project, the [`edm-overview`](https://github.com/NYCPlanning/edm-overview/) repo, and any other repos other teams may be working in.
@@ -31,7 +31,7 @@ Our periodic meetings are:
 
 ## How we use issues
 
-These conventions apply to issues in the Data Engineering project.
+These conventions apply to issues in the [Data Engineering github project](https://github.com/orgs/NYCPlanning/projects/27).
 
 ### Issues
 
