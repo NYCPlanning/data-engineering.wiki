@@ -39,9 +39,9 @@ Non-project issues capture work that will take a sprint or two. They may have su
 
 Their Sprint indicates when they'll be worked on.
 
-Their Priority is relative to the other issues in the same sprint, relative to the rest of the Backlog if no sprint is assigned, or inherited from a parent issue. All data update issues are High priority.
+Their Priority is relative to the other issues in the same sprint. If no sprint is assigned, it's inherited from their parent issue, or relative to the rest of the Backlog if there's no parent.
 
-Closing a parent issue requires resolving its open sub-issues first.
+All data update issues are High priority.
 
 ### Project issues
 
