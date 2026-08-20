@@ -46,14 +46,11 @@ We store secrets, credentials, etc in 1password. Talk to a teammate to get set u
 
 ### Recommended
 - [Homebrew](https://brew.sh/) if on mac
+- [uv](https://docs.astral.sh/uv/) for Python version and package management
 - [IPython](https://ipython.org/install.html)
   - If running notebooks in VSCode, extensions can take care of install/setup
 - [Postgres](https://www.postgresql.org/download/) or [Postgres.app](https://postgresapp.com/downloads.html)
 - [QGIS](https://qgis.org/en/site/)
-
-## Tools that are less used or being phased out
-- R
-- Poetry (Python package manager)
 
 ## Docker
 The simplest way to develop and run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
