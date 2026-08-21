@@ -1,6 +1,7 @@
 Welcome to Data Engineering at DCP! This guide is intended to help you get you set up to contribute to our codebase.
 
 # Code
+
 This repository is our primary location for code, issues, and automated workflows.
 1. If you don't already have a Github account, create one, and have a team member add you to the NYCPlanning organization. You can either use a personal account to link to the organization or make one for DCP purposes (some of us on the team do each).
 2. [Generate SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and add your key to Github account.
@@ -51,6 +52,7 @@ We store secrets, credentials, etc in 1password. Talk to a teammate to get set u
   - If running notebooks in VSCode, extensions can take care of install/setup
 - [Postgres](https://www.postgresql.org/download/) or [Postgres.app](https://postgresapp.com/downloads.html)
 - [QGIS](https://qgis.org/en/site/)
+- [GeoLibre](https://geolibre.app/)
 
 ## Docker
 The simplest way to develop and run pipelines locally is using a [dev container](https://code.visualstudio.com/docs/devcontainers/containers). This is a dockerized environment that VSCode can connect to. While it's an effective way to simply set up a complete, production-ready environment (and ensure that code runs the same locally as it does on the cloud), it's also often less performant than running locally outside of a container. For now though, it's certainly still the best place to start (and generally we try to avoid running computationally expensive jobs on our own machines anyways).
