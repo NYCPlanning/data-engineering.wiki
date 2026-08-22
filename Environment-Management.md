@@ -1,8 +1,80 @@
+## Local python environments
+
+We use [uv](https://docs.astral.sh/uv/) for Python version, virtual environment, and package management.
+
+### Install uv
+
+- macOS and Linux
+  ```bash
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  ```
+- Windows (new DCP laptops)
+  ```bash
+  winget install --id=astral-sh.uv  -e
+  ```
+- Windows (old DCP desktop PCs)
+  ```bash
+  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  ```
+
+> [!NOTE]
+> If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes necessary files.
+
+### Manage Python versions
+
+> [!WARNING]
+> Without installing uv-managed Python interpreters, uv will use any interpreters it finds on the machine. This may cause issues, especially on Windows.
+
+```bash
+uv python list
+uv python install 3.13
+```
+
+### Creating a virtual environment
+
+- macOS and Linux
+  ```bash
+  uv venv --python 3.13
+  source .venv/bin/activate
+  ```
+- Windows
+  ```bash
+  uv venv --python 3.13
+  .venv\Scripts\activate
+  ```
+
+### Managing Python packages
+
+When adding or updating packages in a project, our preferred workflow is:
+1. List required packages in a `requirements.in`
+2. Compile them to a pinned `requirements.txt` via uv
+3. Install from `requirements.txt`
+
+```bash
+# Compile
+uv pip compile requirements.in --output-file requirements.txt
+
+# Install
+uv pip sync requirements.txt
+```
+
+Confirm the active environment and its packages:
+
+```bash
+which python
+uv pip list
+```
+
+Do check in `requirements.in` and `requirements.txt`. Don't check in your virtual environment — make sure the folder is in `.gitignore`.
+
+Use the `--upgrade` flag or delete `requirements.txt` to upgrade all package versions:
+
+```bash
+uv pip compile --upgrade requirements.in --output-file requirements.txt
+```
+
 ## Python packages - what is defined/required where
 [stub]
-
-## Local Setup
-[stub] - essentially, talk about dev container vs venv + required binaries
 
 ## Docker images
 
