@@ -22,7 +22,7 @@ Each row is a capital project.
 
 This table has project geometries and additional columns.
 
-### Other tables tables and files
+### Other tables and files
 
 #### `cpdb_adminbounds` - `.csv`
 
@@ -52,13 +52,13 @@ Each row is a capital project.
 
 #### `cpdb_projects_spending_byyear` - `.csv`
 
-Each row is a capital project .
+Each row is a capital project.
 
 This table is limited to projects which appear in CheckBookNYC data.
 
 #### `geospatial_check` - `.csv`
 
-Each row is all of the projects that are outisde of NYC.
+Each row is all of the projects that are outside of NYC.
 
 This table has one row and the projects are in a single json value.
 
@@ -66,11 +66,11 @@ This table has one row and the projects are in a single json value.
 
 ## Source data
 
-...
+See [`recipe.yml`](https://github.com/NYCPlanning/data-engineering/blob/main/products/cpdb/recipe.yml) for the current input datasets.
 
 ## Data Dictionary
 
-...
+See the [data dictionary](https://s-media.nyc.gov/agencies/dcp/assets/files/excel/data-tools/bytes/cpdb_data_dictionary.xlsx) and the [Capital Planning Glossary](https://github.com/NYCPlanning/data-engineering/blob/main/docs/glossary-capital-planning.md).
 
 ---
 
@@ -83,9 +83,14 @@ Capital Commitment Plan phases are different than Capital Project funding phases
 
 The Commitment Plan types are tied to the budgeting cycle. Allocations/commitments/liquidations can change for individual projects from plan to plan, however.
 
+See the [Capital Planning Glossary](https://github.com/NYCPlanning/data-engineering/blob/main/docs/glossary-capital-planning.md) for these terms and the budget cycle.
+
 ---
 
 ## I. Overview
+
+<details>
+<summary>Overview table, last updated March 2020. Its Carto download links no longer respond.</summary>
 
 <table class="docutils">
 <thead>
@@ -122,6 +127,8 @@ The Commitment Plan types are tied to the budgeting cycle. Allocations/commitmen
 </tbody>
 </table>
 
+</details>
+
 ## II. Limitations and Disclaimers
 CPDB is only as good as the source data it extracts and aggregates; therefore, CPDB includes data on current and planned NYC capital projects reported in OMB's Capital Commitment Plan and it does not capture all historic, current, or future capital projects.
 
@@ -157,6 +164,9 @@ As the business owners they are responsible for:
 ---
 
 # Data Dictionary
+
+<details>
+<summary>Data dictionary for an older schema. Fields like <code>totalcost</code> aren't in current outputs, so use the data dictionary linked above.</summary>
 
 ## Projects
 
@@ -551,11 +561,16 @@ The tables that compose CPDB are all related by the **FMS ID**.
 - **Longform Name**: `Geometry`
 - **Description**: Spatial data information.
 
+</details>
+
 ---
 
 # Dataloading instructions
 
-See the [`01_dataloading.sh` script](https://github.com/NYCPlanning/db-cpdb/blob/main/bash/01_dataloading.sh) and the [`db-data-library` repo](https://github.com/NYCPlanning/db-data-library) for more details.
+Input datasets are listed in [`recipe.yml`](https://github.com/NYCPlanning/data-engineering/blob/main/products/cpdb/recipe.yml), and most are ingested with templates in [`ingest_templates/`](https://github.com/NYCPlanning/data-engineering/blob/main/ingest_templates). The steps below come from the archived `db-cpdb` and `db-data-library` repos.
+
+<details>
+<summary>Capital Commitment Plan steps from the archived repos. The <code>fisa_capitalcommitments</code> ingest template now reads the <code>.asc</code> file directly.</summary>
 
 ### Capital Commitment Plan
 1. When OMB releases the latest Capital Commitment Plan, email FISA requesting that they upload the latest Capital Commitment Plan data from FISA to their FTP server
@@ -571,6 +586,8 @@ See the [`01_dataloading.sh` script](https://github.com/NYCPlanning/db-cpdb/blob
 6. Send the `.csv` via email and cc Data Engineering staff
 5. Archive `AICP_OREQ_CAPPLN_PJCP.csv` using the [data library](https://github.com/NYCPlanning/db-data-library) process
 
+</details>
+
 ### DDC Capital Projects
 Email DDC asking them to provide the latest spatial data for their capital projects.  They will send two shapefiles: 1. containing point level data, 2. containing line shapefile.  Load the 2 files into data library.
 
@@ -580,6 +597,9 @@ Email DOT asking them to provide their latest data for their capital projects on
 ### EDC Capital Projects
 Email EDC asking them to provide their latest data for their capital projects.  They will send over one shapefile. Load the file into data library. Data from this file get appended onto the existing data.
 > NOTE: The data library template for this dataset expects a `.zip` with 3 files in it (`.shp`, `.shx`, `.dbf`). The process of unzipping, renaming, deleting, and zipping these files sometimes corrupts them and causes a `path not found` error.
+
+<details>
+<summary>Other inputs list from the archived repos. Some names have changed, see <code>recipe.yml</code>.</summary>
 
 ### Other inputs
 Other input datasets that need to be updated, that are not delivered via email include:
@@ -611,6 +631,7 @@ Come from Geosupport update
 * dpr_parksproperties
 * dcp_cpdb_agencyverified (does not get updated)
 
+</details>
 
 ---
 
@@ -677,6 +698,9 @@ A series of spatial joins are run generating the 'cpdb_adminbounds' table.
 ## **Export** data
 Exports two shapefiles and five csvs
 
+<details>
+<summary>Loading data onto Carto. The Carto host from the 2020 overview no longer responds, so these steps may be stale.</summary>
+
 ## Loading data onto **Carto**
 When you're ready to update the data driving the Capital Projects Explorer load the following tables into the Carto production server (download via DigitalOcean):
 
@@ -693,14 +717,23 @@ Next copy the script from [db-cpdb/sql/cpdb_projects_combined.sql](https://githu
 
 Inform digital services of updated data so that they can update the data within the Capital Projects Explorer.
 
+</details>
+
 ## Spending data
+Capital spending comes from Checkbook NYC, archived as `nycoc_checkbook`.
+
+<details>
+<summary>Previous description</summary>
+
 Each night at midnight the latest Capital spending data is pulled from [Checkbook NYC](http://www.checkbooknyc.com/spending_landing/yeartype/B/year/119)
+
+</details>
 
 ## Analysis
 
 5 analyses that used by the business owners for reporting as well as QA/QC.
 
-The analyses are outputted into 'analysis/output/'
+The analyses are outputted into `output/analysis/`
 
 Share the following tables with CPDB's business owners:
 * cpdb_summarystats_magency.csv
@@ -718,6 +751,9 @@ Share the following tables with CPDB's business owners:
 
 ## Making spatial data
 
+<details>
+<summary>Making spatial data, from the archived repo. Paths like <code>capitalprojects_build/</code> no longer exist.</summary>
+
 If it's determined that more spatial data should be generated manually for 'mappable' projects within CPDB geometries can be generated by:
 1) [geojson.io](http://geojson.io/) See Amanda Doyle to determine the best way to incorporate data from this tool into CPDB
 
@@ -732,24 +768,33 @@ Right now, this tool can only be used to create point or polygon geometries for 
 3) id_bin_map
 If the project is taking place within a single building and you know the bin of the building, then add the FMS ID (maprojid) and the associated bin to capitalprojects_build/attributes/id_bin_map.csv
 
+</details>
+
 ---
 
 # Release schedule
 
-The Capital Projects Database is updated each time a new Capital Commitment Plan is release by OMB.  OMB releases a new Capital Commitment Plan 3x per year each January (Preliminary), April (Executive), and September (Adopted).
+The Capital Projects Database is updated each time a new Capital Commitment Plan is release by OMB.  OMB releases a new Capital Commitment Plan 3x per year each January (Preliminary), April or May (Executive), and September (Adopted).
 
 The publication of the Capital Commitment Plan triggers all of the processes outlined above.  
+
+Versions are now named by the calendar year of release and plan, like `26exec`. See the version labels in the [Capital Planning Glossary](https://github.com/NYCPlanning/data-engineering/blob/main/docs/glossary-capital-planning.md).
+
+<details>
+<summary>Previous naming convention</summary>
 
 To know that version is published on Carto or other locations the naming convention of a published table from CPDB is as follows: 
 cpdb_tablename_FYbudgetversion
 (e.g. cpdb_projects_18adoptedv1)
 
-If new geometries are added or other changes are made to the dcp_agttributes table absent of changing the foundational data, which comes from the Capital Commitment Plan, then the version of the table will be updated (e.g. cpdb_dcpattributes_pts_18adoptedv2) to reflect that DCP has improved the data published.
+If new geometries are added or other changes are made to the dcp_attributes table absent of changing the foundational data, which comes from the Capital Commitment Plan, then the version of the table will be updated (e.g. cpdb_dcpattributes_pts_18adoptedv2) to reflect that DCP has improved the data published.
+
+</details>
 
 ***
 
-> [!CAUTION]
-> This is the archived product README.
+<details>
+<summary>Archived product README from <code>db-cpdb</code></summary>
 
 # db-cpdb
 
@@ -812,3 +857,5 @@ Come from [Geosupport update](https://github.com/NYCPlanning/db-data-library/act
 - [ ] dcp_trafficanalysiszones - this dataset is almost never updated 
 - [ ] nypd_policeprecincts https://data.cityofnewyork.us/Public-Safety/Police-Precincts/78dh-3ptz
 - [ ] fdny_firecompanies https://data.cityofnewyork.us/Public-Safety/Fire-Companies/iiv7-jaj9
+
+</details>
