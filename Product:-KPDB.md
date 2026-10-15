@@ -131,6 +131,8 @@ match review, and get excluded from the final KPDB output.
     }
     ```
 
+   > **Note (October 2026, pending confirmation from Housing):** HPD Projected Closings was dropped from KPDB in January 2026. The current [dedup_units.py](https://github.com/NYCPlanning/data-engineering/blob/main/products/knownprojects/python/dedup_units.py) doesn't list it, so the sources after DOB are numbered 2 through 8.
+
 * **`_kpdb`:** Contains all records from `combined` except for DOB records containing only class B units. Joined onto these records are the deduplicated `units_net` from `deduped_units`. This field gets multiplied by phasing proportions to calculate phased unit counts. Created in [create_kpdb.sql](https://github.com/NYCPlanning/db-knownprojects/blob/dev/knownprojects_build/sql/create_kpdb.sql).
 
 ## Review tables
@@ -609,6 +611,8 @@ Neighborhood Study Rezoning Commitments | ENY and East Harlem | Assumption | Nex
 Neighborhood Study Projected Development Sites | n/a | Assumption | Remaining units evenly distributed across each year of the estimated buildout timeline
 Future Neighborhood Studies | n/a | Assumption | Units evenly distributed across each year of the estimated buildout timeline.
 
+> **Note (October 2026, pending confirmation from Housing):** The build code doesn't match the DOB rows above. [dcp_housing.sql](https://github.com/NYCPlanning/data-engineering/blob/main/products/knownprojects/sql/dcp_housing.sql) gives DOB records `within_5_years` phasing only for statuses 1 to 3 when `job_inactive` is empty, and never assigns 5-10 or after 10 years phasing. Inactive jobs and status 4 (partially completed) jobs get no phasing, so their units land in `future_units_without_phasing`.
+
 ---
 
 # KPDB status normalization
@@ -638,6 +642,106 @@ Future Neighborhood Studies | n/a | Assumption | Units evenly distributed across
 |RFP designated; financing not closed | HPD RFPs | HPD 2: RFP Designated
 |RFP designated; financing closed | HPD RFPs | HPD 4: Financing Closed
 |Projected | HPD Projected Closings | HPD 3: Projected Closing
+
+---
+
+# CPP housing growth tables
+
+The CPP housing growth tables (`cpp_housing_growth_nta`, `cpp_housing_growth_cd`, `cpp_housing_growth_boro`) take past growth from Housing DB directly and projected growth from KPDB.
+
+[![CPP housing growth timeline](https://raw.githubusercontent.com/NYCPlanning/data-engineering/main/docs/diagrams/cpp_housing_growth_timeline.drawio.png)](https://github.com/NYCPlanning/data-engineering/blob/main/docs/diagrams/cpp_housing_growth_timeline.drawio.png)
+
+```mermaid
+flowchart LR
+    subgraph sources [Sources]
+        census[("dcp_censusdata<br/>2020 census")]
+        housing[("dcp_housing<br/>(Housing DB)")]
+        kpdb[("KPDB")]
+    end
+
+    subgraph cpp [CPP housing growth columns]
+        base["units_2020_census"]
+        u2020["units_2020"]
+        c21["completed_units_2021_YYYY"]
+        c10["completed_units_(YYYY-9)_YYYY"]
+        uY["units_YYYY"]
+        proj["projected_completed_units_(YYYY+1)_(YYYY+10)"]
+        projU["projected_units_(YYYY+10)"]
+    end
+
+    census -->|"housing units on April 1, 2020"| base
+    base --> u2020
+    housing -->|"completed 2020 Q2 to Q4"| u2020
+    housing -->|"completed 2021 to YYYY"| c21
+    housing -->|"completed in the last 10 years"| c10
+    u2020 --> uY
+    c21 --> uY
+    kpdb -->|"within 5 years +<br/>5 to 10 years"| proj
+    uY --> projU
+    proj --> projU
+```
+
+`YYYY` is the dbt var `cpp_latest_complete_year`, so the column names change with it.
+
+This shows where each Housing DB record ends up.
+
+```mermaid
+flowchart TD
+    subgraph sources [Sources]
+        housing[("dcp_housing<br/>(Housing DB)")]
+        others[("other KPDB sources<br/>ZAP, HPD, EDC, ...")]
+        census[("dcp_censusdata<br/>2020 census")]
+    end
+
+    subgraph kpdb [KPDB]
+        f1{"Demolition or<br/>9. Withdrawn?"}
+        f2{"Adds class A units?"}
+        f3{"Any class B units?"}
+        out["Not in KPDB"]
+        classb["Kept for DOB match review,<br/>dropped before _kpdb"]
+        combined["combined"]
+        dedup["Dedup within projects:<br/>DOB units come off the<br/>other sources' units"]
+        status{"DOB record<br/>job_status"}
+        within5["within_5_years"]
+        nophase["future_units_without_phasing"]
+        completed["completed_units"]
+        otherphase["within_5_years +<br/>from_5_to_10_years"]
+    end
+
+    subgraph cpp [CPP housing growth tables]
+        base["units_2020_census"]
+        past["completed_units_*, units_2020, units_YYYY<br/>by Housing DB's nta2020 / comunitydist"]
+        proj["projected_completed_units_*<br/>by project polygon overlap"]
+    end
+
+    housing --> f1
+    f1 -->|yes| out
+    f1 -->|no| f2
+    f2 -->|no| f3
+    f3 -->|no| out
+    f3 -->|yes| classb
+    f2 -->|yes| combined
+    others --> combined
+    combined --> dedup
+    dedup -->|DOB| status
+    dedup -->|other sources| otherphase
+    status -->|"1, 2, 3 and active"| within5
+    status -->|"1, 2, 3 and inactive"| nophase
+    status -->|4| nophase
+    status -->|5| completed
+
+    census --> base
+    housing -->|"every job with a complete_year,<br/>demolitions included"| past
+    within5 --> proj
+    otherphase --> proj
+```
+
+- "Adds class A units" means `classa_net` isn't 0, `classa_prop` is above 0, and the job isn't an alteration with `classa_net` of 0 or less ([dcp_housing.sql](https://github.com/NYCPlanning/data-engineering/blob/main/products/knownprojects/sql/dcp_housing.sql)).
+- The past columns sum Housing DB's `classa_net` by `complete_year` with none of KPDB's filters, so they're net of demolitions and of alterations that remove units. Each job counts in the NTA and community district Housing DB assigns it.
+- The projected column is KPDB's `within_5_years` plus `from_5_to_10_years`. KPDB drops demolitions and unit-losing alterations, so the projection only counts gains. Projects that cross a boundary are split by polygon overlap.
+- DOB records only get `within_5_years`, and only for statuses 1 to 3 when `job_inactive` is empty. Inactive pipeline jobs have no `complete_year` either, so they're in neither the past nor the projected columns. Status 4 jobs have a `complete_year`, so they count on the past side.
+- A job counts on one side only. The past side needs a `complete_year`, and DOB records with one get no projected units. Dedup takes DOB units off the other sources in the same project, so a ZAP or HPD project isn't counted again on top of its DOB jobs.
+- The borough table adds up the NTA table.
 
 ---
 
