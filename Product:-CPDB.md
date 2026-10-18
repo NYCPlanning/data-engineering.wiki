@@ -672,6 +672,11 @@ The primary purpose of these classifications is to help prioritize any manual ma
 Each project gets the geometry of the first source below that has one for it. Every source is checked for every project, and `int__project_geom_candidates` keeps all of them, ranked.
 
 ```mermaid
+---
+config:
+  layout: dagre
+  look: classic
+---
 flowchart TD
     project(["Project in the<br/>Capital Commitment Plan"])
 
