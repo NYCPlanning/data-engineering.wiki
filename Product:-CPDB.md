@@ -667,30 +667,79 @@ Example project descriptions and their classifications:
 
 The primary purpose of these classifications is to help prioritize any manual mapping efforts.  Reports should not be made off of these classifications.  The list of keywords used to classify projects could be refined.
 
-3) **Append geometries** in the following order
+3) **Map** each project
 
-* Geometries that were created manually
-	* By bbl (attributes/sprints.sql)
-	* By geojson files (attributes/json2sql.py)
-	* By bin (attributes/geom_from_id_bin_map.sql)
+Each project gets the geometry of the first source below that has one for it. Every source is checked for every project, and `int__project_geom_candidates` keeps all of them, ranked.
 
-* Spatial data from agencies
-These may overwrite existing geometries
-	* DOT
-	* DPR
-	* EDC
-	* DDC
-	* Summer 2017 agency verified data
+```mermaid
+flowchart TD
+    project(["Project in the<br/>Capital Commitment Plan"])
 
-* [Fuzzy string matching](https://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html)
-	* We used [DCP's Facilities Database](https://capitalplanning.nyc.gov/facilities) and [DPR's Parks Properties](https://data.cityofnewyork.us/City-Government/Parks-Properties/rjaj-zgq7/data) as base datasets to match project descriptions with either the facility or park name, and then assign the geometry from the reference dataset to the Capital project.  None of these geometries can overwrite any existing geometries.
+    subgraph candidates [Find a geometry, first match wins]
+        av{"Agency verified?<br/>dcp_cpdb_agencyverified"}
+        ad{"Agency dataset<br/>with the FMS ID?"}
+        dcp{"DCP curated?"}
+        sm{"Description names<br/>a park or facility?"}
+    end
 
-* Clean geometries
-	* Transform lines to polygons and make all geoms multi
+    subgraph sources [Geometry sources, in priority order within each box]
+        avsrc["<b>Agency verified</b><br/>geocoded address, or the<br/>bridge, park, bin, or bbl<br/>the agency gave in 2017"]
+        adsrc["<b>Agency datasets</b><br/>1. DDC public buildings<br/>2. DDC infrastructure<br/>3. EDC ferry<br/>4. EDC capital projects<br/>5. DPR capital projects<br/>6. DOT streets<br/>7. DOT intersections<br/>8. DOT bridges"]
+        dcpsrc["<b>DCP curated</b><br/>1. manual geometries, 2020<br/>2. bin map<br/>3. geojson<br/>4. sprints"]
+        smsrc["<b>String matches</b><br/>1. DPR park ID, like Q123 (DPR)<br/>2. DPR park name (DPR)<br/>3. DPR park name, close spelling (DPR)<br/>4. facility name (14 agencies)"]
+    end
 
-* Remove faulty geometries
-	* DPC identified a geometry as incorrect and added it to this list: 'capitalprojects_build/cpdb_geomsremove.csv'
-	* An agency indicated that the project cannot be mapped now or ever
+    none["No geometry"]
+
+    subgraph removal [Remove known bad geometries]
+        bad{"In cpdb_badgeoms and not<br/>from DPR, DOT, or DDC?"}
+        never{"Agency said it<br/>can never be mapped?"}
+        future{"Agency said it can be mapped<br/>in future, and not from<br/>DPR, DOT, DDC, or EDC?"}
+    end
+
+    removed["Geometry removed"]
+    clean["Clean up: buffer lines 15 m<br/>into polygons, make multi,<br/>fix inverted longitudes"]
+
+    subgraph outputs [cpdb_dcpattributes]
+        pts["Points<br/>cpdb_projects_pts"]
+        poly["Polygons<br/>cpdb_projects_poly"]
+        unmapped["Unmapped<br/>cpdb_projects only"]
+    end
+
+    project --> av
+    av -->|yes| avsrc
+    av -->|no| ad
+    ad -->|yes| adsrc
+    ad -->|no| dcp
+    dcp -->|yes| dcpsrc
+    dcp -->|no| sm
+    sm -->|yes| smsrc
+    sm -->|no| none
+
+    avsrc --> bad
+    adsrc --> bad
+    dcpsrc --> bad
+    smsrc --> bad
+
+    bad -->|yes| removed
+    bad -->|no| never
+    never -->|yes| removed
+    never -->|no| future
+    future -->|yes| removed
+    future -->|no| clean
+
+    clean -->|"points"| pts
+    clean -->|"lines, polygons"| poly
+    removed --> unmapped
+    none --> unmapped
+```
+
+- Within a box, the numbered sources are checked in order, and the first with a geometry wins. Agency verified beats everything, including the agency datasets. In 26exec, the order between boxes decided 1,623 projects and the order inside a box decided 35.
+- An agency dataset matches when it carries the project's FMS ID. DDC IDs get DDC's agency code (`850`) added.
+- DCP curated geometries were assigned by hand or by one-off scripts. They're kept in the repo as seeds and a static SQL dump (`sprints`), not refreshed from a source. The bin map takes building centroids from the current footprints.
+- String matches compare the project description to [DPR's Parks Properties](https://data.cityofnewyork.us/d/enfh-gkve) and [DCP's Facilities Database](https://capitalplanning.nyc.gov/facilities), and only run for some agencies. DPR park names exclude generic names like `PARK` and `TRIANGLE`, and only count `BRIDGE PARK` when nothing else matches. A close spelling is a description within 3 edits of a park name. When parks share a name, the lowest `gispropnum` wins. Facility names have to be unique citywide and at least 3 words long.
+- `cpdb_badgeoms` is DCP's list of geometries known to be wrong. The agency answers come from the 2017 agency-verified data.
+- `int__project_geom` records which source won, every other source that matched, and why a geometry was removed. `cpdb_mapping_summary_by_source.csv` counts projects at each step.
 
 ### Create **administrative boundaries** relational table
 A series of spatial joins are run generating the 'cpdb_adminbounds' table.
