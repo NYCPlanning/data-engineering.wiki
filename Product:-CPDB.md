@@ -676,6 +676,8 @@ Each project gets the geometry of the first source below that has one for it. Ev
 config:
   layout: dagre
   look: classic
+  flowchart:
+    wrappingWidth: 400
 ---
 flowchart TD
     project(["Project in the<br/>Capital Commitment Plan"])
