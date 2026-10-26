@@ -9,8 +9,8 @@ Data Engineering (DE) is a team within DCP’s Geographic Data and Engineering (
 We design, produce, and publish data using open-source technology and cloud infrastructure to [inform decisions](https://www.nyc.gov/content/planning/pages/about-us/about) and public policy, both within and beyond the agency.
 
 We focus on two core operations:
-1. create data files for the public
-2. facilitate data usage within DCP
+1. Create data files for the public
+2. Gacilitate data usage within DCP
 
 ## Our team's vision
 
