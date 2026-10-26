@@ -10,7 +10,7 @@ We design, produce, and publish data using open-source technology and cloud infr
 
 We focus on two core operations:
 1. Create data files for the public
-2. Gacilitate data usage within DCP
+2. Facilitate data usage at DCP
 
 ## Our team's vision
 
