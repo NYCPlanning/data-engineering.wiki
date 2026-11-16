@@ -6,6 +6,7 @@ DE Infrastructure/Code
 - Data Users Group 2024 - [data library](https://docs.google.com/presentation/d/1j8pvrAToYTips7vQAALexOAGhzg6U5qS9knVUhZBxV8/edit?usp=sharing) (a bit outdated with creation of dcpy.lifecycle.ingest)
 
 Specific Concepts/Tools
+- Open Data Week 2026 - [New PLUTO fields](https://docs.google.com/presentation/d/1sEj8nqtYo34oUlnLrOlPp-DQbU29oD7Wm_GOA0m3ztg/edit?usp=drive_link)
 - Data Users Group April 2025 - [(Geo)Parquet!](https://docs.google.com/presentation/d/1kCV7MctYzNDcaZRaim6EhskCFm9OGcve2QPjmFMkRfk/edit?usp=sharing)
-- Analytics Exchange 2024 - [DuckDB and dbt slides](https://docs.google.com/presentation/d/1477Mqcn3IihMbOh_RuUPdZTqoX6RJTj7oExXVRfAqxs), [`anex-summit-2024-demo` repo](https://github.com/NYCPlanning/anex-summit-2024-demo)
 - Coding Caucus May 2025 - [SFTP stuff](https://docs.google.com/presentation/d/1cD5pfJhBidXc6vqlb7Xipaw8tceI6N_Dkjei2Ww5yZU/edit?usp=sharing)
+- Analytics Exchange 2024 - [DuckDB and dbt slides](https://docs.google.com/presentation/d/1477Mqcn3IihMbOh_RuUPdZTqoX6RJTj7oExXVRfAqxs), [`anex-summit-2024-demo` repo](https://github.com/NYCPlanning/anex-summit-2024-demo)
