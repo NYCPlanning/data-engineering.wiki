@@ -80,7 +80,7 @@ uv pip compile --upgrade requirements.in --output-file requirements.txt
 
 We have 5 docker images, stored in [dockerhub](https://hub.docker.com/u/nycplanning) (along with some more out-of-date images we used to maintain).
 
-**base** - image with python installed, our standard command line utilities installed, and (currently) my forked gdal installed. This was created because we needed my gdal fork due to a bug in 3.8 (which seems maybe fixed now - 3.9.1 has resolved this bug but has changed api just slightly, breaking `library`), and it takes a long time to build gdal from source, so it made sense to create a "base" image that rarely gets updated.
+**base** - image with python, our standard command line utilities, the postgres client, and GDAL compiled from source (`gdal_version` in `admin/run_environment/docker/base/setup.sh`). GDAL is there for the `ogr2ogr` command line that product scripts call. Python code reads and writes geospatial files through pyogrio, which ships its own GDAL. Compiling GDAL takes a while, so base is its own image that rarely gets updated.
 
 base feeds into 3 of our other four images. Let's call these our "production" images
 
