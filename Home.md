@@ -8,7 +8,6 @@
   - [`edm-recipes` bucket](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90recipes)
   - [`edm-publishing` bucket](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90publishing)
   - [`edm-data` database](https://github.com/NYCPlanning/data-engineering/wiki/edm%E2%80%90data)
-- [Environment Management](https://github.com/NYCPlanning/data-engineering/wiki/Environment-Management)
 
 ### Data Products
 - [Data Catalog](https://github.com/NYCPlanning/data-engineering/wiki/Data-Catalog)
