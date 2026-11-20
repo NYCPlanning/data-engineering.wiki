@@ -6,16 +6,7 @@ This repository is our primary location for code, issues, and automated workflow
 1. If you don't already have a Github account, create one, and have a team member add you to the NYCPlanning organization. You can either use a personal account to link to the organization or make one for DCP purposes (some of us on the team do each).
 2. [Generate SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and add your key to Github account.
 3. [Clone the repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
-4. Create a `.env` file in the local `data-engineering` directory. Add environment variables to the `.env` file; they will be used when creating a Docker `dev` container (see docker). A few others are included, but the basic ones needed for most of our pipelines are
-
-    ```
-    BUILD_ENGINE
-    AWS_S3_ENDPOINT
-    AWS_SECRET_ACCESS_KEY
-    AWS_ACCESS_KEY_ID
-    ```
-
-    Most of the relevant secrets can be found in 1password.
+4. Copy `example.env` to `.env` in the local `data-engineering` directory and fill in the values. Most of them are in 1Password. The dev container loads `.env` when it starts (see Docker).
 
 # Tools
 
@@ -60,7 +51,7 @@ The simplest way to develop and run pipelines locally is using a [dev container]
 All files needed for the container are stored in the `data-engineering/.devcontainer/` directory: 
 
 * `Dockerfile` describes how to build "initial" image for our container. It's largely setting variables that VS Code expects to run in the container properly.
-* `docker-compose.yml` describes how to set up our `dev` container. It also specifies that we need to build from the `Dockerfile` prior to initiating the container. We used to specify a postgres service as well, but have moved in favor of using a lighter-weight container and connecting to our persisted cloud dbs even when running locally. Now, this mainly is exposing a port for running streamlit from inside the container and making sure volumes are properly mounted.
+* `docker-compose.yml` describes our `de` container, plus a local `postgis` database and an `sftp-server` that the integration tests use. It builds from the `Dockerfile`, mounts the repo into the container, and exposes a port for running streamlit.
 * `devcontainer.json` is specifically used to create our `dev` container in **VSCode**. We don't need this file if we create `dev` container from a terminal. It handles things like expected extensions for VSCode while running in the container, commands that should be run before or after starting the container, etc.
 
 There are (at least) 2 ways to spin up the container:

@@ -1,81 +1,3 @@
-## Local python environments
-
-We use [uv](https://docs.astral.sh/uv/) for Python version, virtual environment, and package management.
-
-### Install uv
-
-- macOS and Linux
-  ```bash
-  curl -LsSf https://astral.sh/uv/install.sh | sh
-  ```
-- Windows (new DCP laptops)
-  ```bash
-  winget install --id=astral-sh.uv  -e
-  ```
-- Windows (old DCP desktop PCs)
-  ```bash
-  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-  ```
-
-> [!NOTE]
-> If prompted by uv, run `uv tool update-shell` to ensure the `PATH` includes necessary files.
-
-### Manage Python versions
-
-> [!WARNING]
-> Without installing uv-managed Python interpreters, uv will use any interpreters it finds on the machine. This may cause issues, especially on Windows.
-
-```bash
-uv python list
-uv python install 3.13
-```
-
-### Creating a virtual environment
-
-- macOS and Linux
-  ```bash
-  uv venv --python 3.13
-  source .venv/bin/activate
-  ```
-- Windows
-  ```bash
-  uv venv --python 3.13
-  .venv\Scripts\activate
-  ```
-
-### Managing Python packages
-
-When adding or updating packages in a project, our preferred workflow is:
-1. List required packages in a `requirements.in`
-2. Compile them to a pinned `requirements.txt` via uv
-3. Install from `requirements.txt`
-
-```bash
-# Compile
-uv pip compile requirements.in --output-file requirements.txt
-
-# Install
-uv pip sync requirements.txt
-```
-
-Confirm the active environment and its packages:
-
-```bash
-which python
-uv pip list
-```
-
-Do check in `requirements.in` and `requirements.txt`. Don't check in your virtual environment — make sure the folder is in `.gitignore`.
-
-Use the `--upgrade` flag or delete `requirements.txt` to upgrade all package versions:
-
-```bash
-uv pip compile --upgrade requirements.in --output-file requirements.txt
-```
-
-## Python packages - what is defined/required where
-[stub]
-
 ## Docker images
 
 We have 5 docker images, stored in [dockerhub](https://hub.docker.com/u/nycplanning) (along with some more out-of-date images we used to maintain).
@@ -86,27 +8,27 @@ base feeds into 3 of our other four images. Let's call these our "production" im
 
 - **build-base**: base image, with python packages needed for build and dcpy installed
 - **build-geosupport**: ", geosupport desktop and python installed
-- **dev**: ", with tools like sqlfluff, black, mypy, etc. Used for dev container and running tests
+- **dev**: ", with tools like sqlfluff, ruff, mypy, etc. Used for dev container and running tests
 
 Then we also have **docker-geosupport**. This is a bare container with python and geosupport. This is potentially slightly more public-facing. It doesn't pull from build base, nor do we build "dev" versions of it.
 
 ### How we maintain them - code
 
-Code for our images is mostly contained in our `docker` folder within `admin/run_environments`. In this folder, we have
-- five folders, one for each docker image. Each of these has
+Code for our images is mostly contained in our `docker` folder within `admin/run_environment`. In this folder, we have
+- five folders, one for each docker image. Each of these has some of
   - Dockerfile
   - setup.sh - if logic complex enough that it would be clunky to handle in the dockerfile, it can be run in a script here
     - either Dockerfile or setup.sh can reference `config.sh`, which is always copied into the build folder and reference variables and/or call utilities
-  - requirements.txt - python requirements. Versions should not be specified, as those will be determined from `python/constraints.txt` (relative to root of repo).
+  - requirements.txt - only `docker-geosupport` has one. The other images get their python packages from the repo's `uv.lock`, exported at build time by `admin/ops/docker_build_and_publish.sh`.
   keep in mind that 3 of these images are built from `base`, so changes to `base` folder will be reflected in others.
 - config.sh - bash script that contains shared logic that's used by multiple containers. Utils like "install geosupport", string variables like "DEV_APT_PACKAGES". 
-- delete.sh - a standalone bash script to delete a specific tag of an image on dockerhub. Used in a recurring github action to clean out unused dev images (see section below on dev images)
+- `admin/ops/docker_delete.sh` - a standalone bash script to delete a specific tag of an image on dockerhub. Used in a recurring github action to clean out unused dev images (see section below on dev images)
 - geosupport_versions.py - python script to lookup latest geosupport version and print it to stdout for use in bash scripts
-- publish.sh - a standalone bash script for publishing these images. Expects two required arguments, one optional
+- `admin/ops/docker_build_and_publish.sh` - a standalone bash script for publishing these images. Expects two required arguments, one optional
   - image - name of image
   - tag - tag of image being published
   - base_tag - only relevant for `build-base`, `build-geosupport`, and `dev`. tag of `base` image to build off of
-  the script takes these arguments, figures out which image is being built, copies needed files into the relevant folder (our python constraints and `config.sh`, determines geosupport version if necessary, and builds the image with the given tag and pushes to dockerhub
+  the script takes these arguments, figures out which image is being built, exports python requirements from `uv.lock` and copies `config.sh` into the relevant folder, determines geosupport version if necessary, and builds the image with the given tag and pushes to dockerhub
 
 If you're looking to add functionality to our images, you should likely put it either in `config.sh` and then use appropriately within the 3 primarily used images (2 build images and dev), or in `base` folder. However, keep in mind that `base` takes longer to build, so if it's something we'll likely want to iterate on, it's easier to do so in `config.sh` and the downstream 3 images. In general, for installs, gdal (in base) and geosupport (in config.sh) are good examples of how we go about defining these things.
 
