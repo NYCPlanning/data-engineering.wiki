@@ -37,7 +37,7 @@ These conventions apply to issues in the [Data Engineering github project](https
 
 Non-project issues capture work that will take a sprint or two. They may have sub-issues to help break down the work involved.
 
-Their Sprint indicates when they'll be worked on. `Next` means planned but not started, and the Sprint says when. `Backlog` issues don't have a Sprint. We plan at least the next two sprints, ideally the next four.
+Their Sprint indicates when they'll be worked on. `Next` means planned but not started, and the Sprint says when. `Backlog` issues don't have a Sprint. We plan at least the next two sprints, ideally the next four. Every issue that isn't `New` or `Backlog` has a Size.
 
 Their Priority is relative to the other issues in the same sprint. If no sprint is assigned, it's inherited from their parent issue, or relative to the rest of the Backlog if there's no parent. An inherited Priority can be overridden to order sub-issues within a Project.
 
