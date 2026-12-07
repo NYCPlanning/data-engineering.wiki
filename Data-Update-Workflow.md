@@ -25,7 +25,7 @@ Once resolved, promote the build to the `draft` folder in S3 with the Promote to
 3. If the draft passes: promote to `publish` folder. If it fails: rebuild and promote a new draft, which opens a new QA issue.
 
 ### 4. Publish
-Promote the approved draft to the `publish` folder in S3 for distribution.
+Promote the approved draft to the `publish` folder in S3 for distribution. Close any QA issues still open for this release.
 
 ## Notes
 
