@@ -67,7 +67,7 @@ There shouldn't be any `New` or `Backlog` issues in the current sprint.
 
 ### Automated issues
 
-For how issues opened by scheduled actions are typed and labeled, see [conventions.md](https://github.com/NYCPlanning/data-engineering/blob/main/docs/conventions.md).
+For how issues opened by scheduled actions are typed and labeled, see [conventions.md](https://github.com/NYCPlanning/data-engineering/blob/main/docs/conventions.md#issue-labels-and-types).
 
 For QA draft issues, see [Data Update Workflow](Data-Update-Workflow).
 
