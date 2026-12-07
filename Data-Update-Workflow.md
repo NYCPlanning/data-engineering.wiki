@@ -17,7 +17,7 @@ DE reviews the build and addresses:
 - Any failed automated QA checks (refer to data check descriptions for context)
 - QA Streamlit page checks
 
-Once resolved, promote the build to the `draft` folder in S3 with the Promote to Draft action. The action opens a QA issue for the draft. Make it a sub-issue of the data update issue. This starts QA by domain experts.
+Once resolved, promote the build to the `draft` folder in S3 with the Promote to Draft action. Pass the data update issue's number as `data_update_issue`. The action opens a QA issue for the draft and makes it a sub-issue of the data update issue. This starts QA by domain experts.
 
 ### 3. GIS Team Review (for applicable products)
 1. Add the yellow "GIS" label to the data update issue, and assign the draft's QA issue to all GIS team members.
