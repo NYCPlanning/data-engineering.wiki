@@ -67,7 +67,7 @@ There shouldn't be any `New` or `Backlog` issues in the current sprint.
 
 ### Automated issues
 
-Issues opened by scheduled actions are typed and labeled like any other issue (e.g. `Bug` for a `Scheduled Action Failure`, `Task` for a QA draft).
+For how issues opened by scheduled actions are typed and labeled, see [conventions.md](https://github.com/NYCPlanning/data-engineering/blob/main/docs/conventions.md).
 
 For QA draft issues, see [Data Update Workflow](Data-Update-Workflow).
 
